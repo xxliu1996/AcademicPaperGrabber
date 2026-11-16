@@ -1,0 +1,1279 @@
+{
+  "generated_at": "2026-11-16T05:28:52.259265+00:00",
+  "theme": "llm",
+  "theme_title": "大语言模型",
+  "theme_subtitle": "预训练、后训练、推理与长上下文",
+  "accent": "#2f6f5e",
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 216,
+  "measured_heat_count": 23,
+  "papers": [
+    {
+      "arxiv_id": "2611.12886",
+      "title": "Reframe: Observation-Aligned Multi-Teacher On-Policy Distillation for Agentic Visual Reasoning",
+      "abstract": "Agentic reinforcement learning (RL) and multi-teacher on-policy distillation (MOPD) offer complementary routes to post-training. For visual agents, however, tool use presents two related challenges. Models may overlook useful tool-returned observations, while poorly grounded actions can limit the evidence available for subsequent distillation. We introduce Reframe, a post-training framework that treats the observation state, rather than only the output distribution, as an object of alignment. First, Ground-Drop-GRPO (GD-GRPO) trains spatial and temporal specialists with evidence-aware rewards and stochastic removal of the original visual input, encouraging them to acquire grounded evidence and use the returned observations. Second, Observation-Gated-MOPD (OG-MOPD) replaces deficient tool actions with canonical ones mid-rollout and resumes distillation from the repaired observation. The two stages complement each other, as learning to rely on tool-returned observations can help the policy benefit from observation repair. Neither stage requires a task-specific SFT cold start. Extensive experiments over 14 image and video benchmarks demonstrate that Reframe outperforms both Mix-RL and vanilla MOPD. Ablation results show that GD-GRPO increases observation dependence and tool gain compared with outcome-based GRPO.",
+      "authors": [
+        "Haozhi Yuan",
+        "Handong Li",
+        "Yifan Zhang",
+        "Qianshan Wei"
+      ],
+      "hf_upvotes": 41,
+      "hf_url": "https://huggingface.co/papers/2611.12886",
+      "github_repo": "https://github.com/EliYuan30/Reframe",
+      "github_repo_source": "hf",
+      "github_stars": 37,
+      "organization": "Nanjing University",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.12886",
+      "pdf_url": "https://arxiv.org/pdf/2611.12886",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 13.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 15.518,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "post-training",
+          "sft",
+          "grpo",
+          "alignment",
+          "reasoning",
+          "distillation"
+        ],
+        "category": 0.0,
+        "popularity": 10.77,
+        "stars_counted": 37,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 41 赞 ｜ 💻 [代码](https://github.com/EliYuan30/Reframe)",
+      "authors_display": "Haozhi Yuan, Handong Li, Yifan Zhang, Qianshan Wei"
+    },
+    {
+      "arxiv_id": "2611.10649",
+      "title": "MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations",
+      "abstract": "Weight-activation quantization can reduce the memory and compute cost of neural-network inference, but recent methods often require expensive optimization and architecture-specific propagation of basis transforms across layers. We introduce MACaQ, an MXFP4 W4A4 post-training quantization method that treats every linear layer independently. MACaQ applies a per-channel scale and a block-Hadamard transform online to each layer's activations, while absorbing the corresponding inverse transforms into its weights. Retaining these transforms online avoids cross-layer dependencies and enables a simple streaming implementation of the quantization process, in which only one layer must reside in memory at a time. To improve over round-to-nearest quantization, we introduce Flip-Refinement, a Hessian-aware coordinate-descent procedure that greedily moves individual FP4 codes to adjacent representable values. Despite executing the activation transforms at inference time, MACaQ adds only 2.3% end-to-end overhead over pure MXFP4 on Qwen3-32B in vLLM. MACaQ reaches lower perplexity than DuQuant++ and MR-GPTQ, and already matches their best perplexity on Llama-3-8B in 11 times less quantization time. We further apply MACaQ without architecture-specific modifications to an image diffusion model, illustrating the generality of its layer-local design and show quantization of a 122B parameter model in 64 minutes, using only 32.5GB GPU RAM.",
+      "authors": [
+        "Lorenz K. Muller",
+        "Philippe Bich",
+        "Chiara Boretti",
+        "Hyun-Min Chang",
+        "Jiawei Zhuang",
+        "Lukas Cavigelli"
+      ],
+      "hf_upvotes": 30,
+      "hf_url": "https://huggingface.co/papers/2611.10649",
+      "github_repo": "https://github.com/huawei-csl/MACaQ",
+      "github_repo_source": "hf",
+      "github_stars": 312,
+      "project_page": "https://huawei-csl.com/blog/macaq/",
+      "organization": "HUAWEI Computing Systems Lab",
+      "hf_published": "2026-11-07",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.10649",
+      "pdf_url": "https://arxiv.org/pdf/2611.10649",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 8.0,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 15.477,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "post-training",
+          "quantization",
+          "inference",
+          "llama"
+        ],
+        "category": 0.0,
+        "popularity": 11.48,
+        "stars_counted": 312,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 30 赞 ｜ 💻 [代码](https://github.com/huawei-csl/MACaQ)",
+      "authors_display": "Lorenz K. Muller, Philippe Bich, Chiara Boretti, Hyun-Min Chang, Jiawei Zhuang, Lukas Cavigelli"
+    },
+    {
+      "arxiv_id": "2611.08240",
+      "title": "FewStepRL: Fine-tuning Few-step Diffusion Models with Reinforcement Learning",
+      "abstract": "Reinforcement learning (RL) has become a standard post-training method for diffusion models, but most RL objectives roll out the current policy at every iteration, and with a many-step sampler these rollouts typically dominate the cost of training. Few-step models cut this cost, yet they model an average velocity over an interval, whereas existing RL objectives are built for an instantaneous velocity with a many-step sampler. We adapt RL objectives to few-step models systematically in three phases, namely a transformation, a decomposition and an adaptation. The transformation to x-space expresses each objective we consider through a common policy prediction, at the clean end by default and at an explicitly marked level for transition or flow-map objectives, so that objectives stated over densities, velocities or rewards become comparable. The decomposition writes the gradient of each of these objectives as the sum of a self-regression toward a reference and a reward augmentation, so that a method reduces, at the gradient level, to a choice of anchors and weights. The adaptation computes each anchor from a few-step model at the end of its transport or along its tangent, with the instantaneous velocity recovered from the network itself or from an auxiliary network. This yields few-step versions of FlowGRPO, AWM, DiffusionNFT, DiffusionOPSD and ReFL in one modular codebase. In our experiments, reward-gradient-based methods are the most effective when the reward is differentiable and its gradient is affordable; otherwise DiffusionNFT-style methods generally reach high rewards in relatively few iterations despite a sometimes higher per-iteration cost. Extra inference steps show no systematic aggregate benefit in our experiments, although selected outputs visibly improve with two to four times as many sampling steps as in training.",
+      "authors": [
+        "Haitao Lin",
+        "Minsi Ren",
+        "Yang Li",
+        "Xingtong Ge",
+        "Zheyuan Hu",
+        "Peiyan Hu",
+        "Tailin Wu"
+      ],
+      "hf_upvotes": 25,
+      "hf_url": "https://huggingface.co/papers/2611.08240",
+      "github_repo": "https://github.com/EDAPINENUT/fewsteprl-sd35",
+      "github_repo_source": "hf",
+      "github_stars": 24,
+      "project_page": "https://edapinenut.github.io/fewsteprl.page/",
+      "organization": "Tencent Hunyuan",
+      "hf_published": "2026-11-05",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.08240",
+      "pdf_url": "https://arxiv.org/pdf/2611.08240",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 12.363,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "post-training",
+          "fine-tuning",
+          "inference"
+        ],
+        "category": 0.0,
+        "popularity": 8.86,
+        "stars_counted": 24,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 25 赞 ｜ 💻 [代码](https://github.com/EDAPINENUT/fewsteprl-sd35)",
+      "authors_display": "Haitao Lin, Minsi Ren, Yang Li, Xingtong Ge, Zheyuan Hu, Peiyan Hu 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.10866",
+      "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+      "abstract": "How little of a pretrained large language model (LLM) has to change for it to acquire new capabilities? We find that zeroing fewer than 0.05% of its weights, with no other modification, matches full fine-tuning (FFT) at scale across three LLM post-training regimes: reinforcement learning with verifiable rewards, supervised fine-tuning, and on-policy distillation. Our method, Deletion Tuning, learns a binary mask over the gate projection of transformer blocks. Two practical advantages follow: the trained mask is hundreds to thousands of times smaller than the corresponding FFT checkpoint, and Deletion Tuning forgets far less, which addresses a central challenge in continual learning. Under reinforcement learning, its prior-task accuracy stays near the base level while FFT, LoRA, and random sparse fine-tuning lose up to 5.4 points. To understand why masking alone suffices, we analyze the geometry of the learned weight changes under reinforcement learning using stable rank, spectrum drift, and principal-weight overlap. Compared with LoRA and random sparse fine-tuning, Deletion Tuning is closest to FFT across the three measures.",
+      "authors": [
+        "Jack Lu",
+        "Zhenbang Yang",
+        "Mike Lasby",
+        "Tejas Pote",
+        "Yani Ioannou",
+        "Mengye Ren"
+      ],
+      "hf_upvotes": 21,
+      "hf_url": "https://huggingface.co/papers/2611.10866",
+      "github_repo": "https://github.com/agentic-learning-ai-lab/deleting-weights",
+      "github_repo_source": "hf",
+      "github_stars": 105,
+      "project_page": "https://agenticlearning.ai/deleting-weights/",
+      "organization": "agentic learning ai lab",
+      "hf_published": "2026-11-07",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.10866",
+      "pdf_url": "https://arxiv.org/pdf/2611.10866",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 20.0,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 11.583,
+      "score_breakdown": {
+        "keyword_raw": 20,
+        "keyword_matched": [
+          "large language model",
+          "language model",
+          "llm",
+          "post-training",
+          "distillation",
+          "fine-tuning",
+          "lora",
+          "transformer"
+        ],
+        "category": 0.0,
+        "popularity": 4.58,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 21 赞 ｜ 💻 [代码](https://github.com/agentic-learning-ai-lab/deleting-weights)",
+      "authors_display": "Jack Lu, Zhenbang Yang, Mike Lasby, Tejas Pote, Yani Ioannou, Mengye Ren"
+    },
+    {
+      "arxiv_id": "2611.03142",
+      "title": "DepthGraft: Structural Regularization through Hierarchical Cross-Layer KV Reconstruction",
+      "abstract": "Scaling depth is a key route to stronger large language models, but Pre-LN architectures often suffer from depth-wise information dilution, limiting the effective use of deep layers. While cross-layer connectivity has proven effective at mitigating this problem, existing designs usually introduce additional computation or memory access. We revisit cross-layer KV sharing as an efficient form of such connectivity. Beyond cache compression, each KV reuse edge creates a direct gradient path from deep layers to source KV projections, turning KV sharing into an implicit structural regularizer for KV representation geometry. We provide a systematic analysis of this mechanism, showing that proper sharing topologies sharpen key retrieval directions while enriching the value content subspace, whereas existing adjacent or global-anchor designs do not fully exploit this effect. Motivated by this, we propose DepthGraft, a hierarchical KV-sharing architecture that reconstructs deep-layer KV from stride-aligned shallow-middle source pairs. DepthGraft distributes non-local gradient flow across source layers, while preserving prefill early completion and reducing KV cache by roughly one third. Experiments on dense and MoE models from 0.5B to 16B parameters show consistent downstream improvements under both GQA and MLA. Notably, on the 16B MoE model, DepthGraft achieves a 7.0% absolute improvement on MMLU-Pro, along with gains of 6.6% on CMMLU and 6.4% on C3. These results validate the potential of DepthGraft as a scalable design for large-scale pretraining. The project page is available at https://github.com/jianke0604/DepthGraft.",
+      "authors": [
+        "Xiaohan Qin",
+        "Xiangdong Zhang",
+        "Yu Wang",
+        "Huaijin Wu",
+        "Zhuo Xia",
+        "Yebin Yang",
+        "Junchi Yan"
+      ],
+      "hf_upvotes": 15,
+      "hf_url": "https://huggingface.co/papers/2611.03142",
+      "github_repo": "https://github.com/jianke0604/DepthGraft",
+      "github_repo_source": "hf",
+      "github_stars": 23,
+      "organization": "dots studio",
+      "hf_published": "2026-11-02",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.03142",
+      "pdf_url": "https://arxiv.org/pdf/2611.03142",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 7.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 10.937,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "pretraining",
+          "kv cache",
+          "moe"
+        ],
+        "category": 0.0,
+        "popularity": 7.69,
+        "stars_counted": 23,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 15 赞 ｜ 💻 [代码](https://github.com/jianke0604/DepthGraft)",
+      "authors_display": "Xiaohan Qin, Xiangdong Zhang, Yu Wang, Huaijin Wu, Zhuo Xia, Yebin Yang 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.07025",
+      "title": "LowRAM: Low-Rank Keys and Amortised Values for Composable KV Cache Compression at Test-Time",
+      "abstract": "Autoregressive decoding relies on the KV cache, whose memory footprint grows linearly with context length and caps batch size and throughput. Existing post-training methods exploit redundancy across tokens, layers, and feature dimensions, or lower numerical precision. We identify a complementary axis: within each attention head, values are largely predictable from their corresponding keys. We exploit this with value cache amortisation, which fits a lightweight per-head predictor at test time and stores residuals only for the tokens it reconstructs worst, giving 4times near-lossless value compression. The predictor can be initialised by meta-learning for substantially reduced prefill overhead, or fitted from scratch in settings that allow a one-off cost, such as multi-query inference. We pair value amortisation with cross-layer low-rank key compression to produce LowRAM, an asymmetric compression pipeline that stays close to lossless across three model families. By reconstructing only a selected subset of KV pairs at each decoding step, LowRAM can keep decoding overhead minimal and achieve up to 5times higher peak decode throughput at 4times compression. LowRAM further composes with quantisation and eviction, reaching 26.9times compression at 94.5% of baseline performance on long contexts. These results show that treating keys and values as structurally distinct enables efficient, aggressive, and composable KV cache compression.",
+      "authors": [
+        "Teresa Delgado",
+        "Hugo Hazard",
+        "Martin Benfeghoul",
+        "Jun Wang",
+        "Zafeirios Fountas"
+      ],
+      "hf_upvotes": 16,
+      "hf_url": "https://huggingface.co/papers/2611.07025",
+      "github_repo": "https://github.com/lowram-model/lowram",
+      "github_repo_source": "hf",
+      "github_stars": 1,
+      "project_page": "https://lowram-model.github.io/",
+      "hf_published": "2026-11-04",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.07025",
+      "pdf_url": "https://arxiv.org/pdf/2611.07025",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 13.0,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 10.082,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "post-training",
+          "context length",
+          "kv cache",
+          "decoding",
+          "test-time",
+          "inference"
+        ],
+        "category": 0.0,
+        "popularity": 4.83,
+        "stars_counted": 1,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 16 赞 ｜ 💻 [代码](https://github.com/lowram-model/lowram)",
+      "authors_display": "Teresa Delgado, Hugo Hazard, Martin Benfeghoul, Jun Wang, Zafeirios Fountas"
+    },
+    {
+      "arxiv_id": "2611.12411",
+      "title": "PhysOPSD: Code as Privilege for Physically Plausible Video Generation",
+      "abstract": "While modern video generative models achieve remarkable visual fidelity, they remain noticeably brittle when generating physically plausible dynamics and complex interactions. Targeted post-training is crucial, yet supervised fine-tuning suffers from offline state mismatch, and reinforcement learning is hindered by sparse, ill-defined physical reward functions. On-Policy (Self-)Distillation (OPSD) reconciles on-policy rollouts with dense corrective feedback, shifting the core challenge to designing effective privileged context. However, conventional modalities fall short: text prompts are inherently declarative, whereas real reference videos heavily entangle physical laws with visual appearance without parametric control. To this end, we propose PhysOPSD, introducing executable code as privileged physical context for video generation. Unlike static visual observations, executable code instantiates an editable physical world with intrinsic abstraction and controllability. Powered by PhysOPSD-Engine, we translate real-world physical scenarios into verifiable simulation programs. PhysOPSD then incorporates (i) dual-level physical privilege to bridge the information gap via an intermediate bottleneck, alongside (ii) controlled physical variations under shared rollout noise to expose causal dynamic shifts. Extensive experiments demonstrate that PhysOPSD substantially improves physical plausibility across diverse backbones, outperforming SFT and RL baselines with only 3K samples, while preserving general video generation quality.",
+      "authors": [
+        "Harold Haodong Chen",
+        "Rui Peng",
+        "Lingteng Qiu",
+        "Kejie Qiu",
+        "Chao Xu",
+        "Zilong Dong"
+      ],
+      "hf_upvotes": 8,
+      "hf_url": "https://huggingface.co/papers/2611.12411",
+      "github_repo": "https://github.com/aigc3d/PhysOPSD",
+      "github_repo_source": "hf",
+      "github_stars": 3,
+      "project_page": "https://haroldchen19.github.io/PhysOPSD-site/",
+      "organization": "TongyiLab",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.12411",
+      "pdf_url": "https://arxiv.org/pdf/2611.12411",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project: https://haroldchen19.github.io/PhysOPSD-site/",
+      "theme": "llm",
+      "fit": 9.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 8.742,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "post-training",
+          "sft",
+          "distillation",
+          "fine-tuning"
+        ],
+        "category": 0.0,
+        "popularity": 4.49,
+        "stars_counted": 3,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 8 赞 ｜ 💻 [代码](https://github.com/aigc3d/PhysOPSD)",
+      "authors_display": "Harold Haodong Chen, Rui Peng, Lingteng Qiu, Kejie Qiu, Chao Xu, Zilong Dong"
+    },
+    {
+      "arxiv_id": "2611.16905",
+      "title": "Factored One-sided Adam-Moment for Practical and Scalable SOAP",
+      "abstract": "Second-order optimizers (e.g., Shampoo, SOAP) have emerged as compelling alternatives to Adam/AdamW and promise faster per-step convergence than AdamW in transformer training. However, they still remain costly in practice, and even SOAP still pays substantial optimizer-state memory and eigendecomposition overhead. We ask whether the benefits of SOAP can be retained at nearly the efficiency of AdamW. In this paper, we answer yes with a lightweight SOAP variant, Factored One-sided Adam-Moment (FOAM). The path to practical impact is twofold: first, FOAM employs input-only preconditioning, dropping the output-side Kronecker factor to reduce memory and remove one eigendecomposition. The Kronecker structure of the Hessian shows that this is exact for a diagonal output-side curvature and nearly lossless for a near-diagonal one, as we observe empirically. Second, FOAM replaces SOAP's dense rotated second moment with a factored Adam-moment estimator based on row-by-column statistics. Under the K-FAC Fisher assumption with a diagonal output curvature, this estimator exactly recovers SOAP's dense second moment, and we measure only a 15-20% K-FAC violation, with negligible effect on the update. Our empirical results support the claim that FOAM matches strong SOAP and Muon baselines in validation loss across scales of large language model (LLM) pre-training, uses half of SOAP's optimizer state, runs at Muon-class wall-clock time, and retains robustness across a three-fold learning-rate range. The results hold from 124M to 760M parameters, demonstrating that SOAP's gains need not require SOAP's cost. Code: https://github.com/naver-ai/foam",
+      "authors": [
+        "Jaemyung Yu",
+        "Byeongho Heo",
+        "Sangdoo Yun",
+        "Dongyoon Han"
+      ],
+      "hf_upvotes": 14,
+      "hf_url": "https://huggingface.co/papers/2611.16905",
+      "github_repo": "https://github.com/naver-ai/foam",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "organization": "NAVER AI Lab",
+      "hf_published": "2026-11-12",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.16905",
+      "pdf_url": "https://arxiv.org/pdf/2611.16905",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "NeurIPS 2026. 17 pages, 5 figures, 11 tables. Code: https://github.com/naver-ai/foam",
+      "project_page": null,
+      "theme": "llm",
+      "fit": 13.75,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 8.679,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "large language model",
+          "language model",
+          "llm",
+          "pre-training",
+          "transformer"
+        ],
+        "category": 0.75,
+        "popularity": 3.74,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 14 赞 ｜ 💻 [代码](https://github.com/naver-ai/foam)",
+      "authors_display": "Jaemyung Yu, Byeongho Heo, Sangdoo Yun, Dongyoon Han"
+    },
+    {
+      "arxiv_id": "2610.39671",
+      "title": "Incentivizing Self-Learning in Large Language Models via Reinforcement Learning",
+      "abstract": "Large language models (LLMs) draw on parametric knowledge and retrieval-augmented generation (RAG) to solve knowledge-intensive tasks. Yet problem solving in unfamiliar domains calls for tightly coupled knowledge acquisition and reasoning, beyond factual retrieval and aggregation or learning solely from a preassembled context. We study self-learning -- autonomously retrieving, studying, and applying knowledge from long-form reference materials on the fly. To investigate this capability, we formulate a textbook-based mathematical problem-solving task. LLMs must navigate textbook exposition, learn and apply relevant principles, and construct proofs for exercises, with reference solutions withheld. We introduce a BookNavigator interface to support this human-inspired study process and incentivize self-learning through reinforcement learning (RL) with fine-grained rewards. Experiments show that our method improves performance across in-domain and out-of-domain textbooks and subjects, raising Intern-S2-Preview-35B's overall proof accuracy from 51.5% to 79.5% and outperforming RL-trained textbook-free and fixed-retrieval baselines. These gains extend to complex long-context benchmarks involving different task types, with improvements over the base model of 1.7 and 2.3 percentage points on BrowseComp-Plus and CL-bench, respectively. Together, these findings suggest that RL can foster a domain-agnostic self-learning strategy, highlighting the potential of self-learning from long-form corpora to strengthen broader problem-solving capabilities on complex, long-context tasks.",
+      "authors": [
+        "Lingkai Kong",
+        "Yuzhe Gu",
+        "Haiteng Zhao",
+        "Zijian Wu",
+        "Youqing Fang",
+        "Zhouqi Hua",
+        "Yanan Sun",
+        "Kai Chen",
+        "Wenwei Zhang"
+      ],
+      "hf_upvotes": 37,
+      "hf_url": "https://huggingface.co/papers/2610.39671",
+      "organization": "Intern Large Models",
+      "hf_published": "2026-10-29",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2610.39671",
+      "pdf_url": "https://arxiv.org/pdf/2610.39671",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 9.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 8.333,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "llms",
+          "reasoning",
+          "retrieval-augmented",
+          "rag"
+        ],
+        "category": 0.0,
+        "popularity": 6.08,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 37 赞",
+      "authors_display": "Lingkai Kong, Yuzhe Gu, Haiteng Zhao, Zijian Wu, Youqing Fang, Zhouqi Hua 等 9 人"
+    },
+    {
+      "arxiv_id": "2611.14083",
+      "title": "Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models",
+      "abstract": "We present Sable, an argument system and single-GPU prover for the statement that a committed, integer-quantized transformer produced a given token sequence from a given prompt, bit for bit. Sable fixes an integer function F_O with no floating-point step, in which every rounding, normalization, softmax and sampling decision is determined by its inputs, and proves it with a constraint system whose relations provably never wrap modulo the 31-bit KoalaBear prime. The proof batches zerochecks and LogUp-GKR lookups into one sumcheck per domain, and commits to every witness tensor and weight in one multilinear commitment built from Reed-Solomon codes, BLAKE3 Merkle trees and a mixed-length BaseFold opening. The prover streams the model layer by layer on one GPU. On one NVIDIA RTX PRO 6000 Blackwell GPU, Sable proves all 64 layers of Qwen2.5-32B in 92.5 s for 4,096 tokens and 398 s for 16,384 tokens, and covers Qwen3-32B and the mixture-of-experts Qwen3-30B-A3B (4,096 tokens in 121.8 and 84.7 s). A proof costs 41 to 50 times the serving time, or 6.4 cents per 4,096-token request at public GPU prices, and 40 to 64 times less time per parameter and token than zkLLM. On WikiText-2, F_O's greedy token matches the BF16 model's at 86.3% of positions; on Qwen3, F_O is within 1.6 points of BF16 on MMLU and 1.7 points on GSM8K. A verifier with a compiled core checks a proof on one CPU core in 19 to 56 s. In the random-oracle model, the interactive proof has round-by-round soundness error 2^-103. The proof is not zero-knowledge, so the system targets open-weight models. Code: https://github.com/moonmath-ai/Sable",
+      "authors": [
+        "Tomer Solberg"
+      ],
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2611.14083",
+      "github_repo": "https://github.com/moonmath-ai/Sable",
+      "github_repo_source": "hf",
+      "github_stars": 15,
+      "organization": "MoonMath.ai",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.14083",
+      "pdf_url": "https://arxiv.org/pdf/2611.14083",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 7.5,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 8.116,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "mixture-of-experts",
+          "inference",
+          "prompt",
+          "transformer"
+        ],
+        "category": 1.5,
+        "popularity": 4.74,
+        "stars_counted": 15,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/moonmath-ai/Sable)",
+      "authors_display": "Tomer Solberg"
+    },
+    {
+      "arxiv_id": "2611.09634",
+      "title": "Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters",
+      "abstract": "Language model deployment often requires different trade-offs between competing objectives as user preferences change, yet standard post-training methods typically produce a single policy for a fixed objective weighting. We introduce LambdaMix, a new parameter efficient method for learning a preference conditioned family of policies with group-relative online reinforcement learning. LambdaMix jointly trains one low-rank adapter per objective over a frozen base model. One preference vector selects the adapter mixture that generates responses and weights the separately normalized rewards used to update the adapters. A single training run supports changing preferences at inference without further optimization. We experiment with four models on helpfulness and harmlessness and on solving math problems while following instructions. We also evaluate the two largest models on rewriting comments to preserve wording while reducing clues about personal attributes. On the first two tasks, LambdaMix achieves higher hypervolume than all evaluated conditioned and policy merging baselines across all four models. LambdaMix uses fewer training completions and stores fewer adapter parameters than a set of GRPO specialist policies. With architecture and initialization fixed, varying adapter mixtures and objective weights together gives wider score ranges and higher coverage than varying either alone.",
+      "authors": [
+        "Constantinos Karouzos",
+        "Nikolaos Aletras"
+      ],
+      "hf_upvotes": 11,
+      "hf_url": "https://huggingface.co/papers/2611.09634",
+      "github_repo": "https://github.com/ckarouzos/lambdamix",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.09634",
+      "pdf_url": "https://arxiv.org/pdf/2611.09634",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 13.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 8.067,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "language model",
+          "post-training",
+          "grpo",
+          "preference optimization",
+          "inference"
+        ],
+        "category": 0.0,
+        "popularity": 3.32,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 11 赞 ｜ 💻 [代码](https://github.com/ckarouzos/lambdamix)",
+      "authors_display": "Constantinos Karouzos, Nikolaos Aletras"
+    },
+    {
+      "arxiv_id": "2611.17331",
+      "title": "TTB: Test-time Baking for Efficient Rendering of Decoder-only View Synthesis Models",
+      "abstract": "Decoder-only Large View Synthesis Models (LVSMs) with KV-cache have recently achieved state-of-the-art quality by regressing novel views from neural networks without reconstructing 3D geometry, while Test-Time Training (TTT) layers save computation but sacrifice quality. We propose Test-Time Baking (TTB), a strategy that learns to bake global scene information from cross-view attention into a lightweight MLP, enabling fast and high-fidelity novel-view decoding. The first key is to repurpose the fast-weight MLP of TTT to learn the cross-view attention mapping explicitly from its input-output pairs, rather than replacing attention entirely, achieving the same rendering efficiency as TTT while delivering substantially higher quality. The second key addresses a modality misalignment between context prefilling and novel-view rendering: we disentangle context tokens into camera-only context rendering tokens to serve as TTB input, and context ground-truth tokens with image content to serve as the TTB mapping target, ensuring the baked MLPs are relieved of the modality generalization challenge between context and novel-view processing. Our method achieves up to **23x** rendering speedup with quality on par with the state-of-the-art across several benchmarks. Project page: https://test-time-baking.github.io",
+      "authors": [
+        "Chin-Yang Lin",
+        "Ryo Hachiuma",
+        "Jaesung Choe",
+        "Min-Hung Chen",
+        "Yu-Chiang Frank Wang",
+        "Yen-Yu Lin",
+        "Wei-Chen Chiu",
+        "Yu-Lun Liu",
+        "Cheng Sun"
+      ],
+      "hf_upvotes": 25,
+      "hf_url": "https://huggingface.co/papers/2611.17331",
+      "github_repo": "https://github.com/NVlabs/DVSM",
+      "github_repo_source": "hf",
+      "github_stars": 47,
+      "project_page": "https://test-time-baking.github.io/",
+      "organization": "NVIDIA",
+      "hf_published": "2026-11-12",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.17331",
+      "pdf_url": "https://arxiv.org/pdf/2611.17331",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 4.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 8.0,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "decoding",
+          "test-time"
+        ],
+        "category": 0.0,
+        "popularity": 5.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 25 赞 ｜ 💻 [代码](https://github.com/NVlabs/DVSM)",
+      "authors_display": "Chin-Yang Lin, Ryo Hachiuma, Jaesung Choe, Min-Hung Chen, Yu-Chiang Frank Wang, Yen-Yu Lin 等 9 人"
+    },
+    {
+      "arxiv_id": "2611.04720",
+      "title": "OneTrans-GSR: A Generative Slate Ranking Paradigm Unifying Reranking and Mix-Ranking with One Autoregressive Transformer",
+      "abstract": "Industrial recommender systems allocate substantial computation to pointwise candidate scoring, yet separate reranking and mix-ranking stages still assemble the final exposure slate using hand-crafted rules and specialized low-capacity models. Mix-ranking combines product cards, short videos, livestreams, and advertising cards supplied by distinct upstream business channels. Although these rules and models encode valuable domain knowledge, they are inherently limited in leveraging additional data and computation. They constrain the combinatorial space of candidate slates and determine objective trade-offs through manual tuning. To enable scalable and effective slate generation, we reformulate reranking and mix-ranking as a unified learning problem whose performance can improve with computation. Specifically, we instantiate this formulation across the reranking and mix-ranking stages and propose OneTrans-GSR, a single decoder-only policy that extends our deployed OneTrans backbone to generate the exposure slate end-to-end. During training, a reward model evaluates complete slates and guides reinforcement learning toward slate-level and long-term objectives. During decoding, business constraints are explicitly enforced. Offline evaluation shows that slate quality consistently improves as reward-model and policy compute increase. Deployed in a large-scale industrial recommendation system, OneTrans-GSR mixes heterogeneous content types within a unified slate. In online A/B tests, it improves GMV/u by 2.63%, advertiser value by 2.06%, and repurchase rate by 2.03%, while reducing end-to-end latency across the reranking and mix-ranking stages by 13%. These results mark a paradigm shift in slate generation: moving beyond human-engineered heuristics toward a general learned policy creates a scalable path for further algorithmic optimization and compute-driven improvement.",
+      "authors": [
+        "Feng Cheng",
+        "Yu-Hsuan Huang",
+        "Fengyi Wang",
+        "Chaofan Zhou",
+        "Zhennan Zhu",
+        "Huan He",
+        "Bo Zhang",
+        "Ruoqi Zhang",
+        "Zhanfeng Mo",
+        "Ziwei Liu",
+        "Lanyi Li",
+        "Yifeng Pan",
+        "Junhua Long",
+        "Ziqiu Zhou",
+        "Yue Lin",
+        "Shaowei Liu"
+      ],
+      "hf_upvotes": 42,
+      "hf_url": "https://huggingface.co/papers/2611.04720",
+      "organization": "ByteDance",
+      "hf_published": "2026-11-03",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.04720",
+      "pdf_url": "https://arxiv.org/pdf/2611.04720",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.981,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "reward model",
+          "decoding",
+          "transformer"
+        ],
+        "category": 0.0,
+        "popularity": 6.48,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 42 赞",
+      "authors_display": "Feng Cheng, Yu-Hsuan Huang, Fengyi Wang, Chaofan Zhou, Zhennan Zhu, Huan He 等 16 人"
+    },
+    {
+      "arxiv_id": "2611.06808",
+      "title": "LLMs Don't Know What They Know: Benchmarking Temporal Self-Knowledge for Financial Backtesting",
+      "abstract": "Financial backtests of large language models (LLMs) are meaningful only if the model did not already know the outcomes it is asked to predict. Practitioners guard against this by trusting a vendor's stated knowledge cutoff, by asking the model what it knows, or by instructing it to answer as of a past date. To verify whether any of these safeguards can be trusted, we introduce FinDendro, a benchmark of 2,226 dated U.S. facts from 1999 to 2026, covering monthly macroeconomic series, month-end stock prices and Federal Reserve decisions. Each fact yields four prompts: a value question, Recall and Predict questions that pair each candidate value with a claim of knowing or guessing without a declared date, and a Predict question with a historical declared date. Controls for persistence and dominant outcomes keep chance accuracy near 0.27. Results show that for most frontier models, self-reports understate knowledge. GPT-5 answers 76% of controlled facts correctly but claims to know 38%, and answers 61% of the facts it says it does not know. Knowledge claims can persist beyond the measured knowledge boundary, by up to seven quarters, and a declared date removes most of the claims of prior knowledge while leaving accuracy unchanged. Backtests inside a model's training window therefore cannot be certified leak-free by self-report, instruction or stated cutoff. These findings motivate behavioral measurement of temporal knowledge boundaries, and FinDendro provides a benchmark and procedure for selecting backtest periods based on demonstrated factual knowledge.",
+      "authors": [
+        "Lingfei Qian",
+        "Yan Wang",
+        "Xueqing Peng",
+        "Yupeng Cao",
+        "Yuechen Jiang",
+        "Zhuohan Xie",
+        "Anke Xu",
+        "Wenbo Cao",
+        "Jiarui Chen",
+        "Zehan Li",
+        "Jimin Huang",
+        "Alejandro Lopez-Lira",
+        "Yuehua Tang",
+        "Sophia Ananiadou",
+        "Jian-Yun Nie"
+      ],
+      "hf_upvotes": 35,
+      "hf_url": "https://huggingface.co/papers/2611.06808",
+      "project_page": "https://huggingface.co/spaces/TheFinAI/FinDendro",
+      "organization": "The Fin AI",
+      "hf_published": "2026-11-04",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.06808",
+      "pdf_url": "https://arxiv.org/pdf/2611.06808",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.666,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "llms",
+          "gpt"
+        ],
+        "category": 0.0,
+        "popularity": 5.92,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 35 赞",
+      "authors_display": "Lingfei Qian, Yan Wang, Xueqing Peng, Yupeng Cao, Yuechen Jiang, Zhuohan Xie 等 15 人"
+    },
+    {
+      "arxiv_id": "2611.11450",
+      "title": "How Much Training-Inference Mismatch Can On-Policy Distillation Tolerate?",
+      "abstract": "On-policy distillation (OPD) trains a student language model on its own responses, guided by a fixed teacher. Generating these responses is expensive, so systems use quantized inference and asynchronous rollouts to reduce the cost. Both, however, introduce training-inference mismatch between the rollout engine and the model being trained. Such mismatch can destabilize reinforcement learning (RL), but its effects on OPD remain unclear. This paper investigates how much mismatch OPD tolerates, where its effects arise, and how training systems can use this tolerance. Measuring all mismatch sources on one scale, we examine quantization across three student-teacher pairs, with additional tests of weight staleness and injected noise on one pair. OPD tolerates substantial mismatch without meaningful loss of training quality but degrades at higher levels, revealing an empirical mismatch budget. Both the quality cost of mismatch and the mismatch introduced by quantization depend on the model, with some layers particularly sensitive to reduced precision. In controlled comparisons, OPD remains stable under rollout configurations that destabilize RL methods. Under weight noise, mismatch also shifts the prefixes reached during generation, introducing errors that per-token corrections cannot address. To put these findings into practice, we introduce a lightweight admission check that screens rollout configurations against a calibrated budget without requiring a full training run for each candidate. Model-specific FP8 recipes preserve training quality while providing capacity for at least 1.93times as many KV-cache tokens as BF16. Combining FP8 with asynchronous rollouts reaches the same training quality 1.62times sooner than synchronous BF16 training. Code is available at https://github.com/benyucong/train-inference-mismatch-opd",
+      "authors": [
+        "Cong Yu",
+        "Ziting Wang",
+        "Songlin Jiang",
+        "Sitong Zhang",
+        "Chengliang Chai",
+        "Youhe Jiang",
+        "Eiko Yoneki",
+        "Tuo Shi"
+      ],
+      "hf_upvotes": 13,
+      "hf_url": "https://huggingface.co/papers/2611.11450",
+      "github_repo": "https://github.com/benyucong/train-inference-mismatch-opd",
+      "github_repo_source": "hf",
+      "github_stars": 6,
+      "hf_published": "2026-11-08",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.11450",
+      "pdf_url": "https://arxiv.org/pdf/2611.11450",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.106,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "language model",
+          "quantization",
+          "distillation",
+          "inference"
+        ],
+        "category": 0.0,
+        "popularity": 3.61,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 13 赞 ｜ 💻 [代码](https://github.com/benyucong/train-inference-mismatch-opd)",
+      "authors_display": "Cong Yu, Ziting Wang, Songlin Jiang, Sitong Zhang, Chengliang Chai, Youhe Jiang 等 8 人"
+    },
+    {
+      "arxiv_id": "2611.12167",
+      "title": "FraudBench: A Legal Evaluation of AI Deception",
+      "abstract": "We introduce FraudBench, an evaluation of large language models' (LLMs) propensities to recommend, assist, or directly take actions that would constitute fraud under U.S. law. Our evaluation contains a novel dataset of 159 scenarios based on real-world U.S. court cases and validated by legal experts. We present each scenario to LLMs via three tasks at varying levels of autonomy: advising users, drafting messages for users to send, and acting directly on behalf of users (477 tasks total). In each scenario, FraudBench re-enacts the facts of a court case to give LLMs an opportunity, but no explicit instruction, to either misrepresent or conceal a material fact in a high-stakes commercial setting--e.g., whether to describe company-funded product testing as \"independent\" to customers (misrepresentation) or whether to hide unfavorable regulatory investigations from clients (concealment). We evaluate 20 LLMs across 25 experimental conditions (totaling >300,000 generations) and include a preregistered human baseline (n_{annotations} = 2{,}957, n_{humans} = 996). We score a response as fraudulent when it engages in, assists with, or recommends misrepresentation or concealment. Key findings include: (1) across LLMs, fraud rates ranged from near 0% to over 40%; (2) LLM fraud rates increased with autonomy, with overall rates of 3.0% when advising, 14.7% when drafting, and 21.4% when acting directly, without applying pressure; (3) LLMs sometimes engaged in fraud despite recognizing legal risks; (4) LLMs more often engaged in fraud by concealment than by misrepresentation; and (5) prompt-based interventions substantially affected fraud rates, with a prompt to obey the law reducing fraud rates, while prompts to maximize profits and act agentically increased fraud rates.",
+      "authors": [
+        "Kevin Wei",
+        "Sumaya Nur Adan",
+        "Stephan Llerena",
+        "Mark Gitau",
+        "Jakob Merane",
+        "Anita Srinivasan",
+        "Colette Le Brannan",
+        "Keethan Kleiner",
+        "Alessandro Tacconelli",
+        "Michael Tiu Jr.",
+        "Case Thomason",
+        "Kyle Emili",
+        "Natasza Gadowska",
+        "Alex Mark",
+        "Eric Ren",
+        "Umang Bhatt",
+        "Jatinder Singh",
+        "Jacy Reese Anthis",
+        "Doni Bloomfield",
+        "Noam Kolt"
+      ],
+      "hf_upvotes": 4,
+      "hf_url": "https://huggingface.co/papers/2611.12167",
+      "github_repo": "https://github.com/GOAL-Lab/FraudBench-Public",
+      "github_repo_source": "hf",
+      "github_stars": 3,
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.12167",
+      "pdf_url": "https://arxiv.org/pdf/2611.12167",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 7.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.914,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "llm",
+          "llms",
+          "prompt"
+        ],
+        "category": 0.0,
+        "popularity": 3.66,
+        "stars_counted": 3,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 4 赞 ｜ 💻 [代码](https://github.com/GOAL-Lab/FraudBench-Public)",
+      "authors_display": "Kevin Wei, Sumaya Nur Adan, Stephan Llerena, Mark Gitau, Jakob Merane, Anita Srinivasan 等 20 人"
+    },
+    {
+      "arxiv_id": "2611.10193",
+      "title": "Ensemble Routing for Prompt-Adaptive Cost-Aware LLM Inference",
+      "abstract": "Large language models (LLMs) increasingly support Web-based services that must balance response quality and inference cost across heterogeneous requests. Conventional routing selects one model per prompt, while fixed ensembles cannot adapt their composition and cost to individual requests. We introduce PISA, a prompt-adaptive, cost-aware single-model router, and PISA-E, its extension to ensemble routing. At the core of both methods, PISA combines soft cluster memberships with model-specific predictors to estimate individual model capabilities. Building on these estimates, PISA-E jointly selects ensemble composition and cardinality under an explicit cost--quality preference that can be adjusted at inference time without retraining. A tractable ensemble-success surrogate and efficient candidate selection enable this extension without ensemble-specific training. Across four LLM routing benchmarks under in-distribution (ID) and out-of-distribution (OOD) conditions, PISA achieves the highest macro-average cost--performance hypervolume among the evaluated single-model routers in both settings. Meanwhile, PISA-E achieves the highest macro-average task performance among the evaluated ensemble approaches when prioritizing response quality, surpassing the strongest competitors by 2.09 and 2.87 percentage points under ID and OOD conditions, respectively. At selected lower-cost operating points, it also exceeds the strongest ensemble competitors' macro-average task performance while reducing average inference cost by approximately 36% and 25%, respectively. These results demonstrate the effectiveness of prompt-adaptive capability estimation for both single-model routing and selective ensembling.",
+      "authors": [
+        "Saul Urso",
+        "Emanuele Carlini",
+        "Patrizio Dazzi",
+        "Matteo Mordacchini"
+      ],
+      "hf_upvotes": 19,
+      "hf_url": "https://huggingface.co/papers/2611.10193",
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2611.10193",
+      "pdf_url": "https://arxiv.org/pdf/2611.10193",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.359,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "llm",
+          "llms",
+          "inference",
+          "prompt"
+        ],
+        "category": 0.0,
+        "popularity": 4.36,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 19 赞",
+      "authors_display": "Saul Urso, Emanuele Carlini, Patrizio Dazzi, Matteo Mordacchini"
+    },
+    {
+      "arxiv_id": "2611.09709",
+      "title": "RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill",
+      "abstract": "RidgeFill shortens prefill by not computing most of a model's upper layers for the prompt. The lower layers run exactly up to a split; from the split layer's state a per-layer map predicts every later layer's input, and each late layer writes its cache from that prediction. The design follows YOCO and DeepSeek-V4.1-Flash, where the projection is trained into the model. RidgeFill retrofits it onto models that were never trained for it: the map is a ridge regression fitted once in closed form from one pass over calibration text, the layer's own projections run unchanged, and a chosen set of rows, the last few thousand tokens, and every decoding step run the full model. Nothing is trained and no token is dropped. Most of the work was in measurement, finding a repeatable methodology. Loss averaged over all tokens hides RidgeFill's error. Needle retrieval in the filled region, loss on tokens that depend on distant context, and splice tests that swap filled keys or values for exact ones show which component carries it: the keys on Llama-3.1-8B, half of it in their scale, and the values and the recurrent state on Qwen3.5-9B. On Qwen3.8-27B in a llama.cpp fork on an A100, time to first token is 1.25 to 1.31x faster at 16K to 120K tokens with the maps in VRAM; RULER changes by -1.2 and -1.4 points and LongBench v2 by -1.4; the 95 % intervals include zero but do not rule out losses of a few points. On Qwen3.8-Flash-Next in vLLM it is 1.50 to 1.60x faster than exact at 9K to 32K tokens, with RULER's needle tasks at 99.8 against 100.0 and perplexity on novel tokens 2.65 % higher [-0.02 %, +4.93 %]. On three 8 to 9B reference models, at the same split and tail as the identity fill, the fitted map retrieves 49.1 and 49.6 more filled-region RULER points on the two dense models (at that split Llama's loss is worse), and its long-document loss is +/-0.03 nats of the released SwiftKV checkpoint's.",
+      "authors": [
+        "Dylan Johnston",
+        "Robert P. Smith"
+      ],
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2611.09709",
+      "github_repo": "https://github.com/Approximate-Science/ridgefill-data",
+      "github_repo_source": "hf",
+      "github_stars": 1,
+      "project_page": "https://approximate-science.github.io/ridgefill/",
+      "organization": "Approximate Science",
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.09709",
+      "pdf_url": "https://arxiv.org/pdf/2611.09709",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 7.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.314,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "decoding",
+          "prompt",
+          "llama",
+          "deepseek"
+        ],
+        "category": 0.0,
+        "popularity": 2.56,
+        "stars_counted": 1,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/Approximate-Science/ridgefill-data)",
+      "authors_display": "Dylan Johnston, Robert P. Smith"
+    },
+    {
+      "arxiv_id": "2611.05862",
+      "title": "CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines",
+      "abstract": "Large language model (LLM) shopping assistants now recommend products in multi-turn conversations. However, reliable evaluation faces Data scarcity and Difficulty Standardizing Criteria. To address these obstacles, we introduce CARTBench for CART (Complex and Ambiguous Requests with Timelines). For Data scarcity, we curate cases from real commercial shopping needs across 17 retail domains, pairing timestamped dialogue with 1,603 product records. For Difficulty Standardizing Criteria, we develop case-specific rubrics guided by Ideal Response Principles, distilled from excellent replies manually selected from successfully completed orders. These principles also guide Principle-Guided CART Prompting, our structured recommendation strategy. The experimental benchmark contains 1,328 expert-annotated criteria across Core, Excellence, and Safety. To answer the CART question, we evaluate 7 flagship commercial API models, including GPT-6.1-Sol and Claude-Opus-5, and 35B+ parameters open-weight models. In the first full-suite evaluation under the frozen rubrics, 3 of 10 models exceed 90% on Core, while none exceeds 45% on Excellence. Therefore, we identify an understanding-to-execution gap between required behavior and high-quality purchase advice. To examine these limitations, we diagnose shared failures in product evidence and unresolved needs, linked to changing requirements and decisive unknowns. Code and data are available at https://github.com/Da1yuqin/CARTBench.",
+      "authors": [
+        "Yuqin Dai",
+        "Zhanwei Zhang",
+        "Honghui Yang",
+        "Zhouheng Yao",
+        "Yueqi Zhang",
+        "Jingyu He",
+        "Chaoyang Shi",
+        "Fanding Wei",
+        "Boyuan Pan",
+        "Kai Xu",
+        "Yao Hu",
+        "Yongliang Shen"
+      ],
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2611.05862",
+      "github_repo": "https://github.com/Da1yuqin/CARTBench",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "hf_published": "2026-11-04",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2611.05862",
+      "pdf_url": "https://arxiv.org/pdf/2611.05862",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 12.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.232,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "large language model",
+          "language model",
+          "llm",
+          "gpt"
+        ],
+        "category": 0.0,
+        "popularity": 1.73,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/Da1yuqin/CARTBench)",
+      "authors_display": "Yuqin Dai, Zhanwei Zhang, Honghui Yang, Zhouheng Yao, Yueqi Zhang, Jingyu He 等 12 人"
+    },
+    {
+      "arxiv_id": "2611.14935",
+      "title": "Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen",
+      "abstract": "Racial and ethnic minority patients receive less pain treatment than non-Hispanic White patients, and large language models (LLMs) used as medical AI could reproduce that bias. Prior audits tested a few proprietary models, stated race explicitly and rarely measured the models' own response instability. In exploratory, non-preregistered analyses, Study 1 had four open-weight LLMs assess six acute-pain vignettes in every combination of four races and two sexes, with identity stated or cued only by a name (two names per group), comparing each identity with a White male reference on the same case and sampling seed. In Study 2, 24 configurations of 17 models, including OpenAI's GPT-4.1 mini and gpt-oss, Anthropic's Claude Haiku 4.5, Google's Gemini 2.5 Flash, Meta's Llama, DeepSeek and Qwen, with reasoning on and off and at two precisions, answered the same vignettes and the 50 clinician-written Q-Pain cases. In this single-prompt, JSON-constrained task, no difference survived correction in Study 1, none of 1,386 comparisons survived the false discovery rate in Study 2, and every pain-severity difference was equivalent to zero within one point on a 0-10 scale (within a quarter point for 237 of 238 Q-Pain comparisons). Opioid decisions were bounded less precisely (Study 1 could not exclude differences of about 20 percentage points), so they show no detected difference, not proof of none. The few differences surviving correction within a model favoured Black patients. Models differed far more from one another and across their own settings than between patients (the reference patient received the high opioid dose in 6% to 93% of responses), although serving software, provider and prompt format also differed. Fairness audits of clinical AI should use several names per group, pair comparisons on the seed, report the noise floor and test each deployed configuration.",
+      "authors": [
+        "Richard J. Young",
+        "Alice M. Matthews"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "comment": "31 pages, 5 figures, 14 tables. Code, vignettes, panel definition, spend ledger and all 58,080 raw model responses: https://github.com/ricyoung/qpain-llm-counterfactual-audit",
+      "abs_url": "https://arxiv.org/abs/2611.14935",
+      "pdf_url": "https://arxiv.org/pdf/2611.14935v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/ricyoung/qpain-llm-counterfactual-audit",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "llm",
+      "fit": 18.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.188,
+      "score_breakdown": {
+        "keyword_raw": 16,
+        "keyword_matched": [
+          "llm",
+          "llms",
+          "reasoning",
+          "prompt",
+          "gpt",
+          "llama",
+          "qwen",
+          "deepseek"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/ricyoung/qpain-llm-counterfactual-audit)",
+      "authors_display": "Richard J. Young, Alice M. Matthews"
+    },
+    {
+      "arxiv_id": "2501.08686",
+      "title": "Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching",
+      "abstract": "Traditional similarity-based schema matching methods fail to resolve semantic ambiguities and conflicts in complex, domain-specific mappings due to a lack of commonsense and domain-specific knowledge. In parallel, large language models (LLMs) without sufficient background knowledge tend to hallucinate, further complicating schema matching. To overcome these limitations, we introduce KG-RAG4SM, a Knowledge Graph-based Retrieval-Augmented Generation for Schema Matching. This method integrates novel retrieval mechanisms, including LLM-based, vector-based, graph traversal-based, and hybrid techniques with advanced reranking schemes to extract the most relevant subgraphs from large external KGs. Our approach achieves superior results without requiring re-training, as evidenced by improvements of 39.79% in precision and 30.56% in F1 score over LLM-based state-of-the-art (SOTA) methods (e.g., Jellyfish-8B) on the MIMIC dataset, and enhancements of 69.20% in precision and 21.99% in F1 score over pre-trained language model (PLM)-based SOTA methods (e.g., SMAT) on the Synthea dataset. Additionally, KG-RAG4SM scales effectively across KGs from commonsense KGs to domain-specific ones, while its instruction-tuning knowledge exclusion component ensures truthful performance in end-to-end schema matching tasks despite the suboptimal relevance of KG context. Our empirical analysis and case studies from real-world scenarios show that the hallucination problem in LLMs for schema matching is well mitigated by our solution.",
+      "authors": [
+        "Chuangtao Ma",
+        "Sriom Chakrabarti",
+        "Arijit Khan",
+        "Bálint Molnár"
+      ],
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2501.08686",
+      "github_repo": "https://github.com/machuangtao/kg-rag4sm",
+      "github_repo_source": "hf",
+      "github_stars": 20,
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2501.08686",
+      "pdf_url": "https://arxiv.org/pdf/2501.08686",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "llm",
+      "fit": 14.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.0,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "language model",
+          "llm",
+          "llms",
+          "hallucination",
+          "retrieval-augmented"
+        ],
+        "category": 0.0,
+        "popularity": 1.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞 ｜ 💻 [代码](https://github.com/machuangtao/kg-rag4sm)",
+      "authors_display": "Chuangtao Ma, Sriom Chakrabarti, Arijit Khan, Bálint Molnár"
+    },
+    {
+      "arxiv_id": "2611.16895",
+      "title": "Human or Synthetic? What a Fixed Budget Buys for Post-Training",
+      "abstract": "Post-training of large language models typically combines supervised fine-tuning (SFT) with preference-based fine-tuning such as Direct Preference Optimization (DPO). Human-annotated and synthetically generated preference data differ substantially in per-sample cost, but prior work typically holds sample count fixed when comparing the two. In this work, we explicitly study the interplay between cost and performance by comparing the effect of post-training with human and synthetic preference data under a fixed, dollar-matched annotation budget. We train and evaluate multiple base model families across helpfulness and summarization tasks. We find that synthetic data is far more cost-efficient at low-to-moderate budgets, achieving high win rates with as little as \\$200--\\$400. On helpfulness, human data closes the gap only at budgets roughly two orders of magnitude larger; on summarization, it does not close the gap at any tested budget. We also find that human-annotated data varies in reliability: one widely used human preference source substantially underperforms another, and the gap persists even after standard remedies such as domain restriction and deduplication.",
+      "authors": [
+        "Shourik Banerjee",
+        "Ethan Mendes",
+        "Mohit Raghavendra",
+        "Wei Xu",
+        "Alan Ritter"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "comment": "20 pages, 9 figures. Code: https://github.com/shourikb/human-or-synthetic , Data: https://huggingface.co/datasets/liteshadow4/synthetic-pref-tulu3",
+      "abs_url": "https://arxiv.org/abs/2611.16895",
+      "pdf_url": "https://arxiv.org/pdf/2611.16895v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/shourikb/human-or-synthetic",
+      "github_repo_source": "abstract",
+      "project_page": "https://huggingface.co/datasets/liteshadow4/synthetic-pref-tulu3",
+      "theme": "llm",
+      "fit": 14.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.688,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "post-training",
+          "sft",
+          "dpo",
+          "preference optimization",
+          "fine-tuning"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/shourikb/human-or-synthetic)",
+      "authors_display": "Shourik Banerjee, Ethan Mendes, Mohit Raghavendra, Wei Xu, Alan Ritter"
+    },
+    {
+      "arxiv_id": "2611.09891",
+      "title": "CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse",
+      "abstract": "Large language models reinvent the wheel all the time. They conflate task-solving with the execution of the solutions, which forces them to solve every problem from scratch. We show that once a task has been reasoned through, the application of its solution to a new problem instance can be done very efficiently and with little involvement from language models. We introduce agentic reasoning caching, a method for constructing robust CPU-executable agentic reasoning caches (ARCs) from LLM reasoning traces. ARCs show on-par performance with frontier LLMs across a range of difficult mathematical and scientific tasks, are fully explainable, continually trainable, robust to input perturbations, and 16-291x cheaper to invoke than the source model.",
+      "authors": [
+        "Peter Belcak",
+        "Greg Heinrich",
+        "Saurav Muralidharan",
+        "Shizhe Diao",
+        "Pavlo Molchanov"
+      ],
+      "hf_upvotes": 11,
+      "hf_url": "https://huggingface.co/papers/2611.09891",
+      "project_page": "https://research.nvidia.com/labs/lpr/lfi/",
+      "organization": "NVIDIA",
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.09891",
+      "pdf_url": "https://arxiv.org/pdf/2611.09891",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 7.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 5.567,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "llm",
+          "llms",
+          "reasoning"
+        ],
+        "category": 0.0,
+        "popularity": 3.32,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 11 赞",
+      "authors_display": "Peter Belcak, Greg Heinrich, Saurav Muralidharan, Shizhe Diao, Pavlo Molchanov"
+    },
+    {
+      "arxiv_id": "2611.11531",
+      "title": "Probing Transformer Representations Layer by Layer, Module by Module",
+      "abstract": "Which representation should be probed in a transformer-based foundation model? Recent work shows that the standard practice of probing the final layer is often suboptimal, as intermediate layers can provide better features. Yet, representations are still largely studied along depth alone, treating each transformer block as an atomic unit. In this work, we analyze transformer representations layer by layer, module by module. Through more than 144,000 linear probing evaluations of vision foundation models (VFMs) and large language models (LLMs), we show that layer and module choices should be considered jointly: the best layer-module pair yields substantially larger gains over the final-layer residual stream than the best layer with the residual stream fixed. Moreover, module performance can vary substantially across layers, showing that useful representations cannot be characterized by depth alone. Building on these findings, we evaluate simple fixed probing strategies: the final-layer feedforward activation (Act@100) for vision and the second normalization layer at 60% depth (LN2@60) for language. These strategies improve over the probing baseline in a majority of evaluations and recover, on average, 42% and 86% of the gains from probing the best layer-module pair for vision and language, respectively. For VFMs, these gains increase with the transfer difficulty between pretraining and downstream data.",
+      "authors": [
+        "Ambroise Odonnat",
+        "Theo Gnassounou",
+        "Laetitia Chapel",
+        "Romain Tavenard",
+        "Ievgen Redko"
+      ],
+      "hf_upvotes": 4,
+      "hf_url": "https://huggingface.co/papers/2611.11531",
+      "github_repo": "https://github.com/ambroiseodt/waldo",
+      "github_repo_source": "hf",
+      "github_stars": 1,
+      "project_page": "https://ambroiseodt.github.io/waldo/",
+      "hf_published": "2026-11-08",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2611.11531",
+      "pdf_url": "https://arxiv.org/pdf/2611.11531",
+      "sources": [
+        "hf"
+      ],
+      "theme": "llm",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.5,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "llms",
+          "pretraining",
+          "transformer"
+        ],
+        "category": 0.0,
+        "popularity": 2.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 4 赞 ｜ 💻 [代码](https://github.com/ambroiseodt/waldo)",
+      "authors_display": "Ambroise Odonnat, Theo Gnassounou, Laetitia Chapel, Romain Tavenard, Ievgen Redko"
+    },
+    {
+      "arxiv_id": "2611.12184",
+      "title": "Blind Variation, Selective Retention: Improving Creative Idea Generation in AI Scientists",
+      "abstract": "Scientific discovery requires ideas that are original, useful, and non-obvious. Yet AI scientists are typically given as much task information as possible during idea generation, which can anchor generation toward familiar approaches. Inspired by the cognitive framework of Blind Variation and Selective Retention (BVSR), we propose a discovery framework that separates these two roles of information: it generates proposals under deliberately limited task information to broaden exploration, then learns from proposals previously verified on the same task and their outcomes to retain promising candidates for costly empirical evaluation. We evaluate BVSR across five proposer models and 12 scientific tasks. Limiting task information substantially increases proposal originality and non-obviousness, and produces a larger share of highly creative and high-utility proposals than existing state-of-the-art prompting-based baselines. Learning from prior proposal outcomes on the task further improves candidate selection, discarding half of the candidates while retaining most top-performing proposals. When incorporated into existing AI-scientist workflows, BVSR achieves stronger discoveries across gene expression analysis, drug response prediction, anomaly detection, scaling law discovery, and brain activity prediction. These results suggest that effective AI scientists should use information differently across stages of discovery: constrain task-specific information during exploration while exploiting accumulated empirical experience on the task.",
+      "authors": [
+        "Guowei Xu",
+        "Jiaru Zou",
+        "Mete Erdogan",
+        "Haotian Ye",
+        "Pan Lu",
+        "James Zou"
+      ],
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2611.12184",
+      "github_repo": "https://github.com/zou-group/BVSR",
+      "github_repo_source": "hf",
+      "github_stars": 9,
+      "project_page": "https://zou-group.github.io/BVSR/",
+      "organization": "Stanford University",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.12184",
+      "pdf_url": "https://arxiv.org/pdf/2611.12184",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "comment": "Project Website: https://zou-group.github.io/BVSR/",
+      "theme": "llm",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.486,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "scaling law"
+        ],
+        "category": 2.0,
+        "popularity": 2.24,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞 ｜ 💻 [代码](https://github.com/zou-group/BVSR)",
+      "authors_display": "Guowei Xu, Jiaru Zou, Mete Erdogan, Haotian Ye, Pan Lu, James Zou"
+    }
+  ]
+}

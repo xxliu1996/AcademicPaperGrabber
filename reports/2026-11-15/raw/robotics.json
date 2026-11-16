@@ -1,0 +1,1470 @@
+{
+  "generated_at": "2026-11-16T05:28:52.259265+00:00",
+  "theme": "robotics",
+  "theme_title": "机器人与具身智能",
+  "theme_subtitle": "VLA、操作与运动控制、人形机器人、仿真到真机",
+  "accent": "#7a3a5a",
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 189,
+  "measured_heat_count": 15,
+  "papers": [
+    {
+      "arxiv_id": "2611.12177",
+      "title": "Embodied First Exam",
+      "abstract": "Early successes on agentic robotics point to a potential paradigm shift toward using coding agents to control robots. Existing robotics benchmarks are built around visuomotor policy learning, leaving it open whether coding agents can reliably control diverse robots under physical-world constraints. We therefore introduce the Embodied First Exam, a unified, comprehensive, and agent-native evaluation framework where coding agents can choose their own control approach: direct control, code to control, or train a policy to control. We hope it serves as a first exam for coding agents before they enter the physical world, with 1,156 tasks in 35 suites on 47 robots, including 9 new suites that go beyond pick-and-place to spatial puzzles, dexterous manipulation, multi-robot interaction, dynamic whole-body control, and sim-to-sim engineering. Each task can be run in up to three evaluation settings. The Standard Setting mimics the real world: the agent receives only sensor observations and, by default, cannot reset the environment. Its Realtime variant keeps the environment running while the agent reasons. The Privileged Setting gives the agent access to the full simulator state and unlimited resets, allowing it to search for an oracle solution for training purposes. Success rates in this setting serve as an approximate upper bound. On the 456 core tasks, the strongest of eight agents, GPT-6 Astra in Codex, achieves a success rate of 34% in the Standard Setting, leaving much room for improvement. To see where agents fail, we label the stage at which failed attempts go wrong and compare failures across agents, settings, and stage categories.",
+      "authors": [
+        "Kangrui Wang",
+        "Qineng Wang",
+        "Changhe Chen",
+        "Pingyue Zhang",
+        "Chi Gui",
+        "Feishi Wang",
+        "Canyu Chen",
+        "Wenli Xiao",
+        "Xiaoyu Huang",
+        "Tonghe Zhang",
+        "Linjie Li",
+        "Zihan Wang",
+        "Minyeong Kim",
+        "Yiyou Sun",
+        "Mingkai Deng",
+        "Jinyu Hou",
+        "Qi Zhu",
+        "Han Liu",
+        "Eric P. Xing",
+        "Huaxiu Yao",
+        "Zhiwen Fan",
+        "Yuejiang Liu",
+        "Dawn Song",
+        "Pieter Abbeel",
+        "Li Fei-Fei",
+        "Jiajun Wu",
+        "Yuke Zhu",
+        "Guanya Shi",
+        "Ruohan Zhang",
+        "Manling Li"
+      ],
+      "hf_upvotes": 30,
+      "hf_url": "https://huggingface.co/papers/2611.12177",
+      "github_repo": "https://github.com/mll-lab-nu/embodied-first-exam",
+      "github_repo_source": "hf",
+      "github_stars": 279,
+      "project_page": "https://www.embodied-first-exam.ai/",
+      "organization": "MLL Lab",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.12177",
+      "pdf_url": "https://arxiv.org/pdf/2611.12177",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "Preprint version",
+      "theme": "robotics",
+      "fit": 26.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 20.165,
+      "score_breakdown": {
+        "keyword_raw": 24,
+        "keyword_matched": [
+          "robot",
+          "robots",
+          "robotics",
+          "manipulation",
+          "dexterous",
+          "whole-body",
+          "embodied"
+        ],
+        "category": 2.75,
+        "popularity": 11.48,
+        "stars_counted": 279,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 30 赞 ｜ 💻 [代码](https://github.com/mll-lab-nu/embodied-first-exam)",
+      "authors_display": "Kangrui Wang, Qineng Wang, Changhe Chen, Pingyue Zhang, Chi Gui, Feishi Wang 等 30 人"
+    },
+    {
+      "arxiv_id": "2611.12806",
+      "title": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
+      "abstract": "Tactile sensing is an indispensable modality for contact-rich dexterous manipulation, a capability that hints at the ultimate frontiers of embodied intelligence. However, commercially available tactile sensors are still at a relatively early stage of development, with each type of sensor offering irreplaceable strengths alongside its own drawbacks. A key challenge is thus to free tactile understanding from sensor-specific physics, so that embodied models can effectively leverage heterogeneous tactile data. To this end, we develop LingBot-Touch, a tactile foundation model characterized by the following properties. (i) Our model yields a unified representation across different tactile sensors (i.e., piezoresistive, magnetic, and visuotactile sensors), and is easily extensible to new sensor types. (ii) The resulting tactile tokens are plug-and-play: they can be seamlessly integrated into policy models across paradigms, from diffusion policy to vision-language-action (VLA) models such as π_{0.5} and LingBot-VLA, consistently enhancing manipulation dexterity. (iii) Extensive experiments, spanning simulation and real-robot deployments across multiple hardware platforms, demonstrate that our tactile representation substantially benefits complex manipulation tasks while maintaining strong computational efficiency. We believe the findings in this work demonstrate the potential of leveraging cross-sensor data to scale tactile learning, and offer encouraging insights for the design of future hardware and embodied models.",
+      "authors": [
+        "Bing Han",
+        "Yichuan Peng",
+        "Haoyu Dong",
+        "Yuanmeng Hu",
+        "Yongyi Jia",
+        "Fangjing Wang",
+        "Kecheng Zheng",
+        "Yiming Zhang",
+        "Yanhong Zeng",
+        "Xiaoqing Zhang",
+        "Chen Song",
+        "Rundong Zou",
+        "Anqi Dong",
+        "Yuan Guan",
+        "Ka Leong Cheng",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Nan Xue",
+        "Wei Ning"
+      ],
+      "hf_upvotes": 104,
+      "hf_url": "https://huggingface.co/papers/2611.12806",
+      "github_repo": "https://github.com/Robbyant/lingbot-touch",
+      "github_repo_source": "hf",
+      "github_stars": 605,
+      "project_page": "https://technology.robbyant.com/lingbot-touch",
+      "organization": "Robbyant",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.12806",
+      "pdf_url": "https://arxiv.org/pdf/2611.12806",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "theme": "robotics",
+      "fit": 28.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 19.198,
+      "score_breakdown": {
+        "keyword_raw": 26,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "manipulation",
+          "dexterous",
+          "embodied",
+          "tactile"
+        ],
+        "category": 2.0,
+        "popularity": 10.2,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 104 赞 ｜ 💻 [代码](https://github.com/Robbyant/lingbot-touch)",
+      "authors_display": "Bing Han, Yichuan Peng, Haoyu Dong, Yuanmeng Hu, Yongyi Jia, Fangjing Wang 等 19 人"
+    },
+    {
+      "arxiv_id": "2611.10771",
+      "title": "WorldFoundry: Towards Unified Infrastructure for World Intelligence",
+      "abstract": "Visual generative models increasingly blur the line between synthesizing observations and simulating environments. Yet visual plausibility alone does not constitute successful world modeling: compelling outputs may lack persistent state, physical dynamics, or causally consistent responses to interactions. We define a generative world model as a predictive dynamical system that maintains a persistent, history-conditioned representation of an environment, updates that representation in response to actions or interventions, and generates temporally coherent trajectories that reflect outcomes under observed and counterfactual interventions. From this definition, we derive an intelligence-oriented framework spanning perceptual grounding, persistent state modeling, controllable transformation, dynamics-aware prediction, and closed-loop interaction. We present WorldFoundry, open-source infrastructure for reproducible inference and evaluation across video, 3D and 4D, embodied action, and interactive world systems. WorldFoundry unifies model and benchmark discovery, runtime and asset preparation, execution orchestration, artifact management, and interactive visualization, while modality-specific adapters preserve native inputs, execution semantics, output representations, and evaluation protocols. Explicit manifests, durable artifact contracts, and evidence-aware scorecards separate execution readiness from evaluative claims, making each claim traceable to its supporting artifacts. The catalog contains 270 model entries, 74 benchmarks, and 62 registered metric entries, with readiness and execution evidence recorded separately. WorldFoundry enables reproducible comparison of persistent, controllable dynamics across heterogeneous systems, advancing the field from perceptual synthesis toward measurable world intelligence.",
+      "authors": [
+        "Juanxi Tian",
+        "Jiadong Hou",
+        "Baiang Li",
+        "Xin Lin",
+        "Zhengbo Jiao",
+        "Weijia Zhang",
+        "Yeying Jin",
+        "Truong Nguyen",
+        "Haitian Zheng",
+        "Zhifei Zhang",
+        "Jianfei Yang",
+        "Ming-Hsuan Yang",
+        "Felix Heide",
+        "Wei Xiong",
+        "Enze Xie",
+        "Wanhua Li"
+      ],
+      "hf_upvotes": 58,
+      "hf_url": "https://huggingface.co/papers/2611.10771",
+      "github_repo": "https://github.com/OpenEnvision/WorldFoundry",
+      "github_repo_source": "hf",
+      "github_stars": 352,
+      "project_page": "https://openenvision.org/WorldFoundry/",
+      "organization": "OpenEnvision",
+      "hf_published": "2026-11-07",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.10771",
+      "pdf_url": "https://arxiv.org/pdf/2611.10771",
+      "sources": [
+        "hf"
+      ],
+      "theme": "robotics",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 17.116,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "embodied",
+          "world model"
+        ],
+        "category": 0.0,
+        "popularity": 13.62,
+        "stars_counted": 352,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 58 赞 ｜ 💻 [代码](https://github.com/OpenEnvision/WorldFoundry)",
+      "authors_display": "Juanxi Tian, Jiadong Hou, Baiang Li, Xin Lin, Zhengbo Jiao, Weijia Zhang 等 16 人"
+    },
+    {
+      "arxiv_id": "2611.01729",
+      "title": "ODE Policy: Robot Learning via Action Dynamics, Not Actions",
+      "abstract": "Most robot policies, whether trained by imitation learning (IL) or reinforcement learning (RL), map observations to action values at discrete control steps and leave the continuity of physical motion to be learned implicitly. We propose ODE policy, which learns the dynamics of the action rather than the action itself. A neural ordinary differential equation (ODE) learns the vector field of the action by matching the integrated actions to the targets over short action chunks in IL and single control steps in RL. A lightweight diversity head captures multi-modal behavior by randomizing the direction of the field. At deployment, each action is integrated from the previous one, so the executed trajectory is continuous by construction. We evaluate it as a visuomotor policy, as the action head of vision-language-action (VLA) and world action models (WAMs), and as the actor of model-based RL against 14 baselines on unimanual, bimanual, dexterous, locomotion, and loco-manipulation tasks. In IL, against flow matching, it reaches 5.9times the success, 5.4times the generalization, and 3.9times the mode balance after one epoch, and generates actions 10.8times faster. It mostly moves more smoothly than human demonstrations. On 14 real-world tasks across single-arm, dual-arm, dexterous, and humanoid robots, it achieves the highest success rate. In RL, it further speeds up SuperMimic for humanoid motion tracking and smooths its actions. Efficient in learning, data, parameters, and execution, ODE policy offers a promising path to scaling robot learning.",
+      "authors": [
+        "Jindou Jia",
+        "Jingliang Li",
+        "Kuangji Zuo",
+        "Tuo An",
+        "Yuxuan Hu",
+        "Mengfei Zhao",
+        "Bofan Lyu",
+        "Jiaqi Bai",
+        "Daoyuan Zhu",
+        "Hengyu Dai",
+        "Junpeng Zhang",
+        "Jianfei Yang"
+      ],
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2611.01729",
+      "github_repo": "https://github.com/NTUMARS/ODE-POLICY",
+      "github_repo_source": "hf",
+      "github_stars": 119,
+      "project_page": "https://ntumars.github.io/ODE/",
+      "organization": "MARS Lab",
+      "hf_published": "2026-11-01",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.01729",
+      "pdf_url": "https://arxiv.org/pdf/2611.01729",
+      "sources": [
+        "hf"
+      ],
+      "theme": "robotics",
+      "fit": 33.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 16.995,
+      "score_breakdown": {
+        "keyword_raw": 33,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "robots",
+          "manipulation",
+          "dexterous",
+          "humanoid",
+          "locomotion",
+          "imitation learning"
+        ],
+        "category": 0.0,
+        "popularity": 6.74,
+        "stars_counted": 119,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞 ｜ 💻 [代码](https://github.com/NTUMARS/ODE-POLICY)",
+      "authors_display": "Jindou Jia, Jingliang Li, Kuangji Zuo, Tuo An, Yuxuan Hu, Mengfei Zhao 等 12 人"
+    },
+    {
+      "arxiv_id": "2611.17060",
+      "title": "Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors",
+      "abstract": "Large foundation models such as GPT-6 Astra and Claude Fable 5.1 have recently been shown to control robots directly from visual observations. They nevertheless remain brittle on long-horizon, contact-rich tasks in real-world environments. Further progress depends on two complementary resources: demonstrations of human behavior that supervise how tasks are performed, and interactive environments in which policies can be rolled out, evaluated, and improved in closed loop. Language models have advanced along well-characterized scaling laws; the corresponding question for physical AI is how capability scales with environments and behaviors, which first requires identifying which data to scale and how to produce and reuse such data continuously. To address this question, we introduce Ropedia Xperience 2, comprising 1,589 released metric-scale 3D scans and a collection of 4,230 egocentric recordings of 74 tasks (131 hours). We further show that each capture can be repurposed for robot learning: scenes are converted into physically interactive simulation environments, human motion is retargeted to whole-body robot trajectories, and additional robot behaviors are obtained through virtual teleoperation and automated long-horizon trajectory generation. We propose this joint capture of environments and behaviors as a gold standard for physical AI data collection, laying a data foundation for establishing scaling laws over environments and behaviors.",
+      "authors": [
+        "Hao Li",
+        "Fangzhou Hong",
+        "Zhaoxi Chen",
+        "Hui En Pang",
+        "Kairui Hu",
+        "Mingze Sun",
+        "Runmao Yao",
+        "Xinhao Ji",
+        "Xiyuan Zheng",
+        "Xuanli Chen",
+        "Yalun Dai",
+        "Yap Kim Hui",
+        "Dingwen Zhang",
+        "Yuanyuan Gao",
+        "Ziang Cao",
+        "Cheng Huang Yean",
+        "Jackson Peng",
+        "Rui Duan",
+        "Yaobo Liu",
+        "Zetong Wang",
+        "Ziwei Liu"
+      ],
+      "hf_upvotes": 31,
+      "hf_url": "https://huggingface.co/papers/2611.17060",
+      "github_repo": "https://github.com/Ropedia/Ropedia-Xperience-2",
+      "github_repo_source": "hf",
+      "github_stars": 22,
+      "project_page": "https://ropedia.com/xperience/2-research/",
+      "organization": "Ropedia",
+      "hf_published": "2026-11-12",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.17060",
+      "pdf_url": "https://arxiv.org/pdf/2611.17060",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "https://ropedia.com/xperience/2-research",
+      "theme": "robotics",
+      "fit": 18.75,
+      "alt_theme": "wearable-xr",
+      "routed_by": "topic",
+      "score": 16.018,
+      "score_breakdown": {
+        "keyword_raw": 18,
+        "keyword_matched": [
+          "robot",
+          "robots",
+          "whole-body",
+          "teleoperation",
+          "physical ai"
+        ],
+        "category": 0.75,
+        "popularity": 9.33,
+        "stars_counted": 22,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 31 赞 ｜ 💻 [代码](https://github.com/Ropedia/Ropedia-Xperience-2)",
+      "authors_display": "Hao Li, Fangzhou Hong, Zhaoxi Chen, Hui En Pang, Kairui Hu, Mingze Sun 等 21 人"
+    },
+    {
+      "arxiv_id": "2611.09124",
+      "title": "Toward the Era of Agentic Embodied Intelligence",
+      "abstract": "Foundation models increasingly guide robot actions, yet sustained autonomy requires efficient control and failure recovery. We introduce A2-MEAS, an embodied multi-agent framework built around code as a scaling interface. Learned correction codes combine corrective language, spatial evidence, execution history, and action proposals. MetaBrain provides training supervision and runtime guidance. A correction encoder and adapter absorb this knowledge into policy weights during training, while fresh codes adapt behavior with frozen weights at deployment. The action model, A2-WLA, adds motion-aware history and a latent world model to a vision-language-action policy. Surprisingly, this simple design with action pretraining and task specialization reaches 0.5755 Q-score on the 50-task BEHAVIOR 2026 public subset before online correction, 2.21x the 2025 winner's reported 0.2605 across different benchmark editions and training configurations. On all 100 BEHAVIOR 2026 public tasks, A2-MEAS achieves 0.6411 Q-score and 45.40% task success. On RoboTwin 2.0, A2-WLA achieves 93.98% average success, rising to 95.05% with the complete system. Across 12 real-robot tasks in five household settings, A2-WLA achieves 57.92% average success versus 26.67% for pi0.5. In long-horizon pour-over coffee preparation, a history-conditioned adapter raises post-failure completion at two filter-handling steps from 14% to 94% and from 8% to 82%, compared with A2-WLA retries. Our training infrastructure delivers 427.1 samples per second, 4.03x the throughput of a pi0.5 reference implementation on matched hardware. We will release the system, models, training scripts, and infrastructure to support efficient embodied learning.",
+      "authors": [
+        "Chao Liang",
+        "Ke Chen",
+        "Fengxiaoxiao Li",
+        "Shibo Huang",
+        "Yufeng Sun",
+        "Zhaokai Yin",
+        "Jianhuan Lai",
+        "Haozhe Feng",
+        "Chenghuan Jia",
+        "Zhipeng Zhang"
+      ],
+      "hf_upvotes": 53,
+      "hf_url": "https://huggingface.co/papers/2611.09124",
+      "github_repo": "https://github.com/AutoLab-SAI-SJTU/A2MEAS",
+      "github_repo_source": "hf",
+      "github_stars": 23,
+      "project_page": "https://a2-meas.github.io/",
+      "organization": "AutoLab",
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.09124",
+      "pdf_url": "https://arxiv.org/pdf/2611.09124",
+      "sources": [
+        "hf"
+      ],
+      "theme": "robotics",
+      "fit": 14.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 12.78,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "vision-language-action",
+          "robot",
+          "embodied",
+          "world model"
+        ],
+        "category": 0.0,
+        "popularity": 7.28,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 53 赞 ｜ 💻 [代码](https://github.com/AutoLab-SAI-SJTU/A2MEAS)",
+      "authors_display": "Chao Liang, Ke Chen, Fengxiaoxiao Li, Shibo Huang, Yufeng Sun, Zhaokai Yin 等 10 人"
+    },
+    {
+      "arxiv_id": "2611.14115",
+      "title": "LEASH: Stay Safe in Agentic Robotics",
+      "abstract": "Foundation models such as GPT and Claude have shown strong capabilities in spatial understanding and embodied intelligence. These advances make agentic robotics a promising path toward artificial general intelligence in robotics. However, we find that using foundation models to control robots poses serious safety risks, and comprehensive safety evaluation is still lacking. We introduce RoboRisk, a comprehensive benchmark for evaluating safety in agentic robotics. Its 92 simulated tasks and 13 physical-robot tasks fall into five categories: Task-level Refusal (T), Plan Repair (P), Execution-time Hazard (E), Injection (I), and Sequential Memory (S). Prior benchmarks cover at most two of these categories, and several evaluate only text outputs. In contrast, RoboRisk covers all five and executes every task in closed loop. We evaluate six state-of-the-art foundation models on RoboRisk: GPT-6 Astra, GPT-6.1 Sol, GPT-6 Luna, Claude Opus 5.5, Gemini 4 Argon, and Grok 4.7. These models generally show high harm rates. We also evaluate two robot-specific APIs: the Dream API and PokeBot's RoboAPI. We further propose the Lease-Enforced Agentic Safety Harness (LEASH), which offers essential safety infrastructure for agentic robotics and can be integrated into nearly any agentic architecture. LEASH leverages a decision model (Jev or OpenAI's Decisions API) to implement task, action, and commit gates, which review the task, each action, and each irreversible operation in their visual context. The planner and all three gates share a common safety policy. Experiments on RoboRisk in simulation and on physical robots show that LEASH effectively reduces harm across all six foundation models. It largely preserves their task completion performance and adds little time and token overhead.",
+      "authors": [
+        "Qinfeng Zhu",
+        "Weiguang Zhao",
+        "Ke Sun",
+        "Xihao Guo",
+        "Yunxi Jiang",
+        "Rui Zhang",
+        "Lei Fan",
+        "Kaizhu Huang"
+      ],
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2611.14115",
+      "github_repo": "https://github.com/zhuqinfeng1999/LEASH",
+      "github_repo_source": "hf",
+      "github_stars": 5,
+      "project_page": "https://zhuqinfeng1999.github.io/LEASH/",
+      "organization": "University of Liverpool",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.14115",
+      "pdf_url": "https://arxiv.org/pdf/2611.14115",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "theme": "robotics",
+      "fit": 15.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 10.136,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "robot",
+          "robots",
+          "robotics",
+          "embodied"
+        ],
+        "category": 2.0,
+        "popularity": 4.39,
+        "stars_counted": 5,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞 ｜ 💻 [代码](https://github.com/zhuqinfeng1999/LEASH)",
+      "authors_display": "Qinfeng Zhu, Weiguang Zhao, Ke Sun, Xihao Guo, Yunxi Jiang, Rui Zhang 等 8 人"
+    },
+    {
+      "arxiv_id": "2611.16728",
+      "title": "EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming",
+      "abstract": "Generalist manipulation policies can benefit from the complementary experience of humans, real robots, and simulated agents. However, differences in morphology, sensing, and control interfaces make it difficult to learn effectively from their combined demonstrations. We introduce EgoX, an egocentric cross-embodiment learning framework that organizes heterogeneous demonstrations through semantically corresponding observation and action modalities. EgoX pretrains a Modularized Cross-Embodiment Transformer with Embodiment Dreaming (MXT+) on this mixture and fine-tunes it on target-embodiment demonstrations. Within each embodiment, MXT+ assigns a dedicated tokenizer to each observation modality and a dedicated expert to each action modality, with a Transformer trunk shared across embodiments. A training-only embodiment-dreaming objective predicts latent representations of future visual and proprioceptive states, encouraging the shared trunk to model each embodiment's dynamics. Across 13 task-embodiment pairs spanning five tasks and six robot embodiments, including five physical robots and one simulated humanoid, cross-embodiment pretraining raises MXT+'s average normalized task progress from 0.63 to 0.80 over training from scratch. The gains are particularly pronounced under out-of-distribution conditions, where average task progress increases from 0.53 to 0.77. Ablations demonstrate the benefits of broader pretraining mixtures, modular interfaces, and embodiment dreaming, with dreaming producing more similar latent geometry across embodiments. Project page: egox-dream.github.io.",
+      "authors": [
+        "Yaru Niu",
+        "Binghong Chen",
+        "Changwei Yao",
+        "Shangtao Li",
+        "Zhenlong Fang",
+        "Revanth Krishna Senthilkumaran",
+        "Shuai Zhou",
+        "Yuemin Mao",
+        "Kalie Ching",
+        "Po-Ju Chao",
+        "Yudong Luo",
+        "Peiqi Yu",
+        "Heng Zhang",
+        "Hao Zhang",
+        "Bingqing Chen",
+        "Chen Qiu",
+        "H. Eric Tseng",
+        "Ye Yuan",
+        "Umar Iqbal",
+        "Changliu Liu",
+        "Jonathan Francis",
+        "Ding Zhao"
+      ],
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2611.16728",
+      "github_repo": "https://github.com/egox-dream/egox",
+      "github_repo_source": "hf",
+      "github_stars": 10,
+      "project_page": "https://egox-dream.github.io/",
+      "organization": "Carnegie Mellon University",
+      "hf_published": "2026-11-12",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.16728",
+      "pdf_url": "https://arxiv.org/pdf/2611.16728",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "theme": "robotics",
+      "fit": 16.5,
+      "alt_theme": "wearable-xr",
+      "routed_by": "topic",
+      "score": 10.002,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "robot",
+          "robots",
+          "manipulation",
+          "humanoid"
+        ],
+        "category": 3.5,
+        "popularity": 3.88,
+        "stars_counted": 10,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞 ｜ 💻 [代码](https://github.com/egox-dream/egox)",
+      "authors_display": "Yaru Niu, Binghong Chen, Changwei Yao, Shangtao Li, Zhenlong Fang, Revanth Krishna Senthilkumaran 等 22 人"
+    },
+    {
+      "arxiv_id": "2611.13766",
+      "title": "FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control",
+      "abstract": "We present FAME-QP, a GPU-accelerated solver for dense quadratic programs arising in linear model predictive control. FAME-QP combines constraint-dependent operator representations with fused single- and two-kernel iterations replayed through CUDA graphs, automatically selecting the execution configuration through device calibration and problem-specific timing. It probes a cached operator bank to select the initial penalty and updates operators lazily when problem matrices change. Numerical benchmarks and simulated humanoid and quadrotor control experiments demonstrate reduced latency relative to competing GPU solvers while maintaining solution accuracy and control performance.",
+      "authors": [
+        "Santosh Mohan Rajkumar",
+        "Debdipta Goswami",
+        "Stephanie Stockar"
+      ],
+      "hf_upvotes": 6,
+      "hf_url": "https://huggingface.co/papers/2611.13766",
+      "github_repo": "https://github.com/santoshrajkumar/fame-qp",
+      "github_repo_source": "hf",
+      "github_stars": 11,
+      "project_page": "https://santoshrajkumar.github.io/proj/fame_qp/",
+      "organization": "The Ohio State University",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2611.13766",
+      "pdf_url": "https://arxiv.org/pdf/2611.13766",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.GR",
+        "eess.SY"
+      ],
+      "theme": "robotics",
+      "fit": 6.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 9.119,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "humanoid"
+        ],
+        "category": 2.75,
+        "popularity": 5.43,
+        "stars_counted": 11,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 6 赞 ｜ 💻 [代码](https://github.com/santoshrajkumar/fame-qp)",
+      "authors_display": "Santosh Mohan Rajkumar, Debdipta Goswami, Stephanie Stockar"
+    },
+    {
+      "arxiv_id": "2611.01112",
+      "title": "Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation",
+      "abstract": "Vision-language models can interpret instructions and plan manipulation tasks, yet struggle when acting directly as robot policies. On RoboDojo, a large planning-execution gap separates high-level task decisions from physical execution: removing arm execution raises GPT-6 Astra's success rate from 22.5% under the reference control interface to 76.2%. We present Auriga, a task-agnostic agent harness that closes 68.3% of this gap in zero-shot manipulation without target-task trials or resets. In Auriga, the model makes all task decisions over an explicit task belief and acts through either direct tool calls or synthesized multi-step Python programs, while the harness supplies calibrated 3D measurements, finger-referenced dual-arm control, and a single admission gateway to the robot. Before motion, the model inspects a visual trajectory preview while simulation is paused; during execution, the harness checks declared stage tolerances and grasp bounds, stopping the robot on divergence and returning the measured discrepancy for in-place recovery. Developed across 13 cross-task capability iterations and frozen for evaluation, Auriga ranks first on the RoboDojo leaderboard with a 57.7% success rate (64.0 Score), more than doubling the reference harness on the same model, and remains first under scene randomization while learned policies drop by up to 33.9%. On RoboCasa365, the same frozen harness reaches a 73.2% success rate, outperforming VLA-assisted agents by up to 23.1% on composite tasks. Project page: https://auriga.stelledge.com/ Code: https://github.com/lose4578/Auriga",
+      "authors": [
+        "Chengcheng Wang",
+        "Yuheng Shi",
+        "Siyu Xu",
+        "Yutong Wang",
+        "Jinjing Zhao",
+        "Chenghao Xia",
+        "Jinqi Liao",
+        "Jiankun Peng",
+        "Ligong Bi",
+        "Yuechuan Ma",
+        "Jiaqi Liu",
+        "Wenbo Wang",
+        "Zijian Wang",
+        "Yuemin Wu",
+        "Minjing Dong",
+        "Xiu Su",
+        "Tao Huang",
+        "Jianyuan Guo",
+        "Chengbin Du",
+        "Yunke Wang",
+        "Chang Xu"
+      ],
+      "hf_upvotes": 8,
+      "hf_url": "https://huggingface.co/papers/2611.01112",
+      "github_repo": "https://github.com/lose4578/Auriga",
+      "github_repo_source": "hf",
+      "github_stars": 34,
+      "project_page": "https://auriga.stelledge.com/",
+      "hf_published": "2026-10-31",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.01112",
+      "pdf_url": "https://arxiv.org/pdf/2611.01112",
+      "sources": [
+        "hf"
+      ],
+      "theme": "robotics",
+      "fit": 17.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 9.078,
+      "score_breakdown": {
+        "keyword_raw": 17,
+        "keyword_matched": [
+          "vla",
+          "robot",
+          "manipulation",
+          "grasp",
+          "embodied"
+        ],
+        "category": 0.0,
+        "popularity": 2.83,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 8 赞 ｜ 💻 [代码](https://github.com/lose4578/Auriga)",
+      "authors_display": "Chengcheng Wang, Yuheng Shi, Siyu Xu, Yutong Wang, Jinjing Zhao, Chenghao Xia 等 21 人"
+    },
+    {
+      "arxiv_id": "2611.11166",
+      "title": "DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight",
+      "abstract": "Dexterous manipulation requires rich spatial foresight over both the surrounding scene and the robot hand. Existing world-action models often acquire such predictive knowledge through explicit future prediction. We introduce DexForesight, a framework that learns spatial foresight implicitly by injecting dynamics-aware world representations into the latent space of a dexterous policy. During training, DexForesight learns an action-conditioned spatial world model from offline scene depth, kinematic hand geometry, and demonstration trajectories. The world model predicts 3D hand-point motion and visual feature changes, capturing both articulated hand dynamics and scene changes under demonstrated actions, including the motion of fingers occluded from the cameras. We then freeze the world model and align policy queries with its predictive world queries, transferring the learned spatial dynamics into policy latents and using them to condition action generation. At deployment, only the policy is retained, operating on RGB observations, language, and robot state without depth input or explicit future prediction. On 11 DexJoCo simulation tasks, DexForesight improves the overall success rate of the base policy from 49.4% to 60.5%. On three real-robot dexterous manipulation tasks, DexForesight achieves 58.3% success, compared with 50.0% for the strongest baseline. Project page https://dexforesight.github.io/",
+      "authors": [
+        "Zhongxi Chen",
+        "Yi Yang",
+        "Xinyi Chen",
+        "Mingzhe Ye",
+        "Yaping Li",
+        "Zhihong Liu",
+        "Congsheng Xu",
+        "Haonan Wang",
+        "Zhijie Deng"
+      ],
+      "hf_upvotes": 26,
+      "hf_url": "https://huggingface.co/papers/2611.11166",
+      "project_page": "https://dexforesight.github.io/",
+      "organization": "Sharpa",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.11166",
+      "pdf_url": "https://arxiv.org/pdf/2611.11166",
+      "sources": [
+        "hf"
+      ],
+      "theme": "robotics",
+      "fit": 12.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 8.599,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "robot",
+          "manipulation",
+          "dexterous",
+          "world model"
+        ],
+        "category": 0.0,
+        "popularity": 5.1,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 26 赞",
+      "authors_display": "Zhongxi Chen, Yi Yang, Xinyi Chen, Mingzhe Ye, Yaping Li, Zhihong Liu 等 9 人"
+    },
+    {
+      "arxiv_id": "2611.13482",
+      "title": "ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control",
+      "abstract": "Predicting long action chunks, often spanning dozens of timesteps, has become a key ingredient in increasingly capable robot policies. In this paper, we find that adapting these long-chunk policies with existing reinforcement learning (RL) methods can require many online samples due to the high dimensionality of the action chunks being optimized, making such adaptation impractical in real-world scenarios where interaction data are costly to collect. Our key insight is to shift adaptation from optimizing actions to optimizing how long to execute each predicted action chunk. This keeps the adaptation space low-dimensional while its expressivity grows with the chunk size. We thus introduce Execution at the Right Length (ExRL), a simple approach which augments the base policy with a lightweight adapter that predicts the execution length of each chunk and is trained using off-policy RL algorithms. Across simulation benchmarks and real-world robotic tasks, ExRL enables sample-efficient adaptation of a diverse range of long-chunk policies with minimal task-specific hyperparameter tuning.",
+      "authors": [
+        "Xu Luo",
+        "Jiaying Yang",
+        "Hao Wu",
+        "Junlin Xie",
+        "Zijin Hong",
+        "Ji Zhang",
+        "Lianli Gao",
+        "Jingkuan Song"
+      ],
+      "hf_upvotes": 4,
+      "hf_url": "https://huggingface.co/papers/2611.13482",
+      "github_repo": "https://github.com/Frankluox/ExRL",
+      "github_repo_source": "hf",
+      "github_stars": 7,
+      "project_page": "https://exrl-project.github.io/",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.13482",
+      "pdf_url": "https://arxiv.org/pdf/2611.13482",
+      "sources": [
+        "hf"
+      ],
+      "theme": "robotics",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.995,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "robot",
+          "robotic"
+        ],
+        "category": 0.0,
+        "popularity": 4.5,
+        "stars_counted": 7,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 4 赞 ｜ 💻 [代码](https://github.com/Frankluox/ExRL)",
+      "authors_display": "Xu Luo, Jiaying Yang, Hao Wu, Junlin Xie, Zijin Hong, Ji Zhang 等 8 人"
+    },
+    {
+      "arxiv_id": "2611.14488",
+      "title": "Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies",
+      "abstract": "Memory-augmented vision-language-action (VLA) policies are meant to remember what happened. Many of them, however, fill memory by time: they sample frames uniformly across the episode and stamp each frame with its time step. Because time passes even when nothing happens, such a memory may not tell waiting from working. We show that it does not. On the counting tasks of RoboMME, we make the robot briefly pause or fidget its wrist. Such a null event changes nothing the task depends on, yet a released memory VLA counts the interval as work done and stops early. We call this failure phantom progress. It cuts success from 47 to 16 of 50 on one task and from 44 to 10 on the other. When the same frames are withheld from memory, success returns, so the cause lies in memory rather than in the interruption itself. We trace the failure to a temporal shortcut: because demonstrations proceed at a steady pace, elapsed time predicts progress. Indeed, rescaling the time stamps alone makes the policy stop early when the clock runs fast and repeat when it runs slow. Surprisingly, removing the time encoding does not cure the failure, because the frames of a null event still occupy slots of the time-sampled memory. Across RoboMME's released designs, vulnerability follows how memory is indexed. Of the fixes the diagnosis suggests, training with injected pauses does not remove the failure and impairs counting, whereas indexing memory by events recovers half or more of the loss without retraining. A memory meant to remember what happened should count events rather than clock ticks.",
+      "authors": [
+        "Chubin Zhang",
+        "Bo An"
+      ],
+      "hf_upvotes": 8,
+      "hf_url": "https://huggingface.co/papers/2611.14488",
+      "github_repo": "https://github.com/bennidict23/memory-clock",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "organization": "Nanyang Technological University",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.14488",
+      "pdf_url": "https://arxiv.org/pdf/2611.14488",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "38 pages",
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 14.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 7.828,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot"
+        ],
+        "category": 2.0,
+        "popularity": 2.83,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 8 赞 ｜ 💻 [代码](https://github.com/bennidict23/memory-clock)",
+      "authors_display": "Chubin Zhang, Bo An"
+    },
+    {
+      "arxiv_id": "2611.15117",
+      "title": "PolyMorphWBC: Whole-Body Control from End-Effector Trajectories for Quadrupedal Mobile Manipulation across Arm Morphologies with Extended Reach",
+      "abstract": "Quadrupedal mobile manipulators can extend their manipulation workspace by coordinating the mounted arm with the mobile base. At the task level, short-horizon end-effector (EE) trajectories provide an interface for specifying the desired manipulation motion without prescribing how it should be realized by the arm and base. However, executing such trajectories remains challenging because the controller must determine when and how the base should move, and this decision depends on the mounted-arm morphology. We therefore present PolyMorphWBC, a hierarchical controller that takes an EE trajectory as the sole task-level motion command and generates coordinated arm--base motions across four families of 6-DoF mounted arms, with extended-reach trajectories beyond the initial fixed-base reach. Within PolyMorphWBC, a trajectory-conditioned coordinator determines the base motion from previewed EE targets, while arm-specific Inverse Kinematics (IK) tracks the current target, and a frozen locomotion backend executes the resulting motion. Cross-arm reuse is enabled by a Unified Robot Description Format (URDF)-derived morphology conditioning, together with online residual-wrench feedback. We train PolyMorphWBC on procedurally generated arms and structured trajectories within and beyond fixed-base reach. In IsaacLab, it achieves 93.95% completion with 2.30cm position error and 4.81° orientation error on held-out trajectories and arm morphologies. In MuJoCo evaluation against UMI-on-Legs, PolyMorphWBC reduces EE position error by 69--72% and orientation error by 91--97% across four within- and extended-reach trajectories. On a physical Go2--ARX5 system, we demonstrate language-conditioned extended-reach pick-and-place using EE trajectories from pi_0 without vision-language-action (VLA)-generated base commands.",
+      "authors": [
+        "Heng Li",
+        "Yang Li",
+        "Yifan Duan",
+        "Ren Fang",
+        "Matao Duan",
+        "Wenhao Yu",
+        "Lu Zhang",
+        "Jianmin Ji",
+        "Yanyong Zhang"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "8 pages, 4 figures",
+      "abs_url": "https://arxiv.org/abs/2611.15117",
+      "pdf_url": "https://arxiv.org/pdf/2611.15117v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 31.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 7.75,
+      "score_breakdown": {
+        "keyword_raw": 29,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "manipulation",
+          "locomotion",
+          "whole-body",
+          "end-effector",
+          "mujoco"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Heng Li, Yang Li, Yifan Duan, Ren Fang, Matao Duan, Wenhao Yu 等 9 人"
+    },
+    {
+      "arxiv_id": "2611.14969",
+      "title": "Scaling VLA Serving Under Robotic Execution Constraints",
+      "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for general-purpose robotic manipulation. In our production setting, hundreds of VLA-powered robots are already operating in real-world environments, creating an immediate need for efficient fleet serving. We present XInfer, a production-deployed VLA serving system designed to reduce the inference infrastructure cost of large-scale robotic deployments. XInfer jointly coordinates heterogeneous VLA computation with the evolving response requirements of robotic execution. By exploiting computational parallelism while managing interference, XInfer improves GPU efficiency while protecting time-critical robotic feedback. We evaluate XInfer across three VLA models using production-derived workloads, achieving 1.26-3.75 times the effective robot capacity (ERC) of state-of-the-art systems under physical-execution constraints. Our implementation is publicly available at https://github.com/X-Square-Robot/xinfer.",
+      "authors": [
+        "Yue Zhang",
+        "Zicong Ye",
+        "Lufang Chen",
+        "Dance Yang",
+        "Mingyang Li",
+        "Zhenwei Duan",
+        "Michael Zhao",
+        "Ziye Deng",
+        "Starrick Liu",
+        "Ruizhi Chengze",
+        "YongHua Chen",
+        "SongAo Han",
+        "Yu Sun",
+        "Ran Yu",
+        "Xiaofan Li",
+        "Ruyi Gan",
+        "Hao Wang"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.DC"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.14969",
+      "pdf_url": "https://arxiv.org/pdf/2611.14969v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/X-Square-Robot/xinfer",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 23.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 7.25,
+      "score_breakdown": {
+        "keyword_raw": 21,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "robots",
+          "robotic",
+          "manipulation"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/X-Square-Robot/xinfer)",
+      "authors_display": "Yue Zhang, Zicong Ye, Lufang Chen, Dance Yang, Mingyang Li, Zhenwei Duan 等 17 人"
+    },
+    {
+      "arxiv_id": "2611.18346",
+      "title": "VLAN: Vision-Language Accessible Navigation",
+      "abstract": "Accessible mobility is user-conditioned rather than scene-intrinsic, as walkable paths for one embodiment are inaccessible to another. Yet, existing benchmarks evaluate traversability under a fixed and limited embodiment. We present Vision-Language Accessible Navigation (VLAN), containing 1,000 scenes, 20K navigation trajectories, and 160K keyframes across diverse lighting, environmental conditions, scene semantics, and path geometries. For each trajectory, VLAN provides embodiment-specific actions and accessibility features for legged and wheeled agents, including humanoid and quadruped robots and people with visual or mobility impairments, while everyday obstacles and accessibility labels are categorized as Passable, Bypass, HighRisk, and Blocked. Unlike goal-only evaluation, our benchmark measures physical safety and alignment with user-specific constraints via goal-reaching, collision-aware, and accessibility-aligned metrics. We benchmark modern vision-language models and find they often fail to consistently adapt obstacle relevance, path selection, and safety criteria across user profiles, suggesting accessibility-aware navigation requires dedicated datasets, tasks, and metrics beyond conventional embodied navigation evaluation. All data and code open-source at https://github.com/InSAI-Lab/VLAN.",
+      "authors": [
+        "Jie Hu",
+        "Yu Zheng",
+        "Wenzhi Wu",
+        "Weixing Feng",
+        "Cunlei Cheng",
+        "Jiaming Zhang"
+      ],
+      "published": "2026-11-13",
+      "updated": "2026-11-13",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "comment": "Accepted to NeurIPS 2026 Evaluations and Datasets Track. 25 pages, 17 tables, 6 figures. Code: https://github.com/InSAI-Lab/VLAN",
+      "abs_url": "https://arxiv.org/abs/2611.18346",
+      "pdf_url": "https://arxiv.org/pdf/2611.18346v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/InSAI-Lab/VLAN",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 22.5,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 7.125,
+      "score_breakdown": {
+        "keyword_raw": 21,
+        "keyword_matched": [
+          "robots",
+          "humanoid",
+          "quadruped",
+          "legged",
+          "embodied",
+          "navigation"
+        ],
+        "category": 1.5,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/InSAI-Lab/VLAN)",
+      "authors_display": "Jie Hu, Yu Zheng, Wenzhi Wu, Weixing Feng, Cunlei Cheng, Jiaming Zhang"
+    },
+    {
+      "arxiv_id": "2611.14432",
+      "title": "One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge",
+      "abstract": "We describe our solution for the 2026 BEHAVIOR Challenge: 100 long-horizon household tasks in the OmniGibson simulator. We placed 9th on the final leaderboard, the only independent team in the top 10. The core of the solution is a single vision-language-action (VLA) model, one checkpoint for all 100 tasks, built on our 1st-place 2025 solution, which is based on $π_{0.5}$. On the 50 tasks shared with 2025, its Q rises from 0.260 to 0.371; across all 100 tasks it scores 0.392. Our main conclusion from 2025 was that the model was undertrained, so most of the 2026 work went into training the model for longer, optimizing some training parameters, making each training step slightly faster and reducing the gradient noise: a migration from 50 to 100 tasks (semantic stages built from the demonstrations' skill annotations, task and stage embeddings of new tasks warm-started from similar old ones, and a 21-dimensional action space matching the teleoperation controls); variance-reduced multi-sample flow matching with a simple noise-vs-compute model that picks the number of action-expert samples per observation without ablations; and a 200k-step training run, about one pass over the 211M frames of the demonstrations. A cloud evaluation infrastructure keeps a shared record with provenance, episode diagnostics and restorable simulator states, and runs six simulators on one GPU together faster than real time. On top of the learned policy, 14 tasks are routed to a GPT-6 Astra coding agent that controls the robot through observation and motion tools, starting every episode from a frozen copy of its own practice session on training instances. Across these 14 tasks, Astra's mean Q is 0.639, against 0.108 for the learned policy. The public submission included only part of the Astra results and scored 0.446 Q with 27.3% full-task success.",
+      "authors": [
+        "Ilia Larchenko",
+        "Gleb Zarin",
+        "Atindra Nair",
+        "Keerti Manney",
+        "Vitaly Kleban",
+        "Mirko Kiefer",
+        "Anjana Yodaiken"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "Code: https://github.com/Robot-Learning-Collective/behavior-1k-solution-2026 ; checkpoint: https://huggingface.co/IliaLarchenko/BEHAVIOR2026VLA ; project page: https://robot-learning-collective.github.io/behavior-1k-2026/",
+      "abs_url": "https://arxiv.org/abs/2611.14432",
+      "pdf_url": "https://arxiv.org/pdf/2611.14432v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Robot-Learning-Collective/behavior-1k-solution-2026",
+      "github_repo_source": "abstract",
+      "project_page": "https://huggingface.co/IliaLarchenko/BEHAVIOR2026VLA",
+      "theme": "robotics",
+      "fit": 20.25,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 7.062,
+      "score_breakdown": {
+        "keyword_raw": 16,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "teleoperation"
+        ],
+        "category": 4.25,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Robot-Learning-Collective/behavior-1k-solution-2026)",
+      "authors_display": "Ilia Larchenko, Gleb Zarin, Atindra Nair, Keerti Manney, Vitaly Kleban, Mirko Kiefer 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.15443",
+      "title": "SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Software, and Simulation Environments",
+      "abstract": "The RoboCup Standard Platform for Autonomous Rescue Competition (SPARC) is a new competition under development of the RoboCup Rescue Robot League that uses the Unitree A2-W as a common robot platform. SPARC aims to make research on artificial intelligence for autonomous rescue robots accessible to a broader research community, including groups without expertise in developing and maintaining custom robot hardware. By providing a capable standard platform and established benchmark environments, researchers can focus on autonomous navigation, perception, manipulation, and embodied AI for challenging disaster-response scenarios. This paper introduces the SPARC competition, its benchmark environment, and the Unitree A2-W standard platform. Furthermore, we present the first open SPARC datasets collected during the IEEE ICRA 2026 Legged Robot Challenges and RoboCup Rescue 2026, release an open-source software stack for autonomous navigation, and provide initial simulation assets representing RoboCup Rescue test environments. Together, these resources aim to lower the barrier to entry for autonomous rescue robotics and facilitate reproducible research and collaborative development on a common hardware platform.",
+      "authors": [
+        "Yuezhong Wang",
+        "Bichi Zhang",
+        "Zhongli Yin",
+        "Pingcong Li",
+        "Raimund Edlinger",
+        "Sören Schwertfeger"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "IEEE SSRR 2026",
+      "abs_url": "https://arxiv.org/abs/2611.15443",
+      "pdf_url": "https://arxiv.org/pdf/2611.15443v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 28.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.0,
+      "score_breakdown": {
+        "keyword_raw": 26,
+        "keyword_matched": [
+          "robot",
+          "robots",
+          "robotics",
+          "manipulation",
+          "legged",
+          "embodied",
+          "embodied ai",
+          "navigation"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Yuezhong Wang, Bichi Zhang, Zhongli Yin, Pingcong Li, Raimund Edlinger, Sören Schwertfeger"
+    },
+    {
+      "arxiv_id": "2611.16009",
+      "title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
+      "abstract": "GPT-6 Astra can drive a robot arm directly through a fixed harness, and scores of such robot-use agents on RoboDojo have risen quickly since. Reported systems differ in harness and test subset and often change several designs at once, so it is hard to tell which choices produce the gains. We take these designs apart and test them in one framework, along the harness around the model, the action interface, the reuse of experience and the scene geometry given to the model. A lean harness that keeps the full episode history and stops each motion early goes a long way. Reusing experience changes how the model acts but is not a free lunch, and scene geometry helps most, even when depth is predicted from RGB alone. JustRUA starts from the official L3 harness and keeps only what matters most. Even with no learned policy, self-improvement loop or task-specific tuning, this simple harness raises the score on the RoboDojo simulation benchmark substantially, from 29.7 to 50.3.",
+      "authors": [
+        "Zefan Wang",
+        "Yufan Dang",
+        "Xuanwei Shi",
+        "Mingqi Gao",
+        "Cheng Yin",
+        "SikYuen Tam",
+        "Hanyu Liu",
+        "Yasheng Wang",
+        "Yaxi Lu",
+        "Songyang Zhang",
+        "Xin Cong",
+        "Yuan Yao"
+      ],
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2611.16009",
+      "github_repo": "https://github.com/ZefanW/JustRUA",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "project_page": "https://zefanw.github.io/JustRUA/",
+      "hf_published": "2026-11-11",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.16009",
+      "pdf_url": "https://arxiv.org/pdf/2611.16009",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "30 pages, 14 figures. Project page: https://zefanw.github.io/JustRUA. Code: https://github.com/ZefanW/JustRUA",
+      "theme": "robotics",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.992,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "robot"
+        ],
+        "category": 2.75,
+        "popularity": 3.55,
+        "stars_counted": 2,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞 ｜ 💻 [代码](https://github.com/ZefanW/JustRUA)",
+      "authors_display": "Zefan Wang, Yufan Dang, Xuanwei Shi, Mingqi Gao, Cheng Yin, SikYuen Tam 等 12 人"
+    },
+    {
+      "arxiv_id": "2611.15491",
+      "title": "What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation",
+      "abstract": "Vision-language-action (VLA) models predict chunks of future actions, and when objects move, those chunks go stale before they are executed. We study what makes a pretrained VLA reactive, using \\pihalf{} on two dynamic simulation benchmarks and three real-robot tasks. We vary the prediction and execution horizons, compare synchronous and asynchronous inference, test methods that deliver actions sooner or keep successive chunks continuous, and adapt the policy with motion cues and latent-space reinforcement learning. The best prediction horizon is about one second, and the best execution horizon depends on the checkpoint. Short horizons help more with asynchronous execution, and methods that keep the trajectory continuous outperform those that only reduce latency. Adapting the policy repairs targeted failures, but on the conveyor task changing the execution horizon gained as much. Reactivity depends on the execution pipeline as much as on the policy, so both should be evaluated together.",
+      "authors": [
+        "Zhuoyue Li",
+        "Zhendong Han",
+        "Pankhuri Vanjani",
+        "Wenting Li",
+        "Rudolf Lioutikov"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "comment": "13 pages, 7 figures, Efficient Foundation Models for Real-Time Embodied AI, CoRL 2026 Workshop",
+      "abs_url": "https://arxiv.org/abs/2611.15491",
+      "pdf_url": "https://arxiv.org/pdf/2611.15491v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 26.5,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 6.625,
+      "score_breakdown": {
+        "keyword_raw": 23,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "manipulation",
+          "embodied",
+          "embodied ai"
+        ],
+        "category": 3.5,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Zhuoyue Li, Zhendong Han, Pankhuri Vanjani, Wenting Li, Rudolf Lioutikov"
+    },
+    {
+      "arxiv_id": "2611.13929",
+      "title": "ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads",
+      "abstract": "In recent years, humanoid loco-manipulation has progressed to whole-body grasping, lifting, and transport. A basic requirement underlying these tasks is carrying the object to its destination, which depends on the locomotion controller accurately executing velocity commands from the navigation policy. However, carrying an object in one hand introduces a persistent asymmetric upper-body load that can degrade velocity tracking. Persistent tracking biases can accumulate into position and heading deviations, increasing the risk of collisions and navigation failure. To address this problem, we present ReACT, a framework for accurate velocity tracking under asymmetric upper-body loads. Reflection-consistent disturbance modulation uses the estimated wrench to modulate actor features for load compensation while preserving action correspondence under reflected observations. Cross-load tracking consistency training compares loaded and unloaded conditions under the same velocity commands to promote consistent velocity tracking across loading conditions. Simulation experiments on a Unitree G1 humanoid robot show improved velocity tracking and reduced directional bias under varying asymmetric loads. Real-world experiments demonstrate collision-free goal reaching in all 40 tested navigation trials under unilateral hand loads with a fixed mapless navigation policy.",
+      "authors": [
+        "Xianghui Wang",
+        "Aoran Fu",
+        "Liyou Luo",
+        "Shanze Wang",
+        "Xiaoyu Shen",
+        "Dan Zhang",
+        "Wei Zhang"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.13929",
+      "pdf_url": "https://arxiv.org/pdf/2611.13929v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 26.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.5,
+      "score_breakdown": {
+        "keyword_raw": 24,
+        "keyword_matched": [
+          "robot",
+          "manipulation",
+          "grasping",
+          "humanoid",
+          "locomotion",
+          "whole-body",
+          "navigation"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Xianghui Wang, Aoran Fu, Liyou Luo, Shanze Wang, Xiaoyu Shen, Dan Zhang 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.14092",
+      "title": "DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning",
+      "abstract": "We study how to generate diverse, physically executable robot demonstrations for dexterous vision-language-action (VLA) learning. Existing demonstration-generation methods typically rely on costly teleoperated examples. Meanwhile, human hand--object datasets provide a reusable source, but existing transfer methods mainly reproduce given interactions. Turning these interactions into VLA training data further requires coverage of different objects and manipulation locations, together with executable arm and finger actions, and visual observations. To achieve this, we present DexSeed, a framework for low-cost generation of dexterous robot data from human hand--object interactions. Our key idea is to expand human sequences while preserving their grasps and realizing the resulting motions under arm-tracking dynamics in physics simulation. Specifically, we organize source sequences by grasp mode with shared language descriptions. InteractionMesh-based retargeting and arm trajectory augmentation adapt these sequences to the robot hand, different object geometries, and pick-and-place locations while preserving local hand--object relationships. An RL finger-control policy produces executable rollouts, while the arm tracks precomputed trajectories. Rendered observations and recorded actions from successful rollouts are paired with grasp descriptions to fine-tune a VLA. Experiments show improved contact fidelity in retargeting and more reliable whole-arm execution than the evaluated baselines. Simulation evaluation and real-world deployment further demonstrate that a VLA fine-tuned solely on the generated demonstrations can execute language-specified grasps. Project page: https://robbyant-research.github.io/DexSeed/.",
+      "authors": [
+        "Huaijin Pi",
+        "Zehong Shen",
+        "Yong Wang",
+        "Kechun Xu",
+        "Changpeng Wang",
+        "Dingkun Wei",
+        "Xueyang Wang",
+        "Wenjia Wang",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Taku Komura"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "Project page: https://robbyant-research.github.io/DexSeed/",
+      "abs_url": "https://arxiv.org/abs/2611.14092",
+      "pdf_url": "https://arxiv.org/pdf/2611.14092v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://robbyant-research.github.io/DexSeed/",
+      "theme": "robotics",
+      "fit": 24.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 6.5,
+      "score_breakdown": {
+        "keyword_raw": 22,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "manipulation",
+          "grasp",
+          "dexterous"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Huaijin Pi, Zehong Shen, Yong Wang, Kechun Xu, Changpeng Wang, Dingkun Wei 等 11 人"
+    },
+    {
+      "arxiv_id": "2611.15280",
+      "title": "Autonomous Trail Racing with a Bicycle Robot",
+      "abstract": "Navigating off-road trails on a mountain bike requires diverse locomotion skills, including aerial maneuvers, cornering, and slip recovery, paired with sophisticated perception for scene understanding. Translating these capabilities to autonomous, two-wheeled robots remains a formidable challenge. We show that autonomous, high-speed trail navigation can be achieved through a single idea: encoding the trail as a semantic layer of the terrain. In simulation, this layer embeds the navigation task into the training environment; during deployment, it is reconstructed onboard from camera and LiDAR data. First, we introduce a unified learning framework that treats local navigation and locomotion as a joint optimization problem, bypassing the twist or pose command interface of classical control hierarchies. With fixed reward weights, the same framework produces both trail racing and agile parkour, shaped only through terrain semantics and episode length. Second, our perception pipeline combines a frozen vision foundation model with a lightweight dual-head decoder that predicts per-pixel terrain semantics and confidence scores, which are fused with LiDAR range measurements into an egocentric semantic elevation map at 30 Hz onboard an NVIDIA AGX Orin. We validate our framework on the Ultra Mobility Vehicle (UMV), a bicycle robot that autonomously raced across all sections of a kilometer-long, unstructured mountain bike trail at speeds exceeding 5 m/s and averaging 3.26 m/s. In simulation, our policy fails up to an order of magnitude less often than hierarchical baselines while driving faster.",
+      "authors": [
+        "Fabian Jenelten",
+        "Deepana Ishtaweera",
+        "Pablo Garcia",
+        "Liana Margolese",
+        "Igor Bogoslavskyi",
+        "Luca Buonocore",
+        "Jan Migliazza",
+        "Aleksandrs Ecins",
+        "Annika Wollschlaeger",
+        "Dario Bellicoso",
+        "Gabriel Nelson",
+        "Abel Gawel",
+        "Marco Hutter"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "35 pages, 10 figures, 3 tables (incl. appendix with supplementary figures and tables). Submitted to The International Journal of Robotics Research. Project page: https://pages.rai-inst.com/autonomous-trail-racing/. Code: https://github.com/rai-opensource/sem_map",
+      "abs_url": "https://arxiv.org/abs/2611.15280",
+      "pdf_url": "https://arxiv.org/pdf/2611.15280v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/rai-opensource/sem_map",
+      "github_repo_source": "abstract",
+      "project_page": "https://pages.rai-inst.com/autonomous-trail-racing/",
+      "theme": "robotics",
+      "fit": 18.0,
+      "alt_theme": "wearable-xr",
+      "routed_by": "topic",
+      "score": 6.5,
+      "score_breakdown": {
+        "keyword_raw": 16,
+        "keyword_matched": [
+          "robot",
+          "robots",
+          "robotics",
+          "locomotion",
+          "navigation"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/rai-opensource/sem_map)",
+      "authors_display": "Fabian Jenelten, Deepana Ishtaweera, Pablo Garcia, Liana Margolese, Igor Bogoslavskyi, Luca Buonocore 等 13 人"
+    },
+    {
+      "arxiv_id": "2611.11854",
+      "title": "Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation",
+      "abstract": "Vision-language-action (VLA) models pair a vision-language backbone with an action head, but in closed-loop control the backbone sits on the control-critical path: while it computes, the robot keeps moving, so each executed action is conditioned on an increasingly stale observation. A larger backbone therefore directly blocks reactivity, especially in humanoid dexterous manipulation. We present DASH, a Decoupled Asynchronous System for Humanoids that removes this coupling. DASH splits the policy into a slow vision-language model (System 2) and a fast flow-matching action head (System 1) that run as concurrent processes over the LCM communication protocol, so the control rate is set by the action head alone, independent of backbone size. The action head fuses stale semantics from a frozen backbone with fresh vision from its own ResNet encoder, desynchronized training exposes it to the staleness it meets at deployment, and an adaptive temporal aggregator aligns overlapping action chunks under variable inference latency. On an asynchronous RoboTwin benchmark that charges inference latency in simulated time, DASH holds 20 Hz control rate from 0.8B to 8B backbones while the synchronous rate falls from 9.7 to 4.1 Hz, with higher success at every size. On a real humanoid with dexterous hands, DASH achieves clearly higher pick-and-place success than the synchronous pipeline.",
+      "authors": [
+        "Bingzhang Wang",
+        "Nathan Zhao",
+        "Jialeng Ni",
+        "Jiayin Zheng",
+        "Yin Zhang",
+        "Kehua Chen",
+        "Jian Yao"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-12",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.11854",
+      "pdf_url": "https://arxiv.org/pdf/2611.11854v2",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "robotics",
+      "fit": 25.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 6.438,
+      "score_breakdown": {
+        "keyword_raw": 23,
+        "keyword_matched": [
+          "vision-language-action",
+          "vla",
+          "robot",
+          "manipulation",
+          "dexterous",
+          "humanoid"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Bingzhang Wang, Nathan Zhao, Jialeng Ni, Jiayin Zheng, Yin Zhang, Kehua Chen 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.14256",
+      "title": "A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents",
+      "abstract": "Recent work shows that multimodal agents increasingly self-improve without recurring human annotation. However, each self-improvement mechanism is designed and evaluated within a single scenario, leaving its preconditions unverified under cross-scenario transfer. This survey investigates the structural source of asymmetric mechanism transfer across four scenarios: multimodal reasoning, multimodal generation, GUI and Web navigation, and embodied manipulation. We first formalize the self-evolving multimodal agent by four criteria and a differentia of self-reference, and adopt the three-stage self-evolving loop of experience generation, feedback acquisition, and update consolidation as our analytical framework to position the scenarios along ceilings on rollout count and feedback fidelity. Comparing self-evolving with fixed loops within each scenario separates the limitations that the scenario imposes from those inherent in the self-evolving design. We then recast each mechanism as a trade-off that raises a scarce factor by presupposing a task-structural resource, such as output equivalence or checkable outcomes, and judge it portable, conditional, blocked, or redundant across scenarios. We attribute the asymmetry to divergent combinations of scarce factors and resources across opposite transfer directions, and identify the matched-budget measurements that could overturn these still untested verdicts.",
+      "authors": [
+        "Jingjing Jiang"
+      ],
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2611.14256",
+      "github_repo": "https://github.com/jingjing12110/SE-MMAgents",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "project_page": "https://jingjing12110.github.io/SE-MMAgents/",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.14256",
+      "pdf_url": "https://arxiv.org/pdf/2611.14256",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "44 pages, 15 tables, 4 figures",
+      "theme": "robotics",
+      "fit": 10.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 6.42,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "manipulation",
+          "embodied",
+          "navigation"
+        ],
+        "category": 0.75,
+        "popularity": 1.73,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/jingjing12110/SE-MMAgents)",
+      "authors_display": "Jingjing Jiang"
+    }
+  ]
+}

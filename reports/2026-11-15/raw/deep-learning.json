@@ -1,0 +1,1276 @@
+{
+  "generated_at": "2026-11-16T05:28:52.259265+00:00",
+  "theme": "deep-learning",
+  "theme_title": "其他深度学习",
+  "theme_subtitle": "架构、优化、表征学习、语音与可解释性",
+  "accent": "#7a5a2b",
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 161,
+  "measured_heat_count": 19,
+  "papers": [
+    {
+      "arxiv_id": "2611.06043",
+      "title": "Confucius4-R2T2: A Stable-Prefix Streaming ASR Model for Real Real-Time Transcription",
+      "abstract": "Streaming speech recognition is increasingly consumed by machines, such as translators and voice agents, that act on each token as it appears. A token that is later revised costs wasted work or a wrong action. In this work, we present Confucius4-R2T2 (short for Real Real-Time Transcription), a stable-prefix streaming ASR model that never modifies its earlier output while maintaining high accuracy and low latency. R2T2 is obtained by post-training Qwen3-ASR-1.7B on 1,500 hours of Chinese and English audio while freezing its pre-trained audio encoder and projector. The adaptation is based on the concept of Longest Stable Prefix (LSP), a new notion that we introduce in this work. We prove that LSP is monotone under the prefix order, consistent with the full-audio output, and maximal among labels that equal a whole earlier output. Learning from LSP labels converts a full-context model into a stable-prefix streaming one without any architectural change. Extensive evaluations show that R2T2 brings streaming recognition close to the base model's full-context quality while delivering stable text with low emission lag. Its gains extend beyond the post-training languages, demonstrating a practical path from full-context ASR to stable streaming. We open-source the model weights and code at https://huggingface.co/netease-youdao/Confucius4-R2T2 and https://github.com/netease-youdao/Confucius4-R2T2.",
+      "authors": [
+        "Daniel Huang",
+        "Qi He",
+        "Shaoxiong Duan",
+        "Yingjie Li",
+        "Qiao Cheng",
+        "Yitao Duan"
+      ],
+      "hf_upvotes": 95,
+      "hf_url": "https://huggingface.co/papers/2611.06043",
+      "github_repo": "https://github.com/netease-youdao/Confucius4-R2T2",
+      "github_repo_source": "hf",
+      "github_stars": 894,
+      "project_page": "https://r2t2.ai/",
+      "organization": "Netease Youdao",
+      "hf_published": "2026-11-04",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.06043",
+      "pdf_url": "https://arxiv.org/pdf/2611.06043",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 7.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 19.497,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "speech recognition",
+          "asr",
+          "audio"
+        ],
+        "category": 0.0,
+        "popularity": 15.75,
+        "stars_counted": 894,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 95 赞 ｜ 💻 [代码](https://github.com/netease-youdao/Confucius4-R2T2)",
+      "authors_display": "Daniel Huang, Qi He, Shaoxiong Duan, Yingjie Li, Qiao Cheng, Yitao Duan"
+    },
+    {
+      "arxiv_id": "2611.15777",
+      "title": "SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models",
+      "abstract": "System One models promise fast, general-purpose decision-making without lengthy token generation. However, understanding their capability spectrum and decision reliability requires more than aggregate performance on current benchmarks. Existing evaluations often provide limited insight into the breadth of model capabilities and the reliability of their decisions. We introduce SO-Arena, a benchmark characterizing the capability spectrum and decision reliability of System One models across 11 domains and five capability families. For the capability spectrum, SO-Arena offers evidence-grounded evaluation through reliable sources and manual verification of reference labels against model-visible inputs; fine-grained capability assessment through domain-specific difficulty criteria; and realistic interactive evaluation, where models iteratively execute actions in sandboxes. Reasoning-intensive tasks further enable system one-two comparison. Beyond accuracy, SO-Arena assesses decision reliability through two complementary measures: decision stability under controlled option-set changes and missing-answer recognition when no valid option is available. Evaluations across 21 models reveal that the benefits of scaling and additional reasoning vary substantially across domains. More importantly, strong overall performance does not necessarily imply reliable decision-making: the best-performing System One model ranks only seventh in reliability. Together, these findings highlight the need to characterize capability spectrum and decision reliability as complementary dimensions, providing a systematic view of the strengths and limitations of System One models.",
+      "authors": [
+        "Lichen Li",
+        "Ziping Dong",
+        "Sicheng Feng",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "hf_upvotes": 138,
+      "hf_url": "https://huggingface.co/papers/2611.15777",
+      "github_repo": "https://github.com/holdrain/SO-Arena",
+      "github_repo_source": "hf",
+      "github_stars": 26,
+      "project_page": "https://lichenlillc.github.io/SO-Arena",
+      "organization": "National University of Singapore",
+      "hf_published": "2026-11-11",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.15777",
+      "pdf_url": "https://arxiv.org/pdf/2611.15777",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 0.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 17.702,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 0.0,
+        "popularity": 15.7,
+        "stars_counted": 26,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 138 赞 ｜ 💻 [代码](https://github.com/holdrain/SO-Arena)",
+      "authors_display": "Lichen Li, Ziping Dong, Sicheng Feng, Qi Li, Xinchao Wang"
+    },
+    {
+      "arxiv_id": "2611.08264",
+      "title": "SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes",
+      "abstract": "We identify a key limitation of existing feed-forward 3DGS methods: Gaussian attributes are typically predicted in a radial-distance-normalized space that canonicalizes a global radial statistic of the reconstructed geometry, while the spacing between neighboring Gaussian centers can still vary substantially across scene scales and camera configurations. This mismatch induces systematic shifts in Gaussian-scale targets, leading to ambiguous supervision. To address this, we propose SplatAnything with Gaussian Spacing Normalization (GSNorm), which canonicalizes a robust scene-level statistic of Gaussian spacing to provide a more consistent spatial reference for Gaussian prediction. To rigorously assess our method, we further establish a systematic benchmark spanning diverse datasets, input sparsity levels, and challenging extrapolated viewpoints. Extensive experiments demonstrate that SplatAnything achieves state-of-the-art performance, with particularly strong gains under substantial variations in scene scale and viewpoint.",
+      "authors": [
+        "Hao Yu",
+        "Zhenwei Wang",
+        "Yongzhen Hu",
+        "Yuning Gong",
+        "Junta Wu",
+        "Xiaowei Zhou",
+        "Hujun Bao",
+        "Tengfei Wang",
+        "Chunchao Guo",
+        "Sida Peng"
+      ],
+      "hf_upvotes": 69,
+      "hf_url": "https://huggingface.co/papers/2611.08264",
+      "github_repo": "https://github.com/zju3dv/SplatAnything",
+      "github_repo_source": "hf",
+      "github_stars": 220,
+      "project_page": "https://zju3dv.github.io/SplatAnything/",
+      "organization": "Zhejiang University",
+      "hf_published": "2026-11-05",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.08264",
+      "pdf_url": "https://arxiv.org/pdf/2611.08264",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 16.807,
+      "score_breakdown": {
+        "keyword_raw": 2,
+        "keyword_matched": [
+          "sparsity"
+        ],
+        "category": 0.0,
+        "popularity": 14.31,
+        "stars_counted": 220,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 69 赞 ｜ 💻 [代码](https://github.com/zju3dv/SplatAnything)",
+      "authors_display": "Hao Yu, Zhenwei Wang, Yongzhen Hu, Yuning Gong, Junta Wu, Xiaowei Zhou 等 10 人"
+    },
+    {
+      "arxiv_id": "2611.15131",
+      "title": "Duo: A Reciprocal World Model for Full-Duplex Interaction",
+      "abstract": "In this report, we introduce the Reciprocal World Model (RWM) and present Duo v1, a full-duplex world model that continuously perceives audiovisual inputs while responding to users in real time. The RWM treats intelligence and physical reality as equally fundamental to what constitutes a world. Existing world models largely focus on simulating the latter, leaving reasoning and decision-making as external controls rather than intrinsic parts of the world itself. In RWM, we identify two equally fundamental capabilities: Intent, which provides the cognition underlying world interactions, and Realization, which generates coherent audio-visual behavior. To realize this formulation, Duo v1 introduces three key technical designs: (1) Leveraging autoregressive modeling for continuous interaction reasoning and participation decisions, rather than restricting it to instruction understanding for diffusion models. (2) Constructing chunk-specific conditions and synchronize tokens across Intent and Realization on a unified timeline. Module-specific attention masks enforce causal dependencies both within and across chunks, preventing access to future inputs. (3) Mitigating distribution shift in both modules through dual rollout distillation, training on autoregressively generated Intent tokens and synthesized audiovisual histories from Realization. Both modules continuously perceive real-time audio, video, and text, enabling full-duplex interaction with spontaneous conversations and interruptions. Beyond conversation, users can share real objects, reshape virtual scenes, guide assistants, or play audiovisual games without mouse or keyboard controls. The release of Duo v1 makes our first step, with the next version coming soon. We look forward to broader exploration of this emerging field.",
+      "authors": [
+        "Hengyuan Cao",
+        "Biao Gong",
+        "Guoshan Lu",
+        "Qiyuan Zhang",
+        "Lin Liu",
+        "Yiding Tian",
+        "Yilei Jiang",
+        "Yuxin Ma",
+        "Chengzhang Wu",
+        "Kun Chen",
+        "Yiqian Xie",
+        "Ting Liu",
+        "Xin Zheng",
+        "Xijun Gu",
+        "Tianren Ma",
+        "Jiancheng Pan",
+        "Chi Zhang",
+        "Xuzhe Zheng",
+        "Siyi Li",
+        "Zhenzhong Lan"
+      ],
+      "hf_upvotes": 43,
+      "hf_url": "https://huggingface.co/papers/2611.15131",
+      "github_repo": "https://github.com/inclusionAI/Duo",
+      "github_repo_source": "hf",
+      "github_stars": 60,
+      "project_page": "https://duo-v1.github.io/",
+      "organization": "inclusionAI",
+      "hf_published": "2026-11-11",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.15131",
+      "pdf_url": "https://arxiv.org/pdf/2611.15131",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 1.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 13.74,
+      "score_breakdown": {
+        "keyword_raw": 1,
+        "keyword_matched": [
+          "audio"
+        ],
+        "category": 0.0,
+        "popularity": 11.49,
+        "stars_counted": 60,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 43 赞 ｜ 💻 [代码](https://github.com/inclusionAI/Duo)",
+      "authors_display": "Hengyuan Cao, Biao Gong, Guoshan Lu, Qiyuan Zhang, Lin Liu, Yiding Tian 等 20 人"
+    },
+    {
+      "arxiv_id": "2611.12762",
+      "title": "Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery",
+      "abstract": "We introduce Sage-Taiyi, a metacognition-inspired architecture that uses accumulated scientific understanding to guide what to investigate next and how to investigate it. Through explicit monitoring and control, the system revises its understanding of evidence, assumptions, and unresolved questions, then uses these assessments to adapt research targets and select reusable reasoning methods. On Taiyi-Bench, an AI co-scientist ideation benchmark comprising 265 tasks from 50 papers across ten disciplines, Sage-Taiyi ranks first on all eight metrics of historical rediscovery and open-ended ideation, achieving an Overall score of 54.0 compared with 47.9 for the strongest baseline, AI Scientist-v2. It also performs well on two external scientific ideation benchmarks. Five expert-guided collaborations further connect its proposals to experimental and computational validation across chemistry, materials science, and engineering. In chemistry, reaction-condition optimization raises the yield of cobalt-catalyzed carbonylation from trace amounts to 84% and photocatalytic allylic amination from 13% to 69%. These results support metacognitive regulation as an approach to scientific ideation and its progression toward practical validation.",
+      "authors": [
+        "Weida Wang",
+        "Benteng Chen",
+        "Yigeng Jiang",
+        "Shuchen Pu",
+        "Weiping Shen",
+        "Zichao Liu",
+        "Yulin Su",
+        "Zitong Wang",
+        "Siyu Zhou",
+        "Zifu Wang",
+        "Yizhi Li",
+        "Xin Zong",
+        "Yuning Yang",
+        "Jixiang Bi",
+        "Yuan Wang",
+        "Chuyi Peng",
+        "Shiyao Geng",
+        "Qi Zhang",
+        "Kuan Lu",
+        "Mengzhu Li",
+        "Weiwang Xu",
+        "Peishan Xiang",
+        "Chengjun Liu",
+        "Chengrui Wei",
+        "Fangchen Yu",
+        "Shengji Tang",
+        "Yichen Jiang",
+        "Jingqi Ye",
+        "Cheng Yang",
+        "Tao Hu",
+        "Jianbiao Mei",
+        "Qinglong Cao",
+        "Kun Li",
+        "Yixin Chen",
+        "Shengyuan Xu",
+        "Juncheng Xiao",
+        "Yiheng Wang",
+        "Ruizhe Chen",
+        "Shiyang Feng",
+        "Runmin Ma",
+        "Xiangchao Yan",
+        "Zongsheng Cao",
+        "Haomeng Hu",
+        "Yu Ke",
+        "Taihui Wu",
+        "Meng Dai",
+        "Xu Guo",
+        "Haoyang Peng",
+        "Yinglong Ni",
+        "Pingsen Shi",
+        "Xiaosong Wang",
+        "Shuyue Hu",
+        "Haijun Li",
+        "Sherry Dongqi Bao",
+        "Yang Yang",
+        "Chao Yang",
+        "Jie Hou",
+        "Tianfan Fu",
+        "Yi Gong",
+        "Jin Zeng",
+        "Mao Su",
+        "Hongxia Hao",
+        "Fanyang Mo",
+        "Fenghua Ling",
+        "Tianshu Yu",
+        "Yunqi Cai",
+        "Baihong Chi",
+        "Jingwei Wang",
+        "Lei Wang",
+        "Chuncheng Bu",
+        "Shide Lv",
+        "Guangyu Wang",
+        "Yuqiang Li",
+        "Chunfeng Song",
+        "Lei Bai",
+        "Hui Wang",
+        "Xujun Fu",
+        "Li Cao",
+        "Lei Chen",
+        "Dahua Lin",
+        "Xing Xie",
+        "Bowen Zhou",
+        "Wenlong Zhang",
+        "Pinlong Cai",
+        "Peng Ye",
+        "Aiwen Lei",
+        "Jie Li",
+        "Shengchun Wang",
+        "Bo Zhang",
+        "Shufei Zhang"
+      ],
+      "hf_upvotes": 59,
+      "hf_url": "https://huggingface.co/papers/2611.12762",
+      "github_repo": "https://github.com/Alpha-Innovator/Sage-Taiyi",
+      "github_repo_source": "hf",
+      "github_stars": 18,
+      "project_page": "https://alpha-innovator.github.io/Sage-Taiyi/",
+      "organization": "Shanghai AI Laboratory",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.12762",
+      "pdf_url": "https://arxiv.org/pdf/2611.12762",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 13.714,
+      "score_breakdown": {
+        "keyword_raw": 2,
+        "keyword_matched": [
+          "optimization"
+        ],
+        "category": 0.0,
+        "popularity": 11.21,
+        "stars_counted": 18,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 59 赞 ｜ 💻 [代码](https://github.com/Alpha-Innovator/Sage-Taiyi)",
+      "authors_display": "Weida Wang, Benteng Chen, Yigeng Jiang, Shuchen Pu, Weiping Shen, Zichao Liu 等 90 人"
+    },
+    {
+      "arxiv_id": "2611.03953",
+      "title": "P^2-MOPD: Accelerating Multi-Teacher On-Policy Distillation via Parameter Priors",
+      "abstract": "Multi-teacher on-policy distillation consolidates expert capabilities by supervising student-generated trajectories, whereas task arithmetic offers a training-free alternative through linear parameter combinations. We view the linear combination of student and expert parameters as a single differentiable model and propose P^2-MOPD, which jointly optimizes the mixing coefficients and the student weights under the same on-policy distillation objective. Unlike task arithmetic, which stays within the span of the frozen student and expert parameters for any choice of merging coefficients, P^2-MOPD keeps the student trainable, so the experts act as parameter priors without confining it to this span. Across four domains at 1.7B and 4B scales, P^2-MOPD achieves faster and more balanced recovery than MOPD from the same initialization, surpassing its final average recovery in half the training steps. At the end of training, our 1.7B model reaches 94.7% average recovery, versus 80.9% for MOPD.",
+      "authors": [
+        "Sinuo Wang",
+        "Jiacheng Lu",
+        "Zeyu Zhang",
+        "Maojia Song",
+        "Rui Sun",
+        "Beidi Luan",
+        "Yutong Xie",
+        "Jing Li",
+        "Daxin Jiang",
+        "Qi Wu",
+        "Zuo Bai"
+      ],
+      "hf_upvotes": 72,
+      "hf_url": "https://huggingface.co/papers/2611.03953",
+      "github_repo": "https://github.com/SinuoWang/P2-MOPD",
+      "github_repo_source": "hf",
+      "github_stars": 18,
+      "organization": "StepFun",
+      "hf_published": "2026-11-02",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.03953",
+      "pdf_url": "https://arxiv.org/pdf/2611.03953",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 0.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 13.519,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 0.0,
+        "popularity": 12.02,
+        "stars_counted": 18,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 72 赞 ｜ 💻 [代码](https://github.com/SinuoWang/P2-MOPD)",
+      "authors_display": "Sinuo Wang, Jiacheng Lu, Zeyu Zhang, Maojia Song, Rui Sun, Beidi Luan 等 11 人"
+    },
+    {
+      "arxiv_id": "2611.12527",
+      "title": "WaveGen: Truly End-to-End Waveform Generation via Internal Spectral Trajectory Learning",
+      "abstract": "This work proposes WaveGen, a fully end-to-end diffusion-based text-to-waveform framework based on Spectral Forcing, which jointly learns an internal spectral trajectory and the target waveform trajectory within a single model, enabling direct end-to-end text-to-waveform generation. Unlike recent TTS pipelines, WaveGen does not rely on separately trained or externally decoded intermediate representations, such as neural audio codecs, Mel-spectrogram vocoders, or VAE-based latent models. In addition, WaveGen performs internal text-speech alignment within a single model, eliminating the need for external alignment modules such as duration predictors. To preserve a truly end-to-end formulation, our framework further avoids dependence on self-supervised representations, such as BERT-based text embeddings and Wav2Vec 2.0-based semantic representations, as well as semantic distillation methods for training optimization. To achieve this, we carefully design Spectral Forcing, a model architecture with disentangled diffusion heads, and a training objective based on a multi-scale spectral v-loss. We further validate the scalability of end-to-end TTS models by scaling the model size from 0.1B to 0.6B parameters. Using a single architecture, open-source data, and one-stage training, without external modules such as duration predictor or REPA, WaveGen demonstrates fully end-to-end waveform generation achieving state-of-the-art performance on the Emilia training dataset. In particular, WaveGen achieves a WER of 1.47 and a SIM of 0.75 on the Seed-en benchmark. Source code and checkpoints are available at https://github.com/sh-lee-prml/WaveGen",
+      "authors": [
+        "Sang-Hoon Lee",
+        "Ha-Yeong Choi"
+      ],
+      "hf_upvotes": 19,
+      "hf_url": "https://huggingface.co/papers/2611.12527",
+      "github_repo": "https://github.com/sh-lee-prml/WaveGen",
+      "github_repo_source": "hf",
+      "github_stars": 58,
+      "project_page": "https://huggingface.co/spaces/LeeSangHoon/WaveGen",
+      "organization": "Ajou university",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.12527",
+      "pdf_url": "https://arxiv.org/pdf/2611.12527",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 9.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 13.502,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "optimization",
+          "self-supervised",
+          "tts",
+          "audio"
+        ],
+        "category": 0.0,
+        "popularity": 9.25,
+        "stars_counted": 58,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 19 赞 ｜ 💻 [代码](https://github.com/sh-lee-prml/WaveGen)",
+      "authors_display": "Sang-Hoon Lee, Ha-Yeong Choi"
+    },
+    {
+      "arxiv_id": "2611.10690",
+      "title": "JoVox: Joint Hierarchical Flow Matching for Lightweight Voxel Generation",
+      "abstract": "Generating high-fidelity voxels while keeping their lightweight nature remains an open problem in computer vision. Current generators are either high-fidelity but computationally heavy, or lightweight but of lower fidelity. Hierarchical methods keep the lightweight nature of voxels. However, their coarse levels, which decide where all finer cells can appear, are generated with the least information about the shape and are never revisited, so they are often plausible but wrong. Our key insight is to let finer cells take part in deciding coarse cells. To this end, we propose JoVox, a discrete flow matching framework that learns the joint distribution of all levels of the voxel hierarchy, instead of a separate distribution for each level, so that coarse cells can be predicted with finer cells already generated nearby. Within this framework, we further introduce a two-level prediction, which outputs the cells two levels finer at once instead of one level finer, halving the number of levels that the network processes and yielding voxels of higher fidelity. We also introduce an unmasking strategy that revisits early decisions once finer cells are generated and corrects inconsistencies in masked diffusion models. Our framework outperforms the baselines on both unconditional and image-conditioned voxel generation. Compared with the current state-of-the-art TRELLIS.2, we achieve 8x higher training throughput, 1/15 of the FLOPs in a forward pass, train on 4 vs. 32 GPUs, and obtain higher quality with an 11% lower Chamfer distance.",
+      "authors": [
+        "Xiangjun Tang",
+        "Jianqi Chen",
+        "Peter Wonka"
+      ],
+      "hf_upvotes": 4,
+      "hf_url": "https://huggingface.co/papers/2611.10690",
+      "github_repo": "https://github.com/yuyujunjun/JoVox",
+      "github_repo_source": "hf",
+      "github_stars": 61,
+      "project_page": "https://yuyujunjun.github.io/Jovox-page/",
+      "organization": "King Abdullah University of Science and Technology",
+      "hf_published": "2026-11-07",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.10690",
+      "pdf_url": "https://arxiv.org/pdf/2611.10690",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 3.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 9.703,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "flow matching"
+        ],
+        "category": 0.0,
+        "popularity": 6.95,
+        "stars_counted": 61,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 4 赞 ｜ 💻 [代码](https://github.com/yuyujunjun/JoVox)",
+      "authors_display": "Xiangjun Tang, Jianqi Chen, Peter Wonka"
+    },
+    {
+      "arxiv_id": "2611.13001",
+      "title": "One Table, Many Queries: Benchmarking Generalist Tabular Models Across Generation, Imputation, and Prediction",
+      "abstract": "Generation, imputation, and prediction query different aspects of the same tabular distribution, but are usually evaluated separately. This leaves unclear which capabilities they share, how their training objectives interact, and whether one model can perform all three well. We introduce the One Table Benchmark (), spanning 56 datasets, 46 registered methods, and 20 capability axes under aligned data splits and explicit task contracts. We compare task ranks on aligned support, train five backbones under all seven non-empty objective combinations on five datasets with three seeds, and contrast fixed-model profiles with specialist portfolios. Rank comparisons connect imputation and prediction through numerical recovery and dependence preservation, and link generation to both through predictive utility; distributional fidelity follows different, sometimes opposing, rankings. Objective interventions show the largest pooled gains from including the recipient's own objective. Generation has the broadest coverage of positive pooled auxiliary effects, while prediction shows potential to improve imputation and synthetic-data utility, with responses that vary across backbones. Cross-addition effects reveal that objective benefits need not add and depend on the objectives already present. Fixed-model comparisons expose corresponding utility--fidelity trade-offs: some generalists surpass specialist portfolios on utility, while fidelity continues to favor specialization. Frozen foundation models show strong prediction and numerical point imputation, together with promising synthetic-data utility, highlighting their potential across all three tasks. These findings motivate unified tabular models that share useful conditional information while improving categorical reconstruction and faithful joint sampling.",
+      "authors": [
+        "Yuanrui Wang",
+        "Kaifang Li",
+        "Xuanyue Li",
+        "Ziyun Li",
+        "Yan Lu",
+        "Xingxuan Zhang",
+        "Peng Cui"
+      ],
+      "hf_upvotes": 40,
+      "hf_url": "https://huggingface.co/papers/2611.13001",
+      "github_repo": "https://github.com/limix-ldm-ai/OTBench",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "organization": "Stable AI",
+      "hf_published": "2026-11-08",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.13001",
+      "pdf_url": "https://arxiv.org/pdf/2611.13001",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 0.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 7.825,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 0.0,
+        "popularity": 6.32,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 40 赞 ｜ 💻 [代码](https://github.com/limix-ldm-ai/OTBench)",
+      "authors_display": "Yuanrui Wang, Kaifang Li, Xuanyue Li, Ziyun Li, Yan Lu, Xingxuan Zhang 等 7 人"
+    },
+    {
+      "arxiv_id": "2610.40394",
+      "title": "Scaling Mathematical Proof Supervision from Structured Textbooks",
+      "abstract": "Mathematical supervision for language models is typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence), a large-scale corpus that converts 2,118 textbooks spanning the core areas of university-level mathematics subjects into approximately 380K structured proof-supervision records while preserving chapter order, proposition-proof links, dependency references, and source provenance. Leveraging these structural signals, we explore curriculum learning across multiple mathematical subjects and characterize scaling patterns with supervision volume and source breadth. At full scale, fine-tuning on TOME-Math raises the unweighted mean score across our held-out evaluations and established public benchmarks by 16.7 percentage points over the base model, while exceeding all three public instruction-data baselines evaluated in aggregate. Our findings highlight structured textbooks as both a scalable source of mathematical supervision and an empirical framework for studying the impact of data organization on mathematical reasoning. We will release the corpus to facilitate further research on structured mathematical supervision.",
+      "authors": [
+        "Youqing Fang",
+        "Zhouqi Hua",
+        "Yinhao Tang",
+        "Yuzhe Gu",
+        "Lingkai Kong",
+        "Bin Liu",
+        "Weiming Zhang",
+        "Kai Chen",
+        "Yanan Sun",
+        "Wenwei Zhang"
+      ],
+      "hf_upvotes": 49,
+      "hf_url": "https://huggingface.co/papers/2610.40394",
+      "project_page": "https://tome-math.github.io/",
+      "organization": "Intern Large Models",
+      "hf_published": "2026-10-29",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2610.40394",
+      "pdf_url": "https://arxiv.org/pdf/2610.40394",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 0.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 7.5,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 0.0,
+        "popularity": 7.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 49 赞",
+      "authors_display": "Youqing Fang, Zhouqi Hua, Yinhao Tang, Yuzhe Gu, Lingkai Kong, Bin Liu 等 10 人"
+    },
+    {
+      "arxiv_id": "2611.09382",
+      "title": "Exploring Weight-Space Programming: Capabilities, Generalization, and Limitations",
+      "abstract": "Weight-Space Programming (WSP) enables reasoning agents to directly inspect and modify neural network parameters, offering an alternative to gradient-based model adaptation. However, its capabilities, cross-task generalization, and practical limitations remain insufficiently understood. We systematically investigate WSP through 16 editing trajectories across seven benchmarks and two model scales (Qwen3.5-0.8B and Qwen3.5-9B). Our findings reveal three key insights. First, WSP can achieve substantial performance gains through highly localized interventions. On full held-out evaluations, accuracy improves by up to 29.45, 4.42, 36.72, and 17.11 percentage points on MATH-500, GPQA Diamond, IFEval, and SciBench, respectively. Notably, modifying only 1,023 parameters yields a 29.45-point improvement. Second, WSP exhibits promising but uneven cross-task generalization. A Math-edited checkpoint improves GPQA Diamond, IFEval, and SciBench by 3.03, 12.18, and 20.10 points, respectively, without further editing, while leaving SciCode performance unchanged. Third, effective editing remains challenging and inconsistent. Outcomes vary substantially across trajectories, and six of the 16 trajectories retain the original weights when candidate improvements cannot be reliably validated. Together, these results highlight WSP's potential for highly localized model adaptation while revealing important challenges in intervention discovery, reliability, and cross-task transfer. Homepage: https://wsp-scope.github.io/ GitHub: https://github.com/WSP-Scope/WSP-Scope-Project",
+      "authors": [
+        "Junru Hu",
+        "Cheng Tang",
+        "Wei Li",
+        "Hongze Zhu",
+        "Chun-Mei Feng",
+        "Qi Zhang",
+        "Yirong Chen",
+        "Ming Hu"
+      ],
+      "hf_upvotes": 19,
+      "hf_url": "https://huggingface.co/papers/2611.09382",
+      "github_repo": "https://github.com/WSP-Scope/WSP-Scope-Project",
+      "github_repo_source": "hf",
+      "github_stars": 8,
+      "project_page": "https://wsp-scope.github.io/",
+      "hf_published": "2026-11-06",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.09382",
+      "pdf_url": "https://arxiv.org/pdf/2611.09382",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 3.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.109,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "generalization",
+          "neural network"
+        ],
+        "category": 0.0,
+        "popularity": 4.36,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 19 赞 ｜ 💻 [代码](https://github.com/WSP-Scope/WSP-Scope-Project)",
+      "authors_display": "Junru Hu, Cheng Tang, Wei Li, Hongze Zhu, Chun-Mei Feng, Qi Zhang 等 8 人"
+    },
+    {
+      "arxiv_id": "2611.05984",
+      "title": "On the Design of Hyper-Connections: Simplification, Stability, and Scalability",
+      "abstract": "Hyper-Connections (HC) architectures are increasingly adopted in frontier language models, yet their components remain insufficiently understood and introduce non-negligible training overhead. In this work, we systematically study the HC architecture to understand its components and identify simpler, more efficient designs. We find that learned read/write gating without mixing and unconstrained mixing with fixed gates form two effective interaction groups: either alone achieves performance comparable to mHC. We also identify repeated access to the expanded residual state as a major source of training overhead, even without mixing. These findings lead to SimpleHC, which simplifies the architecture by removing residual mixing and simplifies execution through shared memory access, using the resulting additive structure and shared gate inputs. Layer-specific gates share a group-entry state, enabling batched reads and deferred writes; scalar corrections exactly preserve preceding sublayer output contributions. Our analyses support both the retained residual structure and the design of shared memory access. SimpleHC incurs only 2.4% extra end-to-end training time over a vanilla residual baseline at the largest tested scale. It maintains performance comparable to mHC when scaling from 15B to 30B MoE models, exhibits smoother gradient dynamics during standard training, and remains stable under stress. We hope SimpleHC will encourage a broader pursuit of simplicity in foundation model design, making performance gains more accessible and practical at scale.",
+      "authors": [
+        "Xiangdong Zhang",
+        "Xiaohan Qin",
+        "Sunan Zou",
+        "Tuo Dai",
+        "Bizhao Shi",
+        "Zhuo Xia",
+        "Yebin Yang",
+        "Yizhou Chen",
+        "Yuliang Liu",
+        "Yu Cheng",
+        "Junchi Yan"
+      ],
+      "hf_upvotes": 29,
+      "hf_url": "https://huggingface.co/papers/2611.05984",
+      "github_repo": "https://github.com/aHapBean/SimpleHC",
+      "github_repo_source": "hf",
+      "github_stars": 21,
+      "organization": "dots studio",
+      "hf_published": "2026-11-04",
+      "hf_featured": "2026-11-13",
+      "abs_url": "https://arxiv.org/abs/2611.05984",
+      "pdf_url": "https://arxiv.org/pdf/2611.05984",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 0.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 6.885,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 0.0,
+        "popularity": 5.39,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 29 赞 ｜ 💻 [代码](https://github.com/aHapBean/SimpleHC)",
+      "authors_display": "Xiangdong Zhang, Xiaohan Qin, Sunan Zou, Tuo Dai, Bizhao Shi, Zhuo Xia 等 11 人"
+    },
+    {
+      "arxiv_id": "2611.13572",
+      "title": "Market-Conditioned JEPA: Learning from Unpredictable Market Shocks",
+      "abstract": "Much of the variation in financial time series is driven by market-wide shocks that cannot be predicted from an asset's own history. Per-asset self-supervised learning treats this variation as irreducible noise. Under a latent factor model, we show that conditioning prediction on the realized market factor makes the asset's market exposure necessary for optimal prediction, while reducing the noise against which the asset-specific component is learned. Building on this insight, we introduce Market-Conditioned JEPA (MC-JEPA), a joint-embedding predictive architecture for financial time series. During training, we construct a leave-one-out market condition for each asset from the future target embeddings of other assets and incorporate it through factor loadings derived from the asset's own representation. On 11 years of minute-level Chinese A-share data, MC-JEPA improves over per-asset JEPA across nine targets spanning returns, market exposure, risk, and liquidity, with the strongest and most statistically significant gains in exposure, risk, and liquidity. It achieves the best RankIC on all liquidity targets and on return horizons from two hours to five days, outperforming time-series foundation models and self-supervised baselines, and delivers the best portfolio performance in a historical backtest. Ablations show that the return and exposure gains require the condition to be aligned with the realized market movement. After restoring the volatility scale removed by normalization, the predictor's factor loadings rank stocks by market beta nearly as well as a supervised probe, without labels. A synthetic factor-model study with known parameters shows that conditioning improves the recovery of both market exposure and the asset-specific component.",
+      "authors": [
+        "Yuqi Wang",
+        "Fengyuan Liu",
+        "Mukai Li",
+        "Haochen Luo",
+        "Lei Li",
+        "Qi Liu"
+      ],
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2611.13572",
+      "github_repo": "https://github.com/OpenFinMind/MC-JEPA",
+      "github_repo_source": "hf",
+      "github_stars": 3,
+      "organization": "OpenFinMind",
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.13572",
+      "pdf_url": "https://arxiv.org/pdf/2611.13572",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-10",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE"
+      ],
+      "comment": "23 pages, 4 figures, 14 tables",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.924,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "time series",
+          "self-supervised"
+        ],
+        "category": 2.75,
+        "popularity": 2.24,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞 ｜ 💻 [代码](https://github.com/OpenFinMind/MC-JEPA)",
+      "authors_display": "Yuqi Wang, Fengyuan Liu, Mukai Li, Haochen Luo, Lei Li, Qi Liu"
+    },
+    {
+      "arxiv_id": "2611.11890",
+      "title": "Training Vision Transformers to Focus: Emergence of Spatial Attention Head Specialization",
+      "abstract": "Self-supervised learning in Vision Transformer models, such as DINO, enables robust visual perception without requiring labeled data by leveraging large-scale image datasets. However, these models lack a focusing mechanism during training, resulting in perceptual representations that are often ambiguous or overly similar. In this work, we introduce two visual focusing loss functions designed to establish correspondence between the model's attention and specific regions within images. Specifically, we leverage the multi-head attention mechanism within the model to selectively steer the model's focus, leading to the emergence of spatial attention head specialization, characterized by diverse and spatially focused perceptual capabilities without requiring annotations. Through both qualitative and quantitative evaluations, we demonstrate that our method substantially increases the spatial selectivity and diversity of attention heads, improving both interpretability and performance on dense prediction tasks such as zero-shot image segmentation.",
+      "authors": [
+        "Yuji Nozawa",
+        "Yu-Chieh Lin",
+        "Youyang Ng"
+      ],
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2611.11890",
+      "github_repo": "https://github.com/yuji-nozawa/ReFoCo",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "project_page": "https://yuji-nozawa.github.io/ReFoCo/",
+      "hf_published": "2026-11-09",
+      "hf_featured": "2026-11-10",
+      "abs_url": "https://arxiv.org/abs/2611.11890",
+      "pdf_url": "https://arxiv.org/pdf/2611.11890",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.736,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "self-supervised",
+          "interpretability"
+        ],
+        "category": 0.0,
+        "popularity": 2.24,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞 ｜ 💻 [代码](https://github.com/yuji-nozawa/ReFoCo)",
+      "authors_display": "Yuji Nozawa, Yu-Chieh Lin, Youyang Ng"
+    },
+    {
+      "arxiv_id": "2611.12955",
+      "title": "Predictive Surprise as Self-Grounding Concept Bottleneck for Interpretable Time Series",
+      "abstract": "Time-series classifiers deployed in risk-sensitive domains must be (1) accurate, (2) interpretable, and (3) able to abstain when evidence is weak. Existing methods do not deliver all 3 at once, and the obstacle is structural, rather than logistical. Meaningful temporal patterns cannot be defined without knowing segment boundaries, yet meaningful boundaries cannot be placed without knowing which patterns to expect. Existing approaches break this circularity by using fixed windows or expert-annotated vocabularies, thereby sacrificing at least one of the 3 properties. We introduce ConceptTime, which closes the loop through a single self-supervised signal. A frozen probabilistic forecaster predicts a distribution over the next observation at every timestep of the sequence. We call the mismatch between its prediction and the realized signal the predictive surprise. This signal both locates segment boundaries and characterizes each resulting segment through the forecaster. Segments are thus grounded by how they behaved relative to expectation, not by what they look like. These summaries cluster into a vocabulary of dynamical regimes that we call concepts. A lightweight head classifies from the concept sequence, and the distance to the nearest concept yields reliability by design. Across 17 public benchmarks, ConceptTime is competitive with state-of-the-art black-box accuracy, beats every interpretable baseline, and retains near-98% accuracy on Epilepsy with 1% of labels. It further remains competitive with softmax, prototype-distance, and SHAP/TimeX/TimeX++ on OOD detection and deletion faithfulness, without a single annotation, language model call, or domain expert. Code is available at: https://github.com/Sachithx/ConceptTime.git.",
+      "authors": [
+        "Sachith Abeywickrama",
+        "Emadeldeen Eldele",
+        "Min Wu",
+        "Xiaoli Li",
+        "Chau Yuen"
+      ],
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2611.12955",
+      "github_repo": "https://github.com/Sachithx/ConceptTime",
+      "github_repo_source": "hf",
+      "github_stars": 7,
+      "project_page": "https://sachithx.github.io/research/concepttime.html",
+      "organization": "Nanyang Technological University",
+      "hf_published": "2026-11-07",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.12955",
+      "pdf_url": "https://arxiv.org/pdf/2611.12955",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.232,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "time series",
+          "self-supervised"
+        ],
+        "category": 0.0,
+        "popularity": 1.73,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/Sachithx/ConceptTime)",
+      "authors_display": "Sachith Abeywickrama, Emadeldeen Eldele, Min Wu, Xiaoli Li, Chau Yuen"
+    },
+    {
+      "arxiv_id": "2611.13885",
+      "title": "Are Causal Neuron Circuits Unique and Transferable?",
+      "abstract": "Interpretability demonstrations often show that intervening on a group of neurons changes a model's answer. A recent example removes an 18-neuron group in Qwen3-32B and the model answers \"Simba\" instead of \"Scar\" to a two-hop Lion King riddle. Such a demonstration establishes that the group matters, but not how much of it is necessary, whether other groups could do the same, or whether the effect carries over to other inputs. We ask: when intervening on a group of neurons changes a model's answer, how much of that group is actually necessary? For every selected group we measure all 4,096 subsets of 12 MLP neurons. On a two-alternative capital task (Qwen3-0.6B), zero-ablating 12 selected neurons lowers the answer margin by 27% while random neurons barely change it, yet replacing the same neurons with their values from other questions also barely changes it: their activations are nearly constant across questions, and we find no evidence that they carry question-specific content. On two-hop relation chains, patching 12 neurons with activations from the first-hop question shifts the answer to the bridge entity (from Scar to Simba): the greedy answer starts with the bridge in 9/11 chains for Qwen3-1.7B, 9/11 for Llama-3.2-1B and 8/10 for Gemma-3-1B; random neurons never do. The full group is rarely necessary: a few neurons often suffice, and in many chains disjoint subsets each flip the answer on their own, in an exploratory analysis most often when the model is less confident. Group effects transfer to rephrasings of the same chain but are much weaker on other tested chains. We study neuron-level causal interventions and alternative subsets; we do not recover the full connectivity of circuits.",
+      "authors": [
+        "Ömer Tekin Yavuz"
+      ],
+      "hf_upvotes": 6,
+      "hf_url": "https://huggingface.co/papers/2611.13885",
+      "github_repo": "https://github.com/omtekyav/causal-neuron-circuits",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "hf_published": "2026-11-10",
+      "hf_featured": "2026-11-11",
+      "abs_url": "https://arxiv.org/abs/2611.13885",
+      "pdf_url": "https://arxiv.org/pdf/2611.13885",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "published": "2026-11-10",
+      "updated": "2026-11-11",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "comment": "13 pages, 5 figures, 4 tables. v2: LaTeX source, content unchanged. Code, data and results: https://github.com/omtekyav/causal-neuron-circuits",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.199,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "interpretability"
+        ],
+        "category": 2.0,
+        "popularity": 2.45,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 6 赞 ｜ 💻 [代码](https://github.com/omtekyav/causal-neuron-circuits)",
+      "authors_display": "Ömer Tekin Yavuz"
+    },
+    {
+      "arxiv_id": "2611.01182",
+      "title": "Fast and Exact Relative-Position Attention via Structure-Aware Kernels",
+      "abstract": "Relative-position attention mechanisms offer compelling alternatives to RoPE across various transformer architectures, delivering superior performance in domains such as audio. These mechanisms typically modify attention scores by adding content-position or bias-position terms. Unlike RoPE, which encodes position via per-token rotations directly on the queries and keys, relative-position terms generally require pairwise offset-dependent computation or lookups, complicating their integration into fused attention kernels and introducing severe memory, bandwidth, and compute overheads as sequences scale. To address this bottleneck, we propose an exact attention algorithm that incorporates additive relative-position terms into FlashAttention-style tiled computation. Our method (1) uses offset-aware tiling to avoid redundant indexing and memory accesses, (2) computes only the necessary key/query-relation products and reuses them across token pairs in both forward and backward passes, and (3) uses offset-based gradient sharding and aggregation, eliminating atomic contention. We provide a unified, efficient Triton implementation across diverse relative-position attention mechanisms and evaluate it against naive and specialized implementations. For 8K-token sequences, our method speeds up the forward (backward) pass by 1.8-6.4times (2.0-21times) and reduces peak memory up to 2.9-128times (1.4-54times) over the strongest baseline for each mechanism, enabling long-context end-to-end transcription that is 1.8times faster and uses 2.4times less memory. Our method thus provides a drop-in, hardware-efficient solution for scaling relative-position attention transformers.",
+      "authors": [
+        "Delyan Boychev",
+        "Ivo Petrov",
+        "Dimitar I. Dimitrov"
+      ],
+      "hf_upvotes": 24,
+      "hf_url": "https://huggingface.co/papers/2611.01182",
+      "organization": "Institute for Computer Science, Artificial intelligence and Technology ",
+      "hf_published": "2026-10-31",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.01182",
+      "pdf_url": "https://arxiv.org/pdf/2611.01182",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 1.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 5.149,
+      "score_breakdown": {
+        "keyword_raw": 1,
+        "keyword_matched": [
+          "audio"
+        ],
+        "category": 0.0,
+        "popularity": 4.9,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 24 赞",
+      "authors_display": "Delyan Boychev, Ivo Petrov, Dimitar I. Dimitrov"
+    },
+    {
+      "arxiv_id": "2611.12187",
+      "title": "Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition",
+      "abstract": "Federated learning (FL) is a promising research paradigm that enables collaborative model training across distributed clients without data sharing. To handle unlabeled data in local clients, existing unsupervised FL research has primarily focused on tasks like clustering and self-supervised representation learning, leaving the critical problem of unsupervised visual recognition largely unexplored. To bridge this gap, we introduce FedUR, the first framework designed for unsupervised recognition by leveraging the zero-shot capabilities of pre-trained vision-language models like CLIP. Specifically, FedUR addresses data heterogeneity through a pseudo-labeling mechanism with a class-aware data selection strategy. This strategy first estimates a global pseudo-label distribution, then allocates pseudo-labeled data to clients accordingly. To handle the uncertainty of conventional positive pseudo-labels, FedUR further incorporates class weights and a negative pseudo-labeling strategy. Furthermore, FedUR proposes a personalized prompt aggregation protocol where general visual prompts are aggregated on the server, and personalized text prompts encoding local knowledge are retained on clients. Extensive experiments demonstrate that FedUR consistently outperforms baseline methods under both label-level and feature-level distribution shifts. We believe this work paves the way for further advances in federated unsupervised recognition. Code will be available at {github.com/tim-learn/FedUR/}}.",
+      "authors": [
+        "Jian Liang",
+        "Kuangpu Guo",
+        "Ran He",
+        "Tieniu Tan"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.12187",
+      "pdf_url": "https://arxiv.org/pdf/2611.12187v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/tim-learn/FedUR",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 13.0,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 4.75,
+      "score_breakdown": {
+        "keyword_raw": 11,
+        "keyword_matched": [
+          "self-supervised",
+          "representation learning",
+          "federated learning",
+          "uncertainty"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/tim-learn/FedUR)",
+      "authors_display": "Jian Liang, Kuangpu Guo, Ran He, Tieniu Tan"
+    },
+    {
+      "arxiv_id": "2611.08379",
+      "title": "Module-Aware Optimization for Graph Neural Networks",
+      "abstract": "Different optimizers impose different geometries on parameter updates. Adaptive methods such as Adam and AdamW use coordinate-wise updates, while matrix-aware optimizers such as Muon utilize weight-matrix structure through orthogonalized updates. For Graph Neural Networks (GNNs), however, the effective geometry of its weight matrices is shaped not only by its learned channel-mixing weights, but also by the graph-propagated representations it acts on. Thus, even if an update is well normalized as a matrix, its effect on the layer output can be amplified when applied to graph-propagated features. To address this gap, we introduce GraphMuon, a graph-aware optimizer that adapts Muon's matrix updates to the covariance structure of graph-propagated layer inputs. GraphMuon performs orthogonalization in a metric defined by these propagated representations and normalizes step sizes according to the update's induced effect on the layer representation. We show that theoretically, vanilla Muon can suffer from graph-induced update amplification, while our GraphMuon can mitigate this effect. As such, our GraphMuon yields a graph-metric analogue of Muon's polar update step. Empirically, GraphMuon achieves 1.32times-2.42times validation-loss time-to-target speedups over AdamW on three large-scale OGB benchmarks. Across 15 dataset-architecture configurations spanning node classification, inductive graph classification, and graph regression, it achieves lower time-to-target in 13 cases, while maintaining competitive or superior predictive performance. Code is available at https://github.com/guy-hadad/GraphMuon.",
+      "authors": [
+        "Guy Hadad",
+        "Haggai Roitman",
+        "Moshe Eliasof",
+        "Bracha Shapira"
+      ],
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2611.08379",
+      "github_repo": "https://github.com/guy-hadad/GraphMuon",
+      "github_repo_source": "hf",
+      "github_stars": 4,
+      "hf_published": "2026-11-05",
+      "hf_featured": "2026-11-12",
+      "abs_url": "https://arxiv.org/abs/2611.08379",
+      "pdf_url": "https://arxiv.org/pdf/2611.08379",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.482,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "optimizer",
+          "optimization"
+        ],
+        "category": 0.0,
+        "popularity": 1.73,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/guy-hadad/GraphMuon)",
+      "authors_display": "Guy Hadad, Haggai Roitman, Moshe Eliasof, Bracha Shapira"
+    },
+    {
+      "arxiv_id": "2611.07723",
+      "title": "Static Recovery Is Not Dynamic Stability: Dynamics-Aware Benchmarking of Protein Motif Scaffolding",
+      "abstract": "Protein motif scaffolding benchmarks assess whether generative models can build scaffolds around functionally important residues. Their conclusions depend on which motifs are tested and which criteria define success. Existing benchmarks typically use small hand-curated motif sets and static refolding criteria, but protein function often depends on conformational ensembles and transitions. Here, we address both benchmark scope and success criteria. We introduce BILBY-PRO, a systematically derived benchmark of structurally conserved functional motifs from PROSITE-linked experimental structures, comprising 220 cases from 174 PROSITE motif-pattern entries. Evaluating six recent scaffold-generation models reveals distinct patterns in target coverage and unique-solution yield: RFDiffusion and Proteina solve more targets, whereas ESM3 produces more unique successful scaffolds on the targets it solves. We further introduce BILBY-MD, a reference-based all-atom molecular dynamics evaluation framework. Applied to statically solved designs from the original MotifBench benchmark, it compares motif drift, scaffold drift, motif-contact preservation, and motif-dihedral free-energy landscapes against reference simulations. Of 55 statically solved model-problem pairs, 31 satisfy our MD-supported criterion and only 8 pass all checks. Compact, self-contained motifs are often MD-supported, whereas interface-like or context-dependent motifs fail more frequently. Static refolding success therefore provides useful evidence of local motif recovery but does not establish dynamical fidelity of the full scaffold. BILBY highlights three complementary axes of motif-scaffolding evaluation: target coverage, unique-solution yield, and MD-supported dynamical fidelity.",
+      "authors": [
+        "Emile de Bruyn",
+        "Moritz Schäffler",
+        "Jannik Schneider",
+        "Sebastian R. Schmidt",
+        "Chanwoong Hwang",
+        "Aleena Siji",
+        "Utkarsh Upadhyay",
+        "Stefan Bauer",
+        "Alexander Schug",
+        "Stefan Kesselheim",
+        "Artur Yakimovich",
+        "Alina Bazarova"
+      ],
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2611.07723",
+      "github_repo": "https://github.com/PROFOUND-HFMI/BILBY-MD",
+      "github_repo_source": "hf",
+      "github_stars": 5,
+      "project_page": "https://huggingface.co/HFMI-PROFOUND",
+      "organization": "PROFOUND",
+      "hf_published": "2026-11-05",
+      "hf_featured": "2026-11-09",
+      "abs_url": "https://arxiv.org/abs/2611.07723",
+      "pdf_url": "https://arxiv.org/pdf/2611.07723",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 4.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.414,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "protein",
+          "molecular"
+        ],
+        "category": 0.0,
+        "popularity": 1.41,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/PROFOUND-HFMI/BILBY-MD)",
+      "authors_display": "Emile de Bruyn, Moritz Schäffler, Jannik Schneider, Sebastian R. Schmidt, Chanwoong Hwang, Aleena Siji 等 12 人"
+    },
+    {
+      "arxiv_id": "2611.13137",
+      "title": "Byzantine-Robust Muon: Resilient Momentum Orthogonalization for Distributed Learning",
+      "abstract": "Optimization methods, including the Muon optimizer based on the Linear Minimization Oracle (LMO) and momentum orthogonalization, have shown strong empirical performance in large-scale and distributed learning, yet their robustness to adversarial behavior and data heterogeneity is not well understood. We study these methods within a unified first-order trust-region framework and analyze Muon-based updates with robust aggregation for Byzantine-robust distributed and federated learning. Our analysis does not rely on the i.i.d. assumption and introduces a non-Euclidean notion of heterogeneity consistent with the trust-region geometry. Under this framework, we establish convergence guarantees for both general non-convex and star-convex objectives. Our results provide a theoretical characterization of Byzantine-robust Muon-based optimization, with an additive heterogeneity error floor consistent with known impossibility results, under explicit aggregation assumptions. Under an explicit additive oracle-error condition, the guarantees also cover inexact orthogonalization, with the non-convex Byzantine terms in the bound's numerator unchanged but a smaller progress denominator. In simulated federated training with ResNet-18 and ViT-Tiny on CIFAR-10, additional image benchmarks, and a 38M-parameter byte-level language model on TinyStories, the tested Muon configuration attains higher attacked accuracy (lower perplexity) than the tested SGD and normalized-SGD configurations, and than sign updates on CIFAR-10. Fixed-honest controls further show a substantial RFA advantage over averaging under a bounded RFA-query attack, higher attacked accuracy for Muon-NS than tensorwise Euclidean normalization from shared checkpoints, and lower held-out TinyStories perplexity than a tuned AdamW baseline.",
+      "authors": [
+        "Grigory Malinovsky",
+        "Yury Demidovich",
+        "Peter Richtárik"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "51 pages",
+      "abs_url": "https://arxiv.org/abs/2611.13137",
+      "pdf_url": "https://arxiv.org/pdf/2611.13137v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 15.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.75,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "optimizer",
+          "optimization",
+          "convergence",
+          "federated learning",
+          "robustness",
+          "adversarial"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Grigory Malinovsky, Yury Demidovich, Peter Richtárik"
+    },
+    {
+      "arxiv_id": "2611.16039",
+      "title": "Improved Elastic Weight Consolidation as an Optimization Constraint for Continual Learning",
+      "abstract": "Elastic Weight Consolidation (EWC) is a widely used regularization-based technique for continual learning, protecting performance on old tasks with a quadratic penalty whose empirical Fisher is usually justified through probabilistic curvature. We instead introduce Continual Learning as an Optimization Constraint (CLOC): new training must preserve chosen functionals of learned behavior. EWC's empirical Fisher is exactly the first-order form of this constraint when the preserved functional is each sample's loss. This derivation exposes a flaw: EWC implicitly weights each sample by the scale of its loss gradient, so well-fitted samples lose importance. EWC-DR observed this failure in classification; CLOC identifies its general cause. Improved Elastic Weight Consolidation (IEWC) penalizes output changes according to the first-order approximation of each old sample's loss level set, removing the weighting for any differentiable loss and output geometry, and prevents corrupt samples from dominating the importance matrix. Across classification, segmentation, language, forecasting, and diffusion, IEWC variants match or improve on EWC and outperform EWC-DR. In a held-out evaluation with validation-selected hyperparameters, uniform IEWC improves ImageNet-R accuracy over matched EWC by 2.00 percentage points (95% CI 0.93-3.07).",
+      "authors": [
+        "Davide Wiest"
+      ],
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comment": "22 pages, 7 figures. Code: https://github.com/Axym-Labs/iewc",
+      "abs_url": "https://arxiv.org/abs/2611.16039",
+      "pdf_url": "https://arxiv.org/pdf/2611.16039v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Axym-Labs/iewc",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 9.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.75,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "optimization",
+          "forecasting",
+          "continual learning"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Axym-Labs/iewc)",
+      "authors_display": "Davide Wiest"
+    },
+    {
+      "arxiv_id": "2611.12206",
+      "title": "A Geometric Invariant of Attention Predicts Head Specialization from Weights Alone",
+      "abstract": "Transformers are built with continuous symmetries in the attention mechanism. We derive $ρ$, a scalar invariant that measures each head's capacity to couple to rotary positional encodings. This framework allows us to analyze heads without forward passes, opening a new research direction into data-independent analysis of modern LLMs. Empirically, we find that $ρ$ predicts induction heads, the most-studied circuit type in mechanistic interpretability, with Spearman correlation between $-0.55$ and $-0.74$ across four bias-free RoPE models spanning $135$M to $7$B parameters. As a preliminary proof of concept, we use $ρ$ to apply YaRN to only the top-50% positional heads, which degrades perplexity less than uniform application. Code is available at https://github.com/MPedraBento/rho-invariant.",
+      "authors": [
+        "Miguel P. Bento"
+      ],
+      "published": "2026-11-09",
+      "updated": "2026-11-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "comment": "Accepted as an extended abstract at the Symmetry and Geometry in Neural Representations Workshop (NeurReps), NeurIPS 2026",
+      "abs_url": "https://arxiv.org/abs/2611.12206",
+      "pdf_url": "https://arxiv.org/pdf/2611.12206v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/MPedraBento/rho-invariant",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 9.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.75,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "interpretability",
+          "mechanistic interpretability"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/MPedraBento/rho-invariant)",
+      "authors_display": "Miguel P. Bento"
+    },
+    {
+      "arxiv_id": "2611.16322",
+      "title": "Climate Temporal Temperature Prediction via an Adaptive Stacked Bidirectional Residual Mamba Network",
+      "abstract": "Accurate temperatures forecasting relies on traditional meteorological parameters that are essential for monitoring weather informatics and guiding forecasting efforts. This study presents Deep DualMamba, a novel deep learning framework for temporal temperature prediction, built upon an enhanced variant of the recently proposed Mamba network. Unlike conventional Transformer-based architectures, which dominate foundation models but suffer from computational inefficiencies on long sequences, Deep DualMamba leverages selective structured state space models (SSMs) to achieve both scalability and performance. We identify a core limitation of prior subquadratic-time models-namely, their inability to perform long-term and robust forecasting and introduce two key innovations. First, we propose an adaptive bidirectional Mamba as encoders to learn complex and efficient features. Second, we develop a hardware-aware, parallel recurrent algorithm to compensate for the loss of convolutional efficiency, ensuring practical viability at scale. Last, the Deep DualMamba's approximation ability and convergence is theoretical analyzed. These design choices culminate in a simplified, attention- and MLP-free neural architecture that exhibits linear complexity with sequence length and significantly improved inference throughput. To demonstrate its applicability in climate informatics, we implement a full forecasting pipeline using historical meteorological data from UK monitoring stations.",
+      "authors": [
+        "Yongxiang Lei"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.16322",
+      "pdf_url": "https://arxiv.org/pdf/2611.16322v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 14.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "convergence",
+          "neural architecture",
+          "mamba",
+          "forecasting",
+          "weather"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Yongxiang Lei"
+    },
+    {
+      "arxiv_id": "2611.17019",
+      "title": "Temporal Regularized Learning: Self-Supervised Learning Local in Space and Time",
+      "abstract": "Layer-local self-supervised objectives remove the backward pass between layers, but almost all still compute their loss over a batch of samples and are therefore local in space but not in time. We introduce Temporal Regularized Learning (TeReL), a spatially and temporally local learning rule for self-supervised representation learning from sequential input streams. The key idea is to instantiate a VICReg-style objective with temporally adjacent positives and non-differentiated running population statistics, yielding a per-neuron online loss with bounded state. The objective is a soft form of Slow Feature Analysis, and its gradient is a Hebbian update of the feedforward weights and an anti-Hebbian update of one lateral matrix per layer. The aim of the experiments is to show that the rule works in a small network, not to compete with backpropagation. On a class-chunked MNIST stream, a two-layer fully connected network trained with batch size one outperforms random features (96.48% versus 95.09% linear-probe accuracy) and classical SFA, and a variant that relaxes both locality constraints is comparable to supervised backpropagation. Because training and inference use the same computation, the network can keep learning from unlabeled data during inference without loss of accuracy.",
+      "authors": [
+        "Davide Wiest"
+      ],
+      "published": "2026-11-12",
+      "updated": "2026-11-12",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comment": "13 pages, 4 figures. Code: https://github.com/Axym-Labs/TeReL",
+      "abs_url": "https://arxiv.org/abs/2611.17019",
+      "pdf_url": "https://arxiv.org/pdf/2611.17019v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Axym-Labs/TeReL",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "self-supervised",
+          "representation learning"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Axym-Labs/TeReL)",
+      "authors_display": "Davide Wiest"
+    }
+  ]
+}

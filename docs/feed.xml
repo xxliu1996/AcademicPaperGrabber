@@ -5,7 +5,14 @@
   <link>https://xxliu1996.github.io/AcademicPaperGrabber/</link>
   <description>每周自动抓取六个方向最近一周的热门论文，每个方向 10 篇，人读的那种周报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 08 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>AI 论文周报（2026-11-09 – 2026-11-15）</title>
+    <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-15.html</link>
+    <guid isPermaLink="true">https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-15.html</guid>
+    <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+    <description>本周人工智能领域的演进脉络清晰地展现出两大底层逻辑转向：在模型训练与推理系统层，从算力堆砌转向“结构极简、参数精准修剪与端侧低开销闭环”；在多模态与具身交互层，从“无约束拟真生成”加速跃迁至“物理动力学硬锁、证据链防腐与异构接触控制”。在架构端，华为 MACaQ 以层间独立的极速校准刷新大模型量化效率，而删除不到 0.05% 权重即可媲美全量微调的意外发现，直接冲击了传统的参数后训练认知；新加坡国立大学 SO-Arena 斩获超百赞，系统剖析了 System 1 非自回归快速决策的潜能与鲁棒性瓶颈。在具身与多模态端，物理真实感成为共同底色：清华少步长流式视频生成与北大 PhysLoop 物理感知闭环让生成模型加速走向仿真动力学，Robbyant 的 LingBot-Touch 则打通了多厂商异构触觉传感流形，破解灵巧手盲操难题。在智能体系统层面，KAIST 的证据链挂钩记忆（ELM）切中智能体长程交互虚假推论累积的致命要害，为构建高可信 Agent 提供了严密防腐层。相比之下，智能眼镜与可穿戴 XR 领域本周社区热度虽偏平稳，但围绕第一人称世界动作模型、脑电/心电生理信号的极简小波分词与免反向传播权重空间编程，展现出端侧微型感知系统深厚的技术积淀。 ｜ llm 10 篇；vlm 10 篇；agent 10 篇；deep-learning 10 篇；robotics 10 篇；wearable-xr 10 篇</description>
+  </item>
   <item>
     <title>AI 论文周报（2026-11-02 – 2026-11-08）</title>
     <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-08.html</link>
