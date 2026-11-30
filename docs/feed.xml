@@ -5,7 +5,14 @@
   <link>https://xxliu1996.github.io/AcademicPaperGrabber/</link>
   <description>每周自动抓取六个方向最近一周的热门论文，每个方向 10 篇，人读的那种周报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>AI 论文周报（2026-11-23 – 2026-11-29）</title>
+    <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-29.html</link>
+    <guid isPermaLink="true">https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-29.html</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <description>本周人工智能研究呈现出从“单点能力堆砌”向“系统级物理保真、拓扑动态重构与原生工具执行”加速演进的鲜明特征。在架构探索端，研究重心正由暴力扩大参数转向寻找更具计算效率的流转范式：线性循环注意力 DeltaNet-2 深入破解长序列训练发散难题，给出严格的有界状态演进；超连接架构 cmHC 与双流 LoomFormer 分别通过几何收缩约束和织机注意力打破了残差流与计算图的静态固化，实现了极低开销下的超线性能力倍增；而在扩散领域，动态循环专家结构（DyLoMo-DiT）与块扩散思考架构（Clover）同样证明了参数复用机制在深层推理中的巨大潜力。在多模态与视觉智能层面，“空间几何认知与物理交互防腐”成为共同焦点：从具备防穿透机制的视频世界模型 NoPeWorld，到内化多视角几何的 S-Mind，生成模型正加速从纯像素层面的统计拟真跨越至符合真实物理因果的确定性推演；与此同时，代码智能体在视觉任务上的压倒性表现深刻揭示了符号程序在复杂空间推理中的稳固性。在具身与物理智能端，Mamba 状态空间模型（Motion Mamba 2.0 斩获超两百赞）攻克了双足人形机器人长程全身动作自回归生成的延迟壁垒，而多智能体异步解耦控制（ACAP）与双手机械臂编程策略（PyRUA-Dex）则为低门槛真机部署树立了新范式。相比之下，智能眼镜与可穿戴 XR 领域在公开社区中虽未引发高热度刷屏，但围绕第一 ｜ llm 10 篇；vlm 10 篇；agent 10 篇；deep-learning 10 篇；robotics 10 篇；wearable-xr 10 篇</description>
+  </item>
   <item>
     <title>AI 论文周报（2026-11-09 – 2026-11-15）</title>
     <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-15.html</link>

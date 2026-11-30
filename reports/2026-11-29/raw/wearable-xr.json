@@ -1,0 +1,1214 @@
+{
+  "generated_at": "2026-11-30T05:20:04.841899+00:00",
+  "theme": "wearable-xr",
+  "theme_title": "智能眼镜 / 可穿戴 / 第一人称视觉",
+  "theme_subtitle": "AR 眼镜、头显交互、egocentric 视觉、可穿戴感知",
+  "accent": "#8a5a2b",
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 27,
+  "measured_heat_count": 2,
+  "papers": [
+    {
+      "arxiv_id": "2611.34466",
+      "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+      "abstract": "AI wearables, such as smart glasses, extend the context available to agents beyond digital environments to users' physical surroundings. With these devices, computer tasks can originate from users' ongoing activities rather than solely from explicit instructions. Through first-person observations, agents can identify objects and activities relevant to user requests and ground digital tasks in the surrounding context. We call this interaction paradigm Ego Use. However, first-person observations are limited by the wearer's viewpoint and may provide incomplete or ambiguous evidence of ongoing activities. As new observations arrive, agents may need to revise their understanding of the physical context and user intent, and reassess whether prior digital actions remain valid. Whether current agents can reliably handle these changes remains insufficiently evaluated. We introduce EgoUseBench, a benchmark for evaluating Ego Use across three interaction settings with different levels of first-person context. Computer-Use relies on explicit instructions, Offline Ego Use provides prerecorded first-person context before execution, and Online Ego Use provides continuous observations as user intent evolves. Based on over 74 hours of real-world first-person recordings, we construct 693 tasks across the three interaction settings. To capture task evolution, we track first-person observations, user requirements, and website state separately. We further group tasks by how information changes during execution, resulting in three types: Graft (revised user requirements), Refresh (new first-person observations), and Clarify (agent-initiated information seeking). We evaluate advanced models and find that average success rates in Online Ego Use are 26.3% lower than in Computer-Use. This result reveals the difficulty of keeping task execution aligned with evolving first-person context and user intent.",
+      "authors": [
+        "Yurun Chen",
+        "Biao Yi",
+        "Qihang Yu",
+        "Keting Yin",
+        "Shengyu Zhang"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-26",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.34466",
+      "pdf_url": "https://arxiv.org/pdf/2611.34466v2",
+      "hf_upvotes": 20,
+      "hf_url": "https://huggingface.co/papers/2611.34466",
+      "github_repo": "https://github.com/YurunChen/EgoUseBench",
+      "github_repo_source": "hf",
+      "github_stars": 44,
+      "project_page": "https://yurunchen.github.io/egousebench/",
+      "organization": "Zhejiang University",
+      "hf_published": "2026-11-25",
+      "hf_featured": "2026-11-26",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "wearable-xr",
+      "fit": 13.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 14.478,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "smart glasses",
+          "first-person",
+          "wearables"
+        ],
+        "category": 0.75,
+        "popularity": 9.04,
+        "stars_counted": 44,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 20 赞 ｜ 💻 [代码](https://github.com/YurunChen/EgoUseBench)",
+      "authors_display": "Yurun Chen, Biao Yi, Qihang Yu, Keting Yin, Shengyu Zhang"
+    },
+    {
+      "arxiv_id": "2611.30597",
+      "title": "ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild",
+      "abstract": "Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion. Recent methods leverage pretrained video diffusion model (VDM) priors to recover occluded hands directly from full-frame videos, but their appearance-based depth regression generalizes poorly to unseen cameras. In this work, we propose ViDiHand2, a geometry-driven framework that reformulates VDM-based hand depth estimation from direct regression into fine-grained geometric constraint solving. Specifically, we introduce Fine-Grained Geometric Lifting and Clip-Level Ray Fitting, which recover metric depth by enforcing geometric consistency between pixel-aligned 2D joints and the metric structure of MANO hands, while leveraging temporal observations across the clip. Since the lifting relies on these 2D joints, to improve robustness under occlusion and image truncation, we further develop Confidence-Gated Fusion to adaptively combine geometrically lifted joints with MANO predictions according to localization confidence. Finally, we enhance the VDM backbone to better capture spatial-temporal representations and produce the per-frame 2D joint and MANO predictions that both steps rely on. Extensive experiments on seven public datasets demonstrate that ViDiHand2 consistently outperforms 18 baselines, reducing in-the-wild absolute joint error by 42% and detection failures by 8.82x compared with the best baseline on each metric, while running at 57 FPS. The code is available at https://github.com/NTUYWANG103/ViDiHand.",
+      "authors": [
+        "Yuxi Wang",
+        "Yufei Liu",
+        "Chengkai Jin",
+        "Qingyue Chen",
+        "Wenqi Ouyang",
+        "Tianyi Wei",
+        "Kerui Ren",
+        "Siyuan Huang",
+        "Zhiqi Shen",
+        "Hongsheng Li",
+        "Xingang Pan"
+      ],
+      "published": "2026-11-23",
+      "updated": "2026-11-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Main text 8 pages with supplementary material, 54 pages in total",
+      "abs_url": "https://arxiv.org/abs/2611.30597",
+      "pdf_url": "https://arxiv.org/pdf/2611.30597v2",
+      "hf_upvotes": 19,
+      "hf_url": "https://huggingface.co/papers/2611.30597",
+      "project_page": "https://vidihand2.github.io/",
+      "organization": "ACE Robotics",
+      "hf_published": "2026-11-23",
+      "hf_featured": "2026-11-24",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/NTUYWANG103/ViDiHand",
+      "github_repo_source": "abstract",
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": "robotics",
+      "routed_by": "topic",
+      "score": 7.796,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 4.36,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 19 赞 ｜ 💻 [代码](https://github.com/NTUYWANG103/ViDiHand)",
+      "authors_display": "Yuxi Wang, Yufei Liu, Chengkai Jin, Qingyue Chen, Wenqi Ouyang, Tianyi Wei 等 11 人"
+    },
+    {
+      "arxiv_id": "2611.32996",
+      "title": "PAVE: Preference-Aligned Visual Egocentric Learning for the Blind and Low-Vision Users",
+      "abstract": "Egocentric video question answering enables blind and low-vision (BLV) users to query their immediate surroundings through natural language. However, existing benchmarks and models primarily optimize for semantic agreement with reference answers, reducing visual assistance to a purely factual matching task. In real-world scenarios, a factually correct response remains practically unhelpful if it lacks the spatial orientation, actionable detail, or conciseness required by the immediate task of the user. Drawing upon real BLV egocentric videos and authentic user queries from EgoBlind, we construct the PA-EgoQA, a preference-aligned dataset that reconstructs reference answers according to empirical BLV communication criteria. Based on this dataset, we introduce Preference-Aligned Visual Egocentric Learning (PAVE), a unified learning and inference framework that couples structured answer-policy fine-tuning with deterministic question-conditioned routing to adapt response formulation directly to the surface form of the query at inference time. We further align the model via Filter-GRPO, which pairs a hierarchical correctness-quality reward with contrast-based candidate-group filtering to extract learning signals from both factual accuracy contrasts and fine-grained quality variations among correct answers. Extensive experiments across three vision-language backbones demonstrate consistent improvements in factual accuracy alongside substantial gains in assistive response quality. These results establish a concrete paradigm for translating human-centered response requirements into egocentric supervision, generation policies, and post-training objectives. Code will be provided at https://github.com/shawnliang420/PAVE.",
+      "authors": [
+        "Nan Li",
+        "Shaofeng Liang",
+        "Shiyun Zhao",
+        "Keni Shi",
+        "Zhencheng Huang",
+        "Bowen Tian",
+        "Jiemin Wu",
+        "Wenshuo Chen",
+        "Kaishen Yuan",
+        "Runwei Guan",
+        "Yutao Yue"
+      ],
+      "published": "2026-11-24",
+      "updated": "2026-11-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.32996",
+      "pdf_url": "https://arxiv.org/pdf/2611.32996v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/shawnliang420/PAVE",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 7.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 5.101,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "egocentric",
+          "assistive"
+        ],
+        "category": 0.75,
+        "popularity": 1.66,
+        "stars_counted": 3,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 3,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/shawnliang420/PAVE)",
+      "authors_display": "Nan Li, Shaofeng Liang, Shiyun Zhao, Keni Shi, Zhencheng Huang, Bowen Tian 等 11 人"
+    },
+    {
+      "arxiv_id": "2611.33565",
+      "title": "EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding",
+      "abstract": "Egocentric video records what a person looks at, but often misses what their body does: the hands leave the frame, and arm motion goes unseen. An exocentric camera recovers this context, but it must be installed wherever the activity happens. Active acoustic sensing can recover it from the wearables themselves: a device's speaker emits inaudible chirps, and its microphone senses the motion of the hands, arms, and nearby objects from their echoes. Yet no public dataset pairs it with egocentric video. We present EgoCARBS, with two deliverables. The first is a multimodal dataset and benchmark: 15 participants cook unscripted meals in their own kitchens wearing camera glasses and an off-the-shelf smartwatch that both sense with active acoustics, synchronized with egocentric and exocentric video and the watch's audio and IMU, with 4,019 verb-noun action annotations in 11.4 hours. The second is a study of what the wearables add to egocentric video. On verb recognition, they add at least as much as an exocentric camera for participants seen in training, and even more for new participants, for whom the exocentric camera does not help. Active acoustics alone provides most of this gain, and helps most where the camera does not see the hands. Trimmed action recognition, detection, and anticipation remain open. We will release the data, our data collection and annotation tools, and pre-trained models.",
+      "authors": [
+        "Saif Mahmud",
+        "Vineet Parikh",
+        "Bharath Hariharan",
+        "Cheng Zhang"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.HC"
+      ],
+      "comment": "36 pages (12 main paper and references, 24 supplementary material). Project page: https://saif-mahmud.github.io/projects/ego-carbs",
+      "abs_url": "https://arxiv.org/abs/2611.33565",
+      "pdf_url": "https://arxiv.org/pdf/2611.33565v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://saif-mahmud.github.io/projects/ego-carbs",
+      "theme": "wearable-xr",
+      "fit": 15.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 4.438,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "egocentric",
+          "wearables",
+          "smartwatch",
+          "imu"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Saif Mahmud, Vineet Parikh, Bharath Hariharan, Cheng Zhang"
+    },
+    {
+      "arxiv_id": "2611.32584",
+      "title": "An XR-Based System for Enhanced Spatial Awareness in Mobile Robot Teleoperation",
+      "abstract": "Teleoperation of mobile robots represents a critical capability for operations in hazardous environments, yet maintaining adequate situational awareness remains challenging without effective visualization and control interfaces. This work presents a multi-modal extended reality (XR) system for robot teleoperation and scene exploration that integrates immersive visual and haptic feedback modalities. To address motion sickness commonly induced by 360-degree camera feeds in head-mounted displays (HMDs), the system employs a fixed dual-camera configuration: a forward-facing camera for primary navigation and a rear-facing camera for enhanced situational awareness without operator discomfort. For navigation in confined or low-visibility conditions, a 16-channel Velodyne LiDAR generates real-time 2D occupancy grid maps, which are converted into vibrational haptic feedback on handheld controllers to provide intuitive, non-visual obstacle detection. User evaluation with 20 participants demonstrates that this haptic modality significantly reduces the cognitive load associated with obstacle avoidance during teleoperation.",
+      "authors": [
+        "Subhransu Sourav Priyadarshan",
+        "Valentina Pericu",
+        "Federico Rollo",
+        "Gianni Viardo Vercelli",
+        "Navvab Kashiri"
+      ],
+      "published": "2026-11-24",
+      "updated": "2026-11-24",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "comment": "8 pages, 6 figures, 1 table. Author accepted manuscript published in the 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM)",
+      "abs_url": "https://arxiv.org/abs/2611.32584",
+      "pdf_url": "https://arxiv.org/pdf/2611.32584v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 17.0,
+      "alt_theme": "robotics",
+      "routed_by": "topic",
+      "score": 4.25,
+      "score_breakdown": {
+        "keyword_raw": 17,
+        "keyword_matched": [
+          "head-mounted",
+          "extended reality",
+          "xr",
+          "haptic",
+          "immersive"
+        ],
+        "category": 0.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Subhransu Sourav Priyadarshan, Valentina Pericu, Federico Rollo, Gianni Viardo Vercelli, Navvab Kashiri"
+    },
+    {
+      "arxiv_id": "2611.33760",
+      "title": "GlassGround: GUI Grounding Beyond Native Screenshots with Egocentric Wearable Vision",
+      "abstract": "Wearable assistants must localize interface elements from camera observations when direct screenshot access is unavailable, yet existing GUI grounding benchmarks primarily evaluate native screenshots. We introduce GlassGround, a new benchmark that pairs native screenshots with wearable camera observations while holding GUI states, instructions, and targets fixed. GlassGround contains 3,250 tasks across Android and iOS, captured using four wearable devices under four viewing conditions. Across ten open-source models, mean grounding accuracy drops from 94.8% on screenshots to 48.5% on camera images. Further analysis reveals that changes in target scale, screen geometry, and background cannot fully explain this performance degradation. We then study two ways to narrow this gap. At inference time, local zooming and screen rectification help but leave most of the gap. For training-time adaptation, we build on GlassGround's paired-view design and introduce PairDistill, a baseline that aligns target representations across views alongside coordinate supervision. Trained on independently collected data and using no screenshots at inference, it improves camera-image accuracy by 9.4 and 12.2 points on two backbones and transfers to unseen devices and operating systems. Combined with local zooming, it reaches 69.6% and 64.4%, but does not close the gap. The GlassGround dataset and code are available at https://github.com/yunnw/GlassGround.",
+      "authors": [
+        "Yun Wang",
+        "Siyue Sun",
+        "Jiaying Du",
+        "Xinyi Wei",
+        "Xiaoming Zhai",
+        "Zhenlin An",
+        "Ninghao Liu"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.HC"
+      ],
+      "comment": "27 pages, 14 figures",
+      "abs_url": "https://arxiv.org/abs/2611.33760",
+      "pdf_url": "https://arxiv.org/pdf/2611.33760v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/yunnw/GlassGround",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 10.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.188,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "egocentric",
+          "wearable"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/yunnw/GlassGround)",
+      "authors_display": "Yun Wang, Siyue Sun, Jiaying Du, Xinyi Wei, Xiaoming Zhai, Zhenlin An 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.31022",
+      "title": "OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?",
+      "abstract": "Omnidirectional videos (ODVs) capture dynamic environments with a full $360^\\circ$ field of view, providing rich spatial context and temporal dynamics for applications such as virtual reality (VR), augmented reality (AR), and embodied intelligence. Recent multimodal large language models (MLLMs) have made great progress in spatial and temporal understanding, yet their ability to comprehend the immersive 360 spatio-temporal information conveyed by ODVs remains largely unexplored. To bridge this gap, we first introduce OmniV-Bench, a Benchmark designed to comprehensively evaluate the capabilities of MLLMs on spatio-temporal Omnidirectional Video understanding. OmniV-Bench contains 4,123 high-quality ODVs collected from diverse scenes, along with 8,923 human-annotated question-answer pairs spanning 11 fine-grained tasks across three categories, i.e., general, spatial, and spatio-temporal understanding. Extensive benchmark experiments reveal that the spatio-temporal complexity of ODVs poses significant challenges for current MLLMs. To address these limitations, we further propose OmniV-Harness, an agentic harness that enhances ODV understanding through viewpoint-guided evidence initialization and task-relevant evidence acquisition with adaptive tool use. Comprehensive experiments demonstrate that OmniV-Harness consistently improves immersive spatio-temporal reasoning ability of MLLMs. Both OmniV-Bench and OmniV-Harness will be released upon publication.",
+      "authors": [
+        "Liu Yang",
+        "Huiyu Duan",
+        "Yixuan Gao",
+        "Sirui Liu",
+        "Lu Liu",
+        "Zhaolin Cai",
+        "Ke Gu",
+        "Xiongkuo Min",
+        "Xiaoping Zhang",
+        "Guangtao Zhai"
+      ],
+      "published": "2026-11-23",
+      "updated": "2026-11-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.31022",
+      "pdf_url": "https://arxiv.org/pdf/2611.31022v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 12.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 3.188,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "augmented reality",
+          "virtual reality",
+          "vr",
+          "immersive"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Liu Yang, Huiyu Duan, Yixuan Gao, Sirui Liu, Lu Liu, Zhaolin Cai 等 10 人"
+    },
+    {
+      "arxiv_id": "2611.29850",
+      "title": "Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video",
+      "abstract": "Wrist cameras provide an action-centric view that is directly relevant to robot manipulation. However, collecting human wrist-camera videos at scale is challenging due to cumbersome setups that can interfere with natural hand movements. In contrast, head-mounted human egocentric videos are much easier to scale. We introduce Ego2Wrist, which synthesizes synchronized wrist-camera views from human egocentric videos and task descriptions. Trained on approximately 940 hours of paired head- and wrist-camera recordings, Ego2Wrist jointly generates three views. To evaluate generated wrist views without ground truth, we propose hand-centric cross-view consistency (HCC), which measures consistency between generated wrist views and corresponding hand regions in the input head view. HCC ranks model checkpoints comparably to ground-truth-based LPIPS, and human evaluators prefer HCC-selected generations in 77% of responses. Evaluated on four datasets, Ego2Wrist outperforms fine-tuned WorldWander, reducing LPIPS by 28% and receiving human preference in 76% of responses. More importantly, HCC facilitates recursive self-improvement on in-the-wild egocentric videos by selecting generated wrist views for further training. Generation quality progressively improves over three rounds. These results demonstrate a scalable approach to generating real-world wrist-view human manipulation videos for robot policy training.",
+      "authors": [
+        "Ziyao Zeng",
+        "Xiatao Sun",
+        "Hao Wang",
+        "Ziyu Guo",
+        "Youheng Yao",
+        "Jingcheng Ni",
+        "Shenyuan Gao",
+        "Fengyu Yang",
+        "Renrui Zhang",
+        "Bangya Liu",
+        "Daniel Rakita"
+      ],
+      "published": "2026-11-23",
+      "updated": "2026-11-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "27 pages (13 main + 14 appendix), 9 figures, 20 tables. Project page: https://adonis-galaxy.github.io/Ego2Wrist/",
+      "abs_url": "https://arxiv.org/abs/2611.29850",
+      "pdf_url": "https://arxiv.org/pdf/2611.29850v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://adonis-galaxy.github.io/Ego2Wrist/",
+      "theme": "wearable-xr",
+      "fit": 9.75,
+      "alt_theme": "robotics",
+      "routed_by": "topic",
+      "score": 2.938,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "head-mounted",
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Ziyao Zeng, Xiatao Sun, Hao Wang, Ziyu Guo, Youheng Yao, Jingcheng Ni 等 11 人"
+    },
+    {
+      "arxiv_id": "2611.33581",
+      "title": "Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs",
+      "abstract": "Autonomous Vehicles (AVs) share spaces with Vulnerable Road Users (VRUs) in encounters where driver cues are absent. This can leave people uncertain whether the vehicle has noticed them and understood their request. Existing research has studied how AVs communicate with pedestrians through external human-machine interfaces. This work investigates bidirectional multimodal VRU-AV interactions combining Augmented Reality (AR), speech, and gestures. The study follows four stages: literature synthesis of interactions, a survey with 124 participants, interaction loop implementation, and feasibility evaluation. Participants preferred AR cues that made vehicle motion or warnings explicit, high-level voice commands, and conventional gestures. Prototype measurements revealed a trade-off between faster local processing and more accurate infrastructure-assisted processing. The demonstration shows bidirectional interaction using AR wearables and vehicular communications, while leaving decision-making to the AV. Together, the results support treating AV-VRU interaction as a closed loop of intent expression, recognition, vehicle decision, and feedback.",
+      "authors": [
+        "André Clérigo",
+        "Maximilian Schrapel",
+        "Pedro Rito",
+        "Susana Sargento",
+        "Alexey Vinel"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.NI"
+      ],
+      "comment": "26 pages, 11 figures, 5 tables",
+      "abs_url": "https://arxiv.org/abs/2611.33581",
+      "pdf_url": "https://arxiv.org/pdf/2611.33581v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 10.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.5,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "augmented reality",
+          "wearables"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "André Clérigo, Maximilian Schrapel, Pedro Rito, Susana Sargento, Alexey Vinel"
+    },
+    {
+      "arxiv_id": "2611.30956",
+      "title": "Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study",
+      "abstract": "Continuous monitoring with wearables can support the assessment of frailty, functional decline, and movement disorders, but raw inertial measurement unit (IMU) recordings are typically stored in proprietary files that electronic health records cannot exchange or interpret. HL7 Fast Healthcare Interoperability Resources (FHIR) standardizes health data exchange, yet existing FHIR profiles for personal health devices target spot measurements and short waveforms, not long multichannel motion recordings with their recording context and activity labels. We present WHIR (Wearable Health Interoperable Recordings), a FHIR R5-based information model and implementation guide for wearable IMU recordings. Metadata requirements were derived from a review of 23 published human activity recognition datasets and formalized in a FHIR-independent information model, which was then mapped to FHIR R5 and authored in FHIR Shorthand. Raw signals are kept in files referenced through DocumentReference resources, so that FHIR holds the metadata and activity labels. Terminology reuses SNOMED CT, LOINC, and ISO/IEEE 11073 concepts wherever available. The implementation guide defines 9 profiles, 4 extensions, 10 code systems, and 15 value sets; all artifacts and 67 example instances passed the conformance checks of the HL7 FHIR IG Publisher without errors. Two use cases, machine learning training data and automated home-based geriatric assessment, were implemented as conformant example instances, and we compare the model with the HL7 Personal Health Device Implementation Guide. WHIR provides a FHIR R5-conformant representation of wearable IMU recordings together with device metadata, sensor placement, and time-aligned activity labels, covering concepts that the Personal Health Device Implementation Guide does not address. The implementation guide and its sources are openly available for reuse and extension.",
+      "authors": [
+        "Gabriela Ciortuz",
+        "Joshua Wiedekopf",
+        "Hannes Ulrich",
+        "Hawzhin Hozhabr Pour",
+        "Sebastian Fudickar"
+      ],
+      "published": "2026-11-23",
+      "updated": "2026-11-23",
+      "primary_category": "cs.CY",
+      "categories": [
+        "cs.CY",
+        "cs.DB",
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.30956",
+      "pdf_url": "https://arxiv.org/pdf/2611.30956v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 10.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.5,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "wearable",
+          "wearables",
+          "imu"
+        ],
+        "category": 0.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Gabriela Ciortuz, Joshua Wiedekopf, Hannes Ulrich, Hawzhin Hozhabr Pour, Sebastian Fudickar"
+    },
+    {
+      "arxiv_id": "2611.36001",
+      "title": "Measurement-Triggered Channel Memories for Irregularly Sampled Clinical and Wearable Time Series",
+      "abstract": "Irregularly sampled multivariate time series record each channel at its own times, and whether and when a channel is measured carries information. We classify such records with a small model that processes the record as a sequence of measurement events. Every channel owns a slot that is written only when that channel is measured; it keeps exact running statistics of the channel, a decaying value vector and the time of its last measurement. Each measurement is compared with learned thresholds in its own channel's units before any cross-channel mixing, and a shared temporal state of decaying and rotating modes is carried over the actual elapsed time between measurements. On the five standard splits of the P19 sepsis benchmark, the model reaches a test AUPRC of 63.9 +/- 3.9, the highest published under this protocol (next: 62.3), and an AUROC of 91.6 +/- 2.2, equal to the best published value under this protocol, with 62,681 parameters trained on one CPU thread. Paired over the same splits, removing the temporal state and the decaying value vectors from the readout costs AUPRC on every split (6.7 points on average), and the model leads gradient-boosted trees fitted to the same per-channel statistics by 2.1 +/- 1.8 AUPRC points, on four of five splits (p = .063); an independent rerun on a second host leads them on all five (+2.6 +/- 1.4, p = .014). Those trees score AUROC 91.4 and AUPRC 61.8; among published five-split results only two deep models exceed them, each on one of the two metrics, which makes them a baseline the field should report. On PAMAP2 activity recognition the model reaches 97.8 +/- 0.7 accuracy with 46,316 parameters, behind the best published 98.3; on P12 mortality it reaches 87.1 AUROC, behind the best published 88.5. All results are research benchmark results on public retrospective data.",
+      "authors": [
+        "Tero Keski-Valkama"
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "12 pages, 1 figure, 7 tables. Code: https://github.com/Hypersleep-ai/channel-memories",
+      "abs_url": "https://arxiv.org/abs/2611.36001",
+      "pdf_url": "https://arxiv.org/pdf/2611.36001v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Hypersleep-ai/channel-memories",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 4.0,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 2.5,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 0.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Hypersleep-ai/channel-memories)",
+      "authors_display": "Tero Keski-Valkama"
+    },
+    {
+      "arxiv_id": "2611.32876",
+      "title": "MemHand: Memory-Enhanced World-Space Hand Motion Reconstruction from Egocentric Videos",
+      "abstract": "Recovering the continuous world-space motion of both hands from egocentric video is essential for applications such as human-to-robot policy transfer and augmented reality. Achieving this goes beyond reconstructing the hands from each individual frame, as the context that a frame needs is often spread over time, especially around occlusions or when a hand moves out of sight. Recent works have explored how to exploit temporal context, yet they mostly draw it from fixed-length windows. Such windows cannot guarantee that every frame has the context required to reconstruct the hands in world space with accurate poses and metric scale. To address this limitation, we introduce MemHand, a memory-enhanced framework for world-space hand motion reconstruction. MemHand maintains two complementary forms of memory. The Short-Term Event Memory keeps the context of the well-observed hand around each occlusion or out-of-sight event and supplies it to frames with weak or missing visual evidence. In addition, since the metric scale holds over the whole recording, the Long-Term Scale Memory retains the most reliable observations across the video as scale anchors within a bounded state. Across benchmarks featuring severe occlusions and frequent out-of-sight intervals, MemHand achieves state-of-the-art accuracy and generalizes well to unseen domains. Benefiting from the synergy of both memories, it cuts W-MPJPE by 57\\% on ARCTIC and 70\\% on HOT3D relative to StableHand, delivering continuous and metrically accurate world-space hand poses and trajectories. We will release our code and models at the project page: https://irmvlab.github.io/memhand.github.io",
+      "authors": [
+        "Junyi Ma",
+        "Zhangshuo Qi",
+        "Erhang Zhang",
+        "Mingjie Li",
+        "Hesheng Wang"
+      ],
+      "published": "2026-11-24",
+      "updated": "2026-11-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.32876",
+      "pdf_url": "https://arxiv.org/pdf/2611.32876v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 9.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.438,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "augmented reality",
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Junyi Ma, Zhangshuo Qi, Erhang Zhang, Mingjie Li, Hesheng Wang"
+    },
+    {
+      "arxiv_id": "2611.35755",
+      "title": "Transformer-Based Multi-Step Bilateral Knee Angle Prediction and Gait Phase Recognition Using Wearable IMU Sensors",
+      "abstract": "Anticipating future knee joint movements is important for rehabilitation, wearable robotics, gait analysis, and assistive systems, where motion prediction can help compensate for sensing and control delays. This study presents a Transformer-based multi-step sequence-to-sequence framework for predicting bilateral knee flexion--extension angles using wearable IMU data acquired from the Xsens MVN Awinda system. Motion data from 25 healthy participants performing level-ground walking, inclined and declined walking, stair ascent, and stair descent were used for evaluation. The model processes 128 historical time steps to predict 60 future knee-angle samples. A rule-based pseudo-labeling method is applied to the predicted knee-angle trajectories to provide gait-phase interpretation without manually annotated gait labels. The original experimental evaluation yielded a mean absolute error (MAE) of 1.95 and a root mean square error (RMSE) of 2.65. A separate five-fold subject-level cross-validation evaluation yielded an MAE of 17.54 and an RMSE of 21.79 respectively. The gait-phase interpretation achieved pseudo-label agreement accuracies of 84.41% and 83.22% for the right and left knees, respectively. The results demonstrate the feasibility of combining multi-step bilateral knee-angle prediction with rule-based gait-phase interpretation. The framework provides a basis for further investigation of predictive gait analysis and wearable assistive systems.",
+      "authors": [
+        "Anitha R",
+        "Vismaya S",
+        "Vinoth S",
+        "Vikash Kumar",
+        "Mohanavelu K"
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.35755",
+      "pdf_url": "https://arxiv.org/pdf/2611.35755v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 8.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.188,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "wearable",
+          "assistive",
+          "imu"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Anitha R, Vismaya S, Vinoth S, Vikash Kumar, Mohanavelu K"
+    },
+    {
+      "arxiv_id": "2611.34945",
+      "title": "MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects",
+      "abstract": "While wearable displays can bring digital workspaces anywhere, interaction remains limited by mid-air gestures that lack tactile feedback and induce fatigue, or controllers that are cumbersome to carry. We present MidasTUI, a system that instantly transforms arbitrary everyday objects into opportunistic tangible user interfaces through brief interaction demonstrations. For example, a user can slide an earbud case across a table as a mouse, enabling opportunistic interaction without carrying a dedicated input device. MidasTUI detects when a user is holding and moving an object using the wearable display camera and a Transformer-based temporal classifier. It then infers the intended input modality (e.g., slider, mouse, keypad) from hand movement and maps the tracked hand-object interaction to an application function. Our evaluations demonstrate reliable cross-object and cross-user generalization. A comparative user study further shows that grounding interaction in everyday objects reduces physical burden and improves perceived usability and control relative to mid-air interaction.",
+      "authors": [
+        "Wen Ying",
+        "Xuweiyi Chen",
+        "Zezhou Cheng",
+        "Seongkook Heo"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": "Project page link: https://midastui.github.io/",
+      "abs_url": "https://arxiv.org/abs/2611.34945",
+      "pdf_url": "https://arxiv.org/pdf/2611.34945v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://midastui.github.io/",
+      "theme": "wearable-xr",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.0,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Wen Ying, Xuweiyi Chen, Zezhou Cheng, Seongkook Heo"
+    },
+    {
+      "arxiv_id": "2611.32140",
+      "title": "LiteSTAR: Low-Rank Channel Modulation for Temporally Consistent CVD Video Compensation",
+      "abstract": "Color Vision Deficiency (CVD) affects a large population worldwide, yet practical recoloring must run continuously on-device. Frame-wise video recoloring produces color flickering, while existing methods rely on costly cross-frame alignment in pixel or feature space. We observe that color flickering correlates with variations in channel-wise responses, with color-sensitive variations concentrated in a low-rank subspace. Based on this observation, we propose Lightweight Spatio-Temporal Adaptive Recoloring (LiteSTAR), built around LiCaD, a plug-and-play Lightweight Channel-Adaptive Decoder. LiCaD performs temporal filtering in a low-rank state space with learned process and observation uncertainties. It then modulates feature channels to achieve temporal consistency without explicit spatial alignment. LiteSTAR further employs adaptive patch routing to improve color discrimination for CVD users while avoiding unnecessary over-enhancement. We also introduce EgoCVDSet, the first egocentric video benchmark for CVD recoloring. Extensive quantitative and qualitative experiments demonstrate that LiteSTAR achieves superior performance with only 0.05M parameters. LiCaD further demonstrates strong generalization across different tasks and network architectures. The code, models, and dataset will be released after review.",
+      "authors": [
+        "Peiyang Lin",
+        "Sichen Lin",
+        "Yipeng Liao",
+        "Liqun Lin",
+        "Xu Wang",
+        "Tiesong Zhao"
+      ],
+      "published": "2026-11-24",
+      "updated": "2026-11-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.32140",
+      "pdf_url": "https://arxiv.org/pdf/2611.32140v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 7.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "egocentric",
+          "on-device"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Peiyang Lin, Sichen Lin, Yipeng Liao, Liqun Lin, Xu Wang, Tiesong Zhao"
+    },
+    {
+      "arxiv_id": "2611.31989",
+      "title": "Reconstructing Natural Images from Brain Activity during Natural Vision",
+      "abstract": "Reconstructing images from brain activity has two broad goals. The first is to build brain-computer interfaces. The second is to understand how the brain sees. The eyes deliver incomplete, noisy input, so the brain must fill in the gaps with its expectations of what natural scenes look like. This filling-in relies on the brain's prior over natural images. Image reconstruction lets us test which natural image prior best matches the brain's natural image prior. However, most previous work on image reconstruction relies on an unnatural condition: subjects must hold their eyes still. In reality, primates constantly move their eyes to see the world. We introduce a framework for reconstructing images from neural activity while a primate freely views a static natural scene. We record from five monkeys with high-density electrode arrays in the lateral geniculate nucleus (LGN) and primary visual cortex (V1). The recorded receptive fields cover only a small part of the image. Thus, we combine neural activity across eye movements, trials, and sessions to reconstruct the full image. We first present a simple linear method with a 1/f prior. We then scale this approach up with modern deep learning. We train a decoder by tokenizing spiking activity and measured gaze; these tokens are fed into a transformer and diffusion model to reconstruct the full scene. Three factors determine reconstruction quality: the amount of neural evidence combined over viewing time, the accuracy of eye tracking, and the choice of image prior. Our method sets a new state-of-the-art performance in reconstructing natural images from brain activity, across brain recording modalities: fMRI, EEG, MEG and electrophysiology.",
+      "authors": [
+        "Tejasvi Kothapalli",
+        "Ryan Ressmeyer",
+        "Declan Rowley",
+        "Gregory D. Horwitz",
+        "Jude Mitchell",
+        "Alexander C. Huk",
+        "Bruno Olshausen",
+        "Jacob Yates"
+      ],
+      "published": "2026-11-24",
+      "updated": "2026-11-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "40 pages, 18 figures, 4 tables. Includes supplementary material",
+      "abs_url": "https://arxiv.org/abs/2611.31989",
+      "pdf_url": "https://arxiv.org/pdf/2611.31989v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 7.75,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "gaze",
+          "eye tracking"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Tejasvi Kothapalli, Ryan Ressmeyer, Declan Rowley, Gregory D. Horwitz, Jude Mitchell, Alexander C. Huk 等 8 人"
+    },
+    {
+      "arxiv_id": "2611.36854",
+      "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
+      "abstract": "Interactive wearable agents operating in continuous hand-object tasks must infer not only the current motion, but also its position in the task flow and the likely next action. In this setting, the relevant evidence is query-dependent: current-action understanding, task-stage localization, and next-action forecasting may require different sensor and contextual inputs. We present HandContextLLM, a sensor-language model for continuous hand-task understanding and forecasting. The model combines IMU/sEMG sensor encoders, predicted rolling memory built from its previous outputs, and a frozen Task-Aware Context Selection policy that selects task-relevant evidence according to the query role. We evaluate HandContextLLM on HandContext, a benchmark constructed from self-collected multimodal wearable data and covering current-action understanding, task-stage localization, and conditional next-action forecasting. The results indicate that predicted memory helps recover task progress, sEMG provides useful cues for conditional forecasting, and task-aware evidence selection improves aggregate headline performance relative to fixed input configurations. These findings support sensor-language designs that treat evidence selection as part of task-level context reasoning rather than as a fixed preprocessing choice.",
+      "authors": [
+        "Chiyue Wang",
+        "Dong She",
+        "Yang Gao",
+        "Zhanpeng Jin"
+      ],
+      "published": "2026-11-27",
+      "updated": "2026-11-27",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "comment": "Accepted at WearAgent 2026, a workshop at UbiComp/ISWC 2026",
+      "abs_url": "https://arxiv.org/abs/2611.36854",
+      "pdf_url": "https://arxiv.org/pdf/2611.36854v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 7.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "wearable",
+          "imu"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Chiyue Wang, Dong She, Yang Gao, Zhanpeng Jin"
+    },
+    {
+      "arxiv_id": "2611.36315",
+      "title": "ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation",
+      "abstract": "We introduce ProxyVerse-15K, which pairs 14,923 real-video clips (112.0 hours) across driving, outdoor walking and indoor egocentric domains with frame-aligned proxies, compact 4D scenes of typed primitives, posed object and human templates, and a camera path, renderable from new views and editable object by object. To build them at scale, we propose harness distillation: on a gold subset, whose proxies are verified against the video, a strong multimodal model performs human-guided recursive self-improvement through a render-compare-diagnose-edit-verify loop, and generalizable improvements are consolidated into a harness of detectors, repairs, narrow visual questions, layer modules and templates that open models run on the remaining clips without task-specific training. In proxy-to-video, removing proxy control reduces PSNR by 3.5-5.2 dB across the three domains, and with the same proxy our multi-domain baseline has higher PSNR than a much larger commercial video model in every domain. For the new inverse video-to-proxy task, a feed-forward baseline predicts typed 3D objects and trajectories, ground and static structure from posed video; trained on automated proxies and evaluated against gold, it improves driving and outdoor object prediction over a released monocular 3D detector. Proxy edits transfer object, motion and camera changes to the generated video. We will release the videos, proxies, renderings, harness code and baselines. Project page: https://garfield-kh.github.io/ProxyVerse/",
+      "authors": [
+        "Kehong Gong",
+        "Guanli Hou",
+        "Xiaoxu Zheng",
+        "Seunghun Lee",
+        "Mingxi Xu",
+        "Zhengyu Li",
+        "Daisheng Jin",
+        "Yichen Zhou",
+        "Weijia Wu",
+        "Xiaoyu He",
+        "Mingyuan Zhang",
+        "Michael Bi Mi"
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "20 pages, 9 figures. Project page: https://garfield-kh.github.io/ProxyVers",
+      "abs_url": "https://arxiv.org/abs/2611.36315",
+      "pdf_url": "https://arxiv.org/pdf/2611.36315v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://garfield-kh.github.io/ProxyVers",
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Kehong Gong, Guanli Hou, Xiaoxu Zheng, Seunghun Lee, Mingxi Xu, Zhengyu Li 等 12 人"
+    },
+    {
+      "arxiv_id": "2611.35950",
+      "title": "RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation",
+      "abstract": "Vision-Language Navigation (VLN) requires spatial memory that evolves with new observations and the agent's changing pose. Geometry-enhanced VLN methods build spatial memory for vision-language models by enriching past frames with features from geometry foundation models. However, these frames remain tied to their original geometry and only implicitly related to the agent, limiting spatial intelligence. We observe that streaming geometry foundation models already offer an untapped opportunity to update them as new observations arrive. We propose RevolveVLN, a framework that turns this opportunity into Evolving Egocentric Memory. At each step, it refreshes representations of past observations with the latest streaming geometry and relates them to the agent's current pose through explicit geometric transformations. Trained only on R2R-CE and RxR-CE with monocular RGB input, RevolveVLN sets a new state of the art under the same training setting; when modestly scaled, it further matches large-scale navigation foundation models like LightNav-0 and Qwen-RobotNav trained on up to $30\\times$ more additional data. Furthermore, it achieves zero-shot gains over all models, including GPT-6.1-sol, on NavSpace, a benchmark for spatial intelligence.",
+      "authors": [
+        "Yilin Jia",
+        "Yangyi Zhong",
+        "Hongze Yao",
+        "Mai Liu",
+        "Xiaohui Lv",
+        "Shuai Tao",
+        "Wulong Liu",
+        "Rong Li",
+        "Zeying Gong",
+        "Tianshuai Hu",
+        "Junfeng Fan",
+        "Junwei Liang"
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://yilinj10.github.io/RevolveVLN/",
+      "abs_url": "https://arxiv.org/abs/2611.35950",
+      "pdf_url": "https://arxiv.org/pdf/2611.35950v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://yilinj10.github.io/RevolveVLN/",
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Yilin Jia, Yangyi Zhong, Hongze Yao, Mai Liu, Xiaohui Lv, Shuai Tao 等 12 人"
+    },
+    {
+      "arxiv_id": "2611.34224",
+      "title": "EgoMyo: Physical Hand State Estimation from Egocentric Video and Wrist Electromyography",
+      "abstract": "Physical hand interaction depends on configuration, contact, and force, yet nearly identical appearances can conceal different contact states and exerted forces. We therefore formulate physical hand state estimation from egocentric video and wrist surface electromyography (sEMG), combining visual geometry with neuromuscular evidence to jointly recover these coupled components. To support this task, we introduce EgoMyo, a benchmark spanning 5.75M video frames, 50 participants, 34 contact configurations, and repeated donnings, synchronizing these inputs with 3D hand pose and with contact and normal force registered onto the hand surface from bare-hand pressure. Controlled analysis reveals that vision resolves spatial structure while sEMG better estimates force magnitude, that sEMG's gains concentrate in regions where vision is least reliable, and that contact localization limits force accuracy. Guided by these findings, we propose MyoBridge, which makes the hand region the unit of vision-sEMG fusion, lets each region gate its own share of sEMG, and distributes regional force magnitudes only over predicted contact vertices at inference. On held-out trials, MyoBridge reduces pose and force error by 39.8% and 18.5% over the strongest baseline and achieves the lowest pose error on unseen sessions and subjects.",
+      "authors": [
+        "Guanglong Sun",
+        "Kanglei Zhou",
+        "Ziteng Wang",
+        "Nana Wang",
+        "Hengkai Tan",
+        "Xiaolong Liu",
+        "Hang Su",
+        "Yi Zhong",
+        "Jun Zhu"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Website: https://egomyo.github.io/",
+      "abs_url": "https://arxiv.org/abs/2611.34224",
+      "pdf_url": "https://arxiv.org/pdf/2611.34224v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://egomyo.github.io/",
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Guanglong Sun, Kanglei Zhou, Ziteng Wang, Nana Wang, Hengkai Tan, Xiaolong Liu 等 9 人"
+    },
+    {
+      "arxiv_id": "2611.32198",
+      "title": "MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking",
+      "abstract": "Reconstructing dynamic scenes from RGB video requires reasoning about both 3D geometry and motion across viewpoints, yet existing methods either split reconstruction and tracking into fragmented pipelines or face prohibitive dense spatiotemporal decoding costs. We introduce MoGe-4D, a feed-forward framework that unifies geometry and motion prediction via ordered queries of paired allocentric and egocentric dynamic point maps. Each query maps source pixels to a target time simultaneously in both camera frames, resolving relative camera pose in closed form while flexibly serving depth, dynamic registration, and dense 3D tracking. For efficient dense querying, MoGe-4D decouples scene modeling from query decoding: a high-capacity context encoder caches coarse global spatiotemporal features once, while a lightweight query encoder rapidly decodes dense point maps at flexible resolutions. Furthermore, as supervising dense 4D queries demands continuous 3D correspondences whose raw trajectory storage is prohibitive, we introduce RigIDTrack, a synthetic data pipeline and dataset that compresses surface dynamics into rigidity-regularized affine bodies, recovering exact arbitrary-frame 3D trajectories with $\\sim15\\%$ storage overhead over RGB-D video. Across diverse benchmarks, MoGe-4D achieves state-of-the-art dense 3D tracking, matches dedicated 3D foundation models in reconstruction, and runs substantially faster than prior 4D baselines.",
+      "authors": [
+        "Ruicheng Wang",
+        "Linlin Xin",
+        "Sicheng Xu",
+        "Jianfeng Xiang",
+        "Zelong Lv",
+        "Yu Deng",
+        "Yue Dong",
+        "Guangzhong Sun",
+        "Tong Zhang",
+        "Jiaolong Yang"
+      ],
+      "published": "2026-11-24",
+      "updated": "2026-11-26",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project Page: https://microsoft.github.io/MoGe-4D",
+      "abs_url": "https://arxiv.org/abs/2611.32198",
+      "pdf_url": "https://arxiv.org/pdf/2611.32198v2",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://microsoft.github.io/MoGe-4D",
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Ruicheng Wang, Linlin Xin, Sicheng Xu, Jianfeng Xiang, Zelong Lv, Yu Deng 等 10 人"
+    },
+    {
+      "arxiv_id": "2611.30734",
+      "title": "EgoDepth-Bench: Benchmarking Metric Depth for Egocentric Manipulation",
+      "abstract": "We introduce EgoDepth-Bench, comprising 941,233 synchronized samples collected across 37 distinct physical environments. Each sample combines six calibrated RGB views with metric depth in the native fisheye view, reconstructed from five active-infrared stereo modules. A calibrated ball-bar confirms millimeter-level geometric accuracy, with a median error of 1.27 mm on a known sphere spacing. Environment-held-out splits enable evaluation of generalization to unseen environments. Across monocular, stereo, and multi-view models, the benchmark measures both depth accuracy and prediction coverage, including on hands and objects. Fine-tuning MapAnything on EgoDepth-Bench reduces metric AbsRel from 0.708 to 0.091 and scale-aligned AbsRel from 0.327 to 0.072 on unseen environments. These results demonstrate that EgoDepth-Bench provides effective supervision and enables rigorous evaluation of metric and relative depth estimation in egocentric manipulation. The project page provides the evaluation code and interactive RGB-depth sequences.",
+      "authors": [
+        "Yuan Gao",
+        "Dongchen Wei",
+        "Xinyang Lin",
+        "Shuhua Cao",
+        "Xueliang Guo",
+        "Zhuohan Li",
+        "Yihao Wang"
+      ],
+      "published": "2026-11-23",
+      "updated": "2026-11-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "8 pages, 5 figures, 6 tables. Project page: https://egodepth-bench.github.io/",
+      "abs_url": "https://arxiv.org/abs/2611.30734",
+      "pdf_url": "https://arxiv.org/pdf/2611.30734v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://egodepth-bench.github.io/",
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.938,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Yuan Gao, Dongchen Wei, Xinyang Lin, Shuhua Cao, Xueliang Guo, Zhuohan Li 等 7 人"
+    },
+    {
+      "arxiv_id": "2611.36522",
+      "title": "When Should a Wearable Camera Record? EEG-Guided Context Capture Driven by a Sustained Brain State",
+      "abstract": "Selective recording can reduce the amount of wearable-camera footage a user must store and review. We use a sustained task-versus-rest state estimated from electroencephalography as a recording trigger and measure how smoothing the score changes which footage the camera would retain. In offline replay, a per-person band-power model produces a continuous score, and a three-second persistence rule requests fixed ten-second clips. Across 45 held-out working-memory blocks from fifteen sessions and five people, exponential smoothing with a one-second half-life raised the probability of ranking a task window above a rest window from 76.6% to 79.8%. It reduced requested footage by 23% and retained at least five seconds of every task block. Total retained task time fell from 902 to 697 seconds. In 51 separate surprise-task recordings, an eight-electrode scalp-layout proxy achieved 82% ranking performance, compared with 84% for the full montage and 61-65% for eyeglass positions. The montage comparison informs electrode placement for surprise detection. The replay shows why recording policies should be evaluated in seconds of footage as well as by score discrimination.",
+      "authors": [
+        "Namai Chandra",
+        "Dong Anh Khoa To"
+      ],
+      "published": "2026-11-26",
+      "updated": "2026-11-26",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": "5 pages, 2 figures",
+      "abs_url": "https://arxiv.org/abs/2611.36522",
+      "pdf_url": "https://arxiv.org/pdf/2611.36522v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.5,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Namai Chandra, Dong Anh Khoa To"
+    },
+    {
+      "arxiv_id": "2611.35265",
+      "title": "From Confidence Scores to Decision Consequences: A Decision-Theoretic Approach to Communicating Uncertainty for Atrial-Fibrillation Detection",
+      "abstract": "While deep learning models have significant potential to improve treatment outcomes, the risk of poor performance on previously unseen data hinders their deployment in practical settings. Uncertainty quantification (UQ) in deep learning may provide an indication of the trustworthiness of model predictions. However, the practical utility of uncertainties for detecting outputs that may negatively impact clinical workflows is often unclear given common UQ evaluation frameworks do not convey the consequences of acting on a model prediction. We investigate decision-theoretic uncertainty as a mechanism for communicating the consequences of using a model's atrial fibrillation classification prediction. Rather than treating confidence scores as an indicator of accuracy, we express Venn-Abers recalibrated confidence scores as expected costs under a toy decision-cost model inspired by screening pathways for wearable devices. We then evaluate when this decision-theoretic representation supports prediction filtering, how its utility changes with asymmetric error costs, and whether its relationship with realised decision-cost remains reliable under synthetic noise-induced domain shift. Cost-aware filtering generally achieved lower realised decision cost at higher retain fractions when the costs of false-positive and false-negative decisions were highly asymmetric; however, its benefit varies with shift severity. This work supports a distinction between communicating predictive doubt from decision consequences.",
+      "authors": [
+        "Ciaran Bench"
+      ],
+      "published": "2026-11-25",
+      "updated": "2026-11-25",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at the NeurIPS 2026 Workshop on Responsible Communication of Machine Learning Research in Biomedicine. (https://openreview.net/forum?id=nU56Q18Mvs)(https://neurips.cc/virtual/2026/loc/sydney/workshop/137503)",
+      "abs_url": "https://arxiv.org/abs/2611.35265",
+      "pdf_url": "https://arxiv.org/pdf/2611.35265v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://openreview.net/forum?id=nU56Q18Mvs",
+      "theme": "wearable-xr",
+      "fit": 4.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.5,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 0.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Ciaran Bench"
+    },
+    {
+      "arxiv_id": "2611.37264",
+      "title": "SocialDreamer: Imagining Social Futures for Individual Decision-Making",
+      "abstract": "World models use imagined futures to guide action. However, in social environments, the same proposal can elicit different responses because participants have observed different events or interpret them in light of different beliefs and goals. We introduce SocialDreamer, an ego-centric world model that treats other participants' responses as both drivers of social change and evidence about hidden social states. From its interaction history, the ego agent maintains a distribution over structured state hypotheses that distinguish each participant's physical circumstances, available information, and latent mental state. For each proposed action, SocialDreamer explicitly predicts other participants' possible responses, then the possible successor states after each interaction. The ego agent uses these alternatives and their expected values to refine its action. After execution, it reweights the state hypotheses by comparing its predictions with the observed interactions. Our experiment of this framework uses fixed language models. On SOTOPIA-Hard, SocialDreamer achieves a goal-achievement score of 4.49, outperforming direct inference (3.44) by $30.5\\%$ and Foresee and Act (3.58) by $25.4\\%$.",
+      "authors": [
+        "Kailai Sun",
+        "Xiaochen Chang",
+        "Ziyou Zhang",
+        "Baotong Mi",
+        "Yunpeng Chai"
+      ],
+      "published": "2026-11-27",
+      "updated": "2026-11-27",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2611.37264",
+      "pdf_url": "https://arxiv.org/pdf/2611.37264v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 1.438,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "ego-centric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Kailai Sun, Xiaochen Chang, Ziyou Zhang, Baotong Mi, Yunpeng Chai"
+    }
+  ]
+}
