@@ -5,7 +5,14 @@
   <link>https://xxliu1996.github.io/AcademicPaperGrabber/</link>
   <description>每周自动抓取六个方向最近一周的热门论文，每个方向 10 篇，人读的那种周报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>AI 论文周报（2026-12-07 – 2026-12-13）</title>
+    <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-12-13.html</link>
+    <guid isPermaLink="true">https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-12-13.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>本周最鲜明的主线是 “以可执行代码作为通用中间表示”正从软件工程全面外溢到多模态生成与物理世界控制 ：从大模型的 Coding2Anything 范式梳理、Qwen-SVG 用纯代码统一文图音生成、CodeV 以代理编程驾驭视频导演控制，到机器人领域的 PyRUA-Coder 1.0 用代码与行级残差标注替代冗长思维链实现 1 秒级实时控制，代码正在成为连接语义推理、视觉渲染与物理执行的统一接口。与此同时，评测与训练集体迈向 长周期真实闭环 （RSI-Exam 递归自改进、ORGWorld 九小时企业协作、VerticalExploit 安全越界审计、PokéWorld 数小时 RPG 记忆），而底层系统创新（MiniMax-M4 与 MSA2、LoopMax、SpatialRT、EfficientStream）正把这些能力压缩进更低的延迟与更窄的显存预算。整体来看，大模型、多模态与具身智能本周高赞开源新作密集，智能眼镜与可穿戴方向公开热度相对平稳，但端侧流式视频理解与注视点记忆等落地研究同样扎实。 ｜ llm 10 篇；vlm 10 篇；agent 10 篇；deep-learning 10 篇；robotics 10 篇；wearable-xr 10 篇</description>
+  </item>
   <item>
     <title>AI 论文周报（2026-11-23 – 2026-11-29）</title>
     <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-11-29.html</link>

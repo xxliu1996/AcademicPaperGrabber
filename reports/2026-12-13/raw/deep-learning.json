@@ -1,0 +1,1312 @@
+{
+  "generated_at": "2026-12-14T04:22:27.274483+00:00",
+  "theme": "deep-learning",
+  "theme_title": "其他深度学习",
+  "theme_subtitle": "架构、优化、表征学习、语音与可解释性",
+  "accent": "#7a5a2b",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 168,
+  "measured_heat_count": 11,
+  "papers": [
+    {
+      "arxiv_id": "2612.09310",
+      "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "abstract": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
+      "authors": [
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Rui Dai",
+        "Kaikui Liu",
+        "Xiangxiang Chu",
+        "Piotr Koniusz"
+      ],
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.09310",
+      "pdf_url": "https://arxiv.org/pdf/2612.09310v1",
+      "hf_upvotes": 86,
+      "hf_url": "https://huggingface.co/papers/2612.09310",
+      "github_repo": "https://github.com/AMAP-ML/ECOS",
+      "github_repo_source": "hf",
+      "github_stars": 78,
+      "organization": "AMAP-ML",
+      "hf_published": "2026-12-06",
+      "hf_featured": "2026-12-09",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 2.75,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 16.704,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.75,
+        "popularity": 14.52,
+        "stars_counted": 78,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 86 赞 ｜ 💻 [代码](https://github.com/AMAP-ML/ECOS)",
+      "authors_display": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz"
+    },
+    {
+      "arxiv_id": "2612.12434",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+      "authors": [
+        "Jiahao Zhang",
+        "Shiyu Jiang",
+        "Xinyue Xu",
+        "Jiayuan Ding",
+        "Hao Wang",
+        "Mohsen Guizani",
+        "Fakhreddine",
+        "Karray",
+        "Le Song",
+        "Chenglong Li",
+        "Adrian Weller",
+        "Yanjun Li",
+        "Lijie Hu"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "primary_category": "q-bio.BM",
+      "categories": [
+        "q-bio.BM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.12434",
+      "pdf_url": "https://arxiv.org/pdf/2612.12434v1",
+      "hf_upvotes": 22,
+      "hf_url": "https://huggingface.co/papers/2612.12434",
+      "github_repo": "https://github.com/mbzuai-pai/RiboLoop",
+      "github_repo_source": "hf",
+      "github_stars": 19,
+      "project_page": "https://pa-interp.github.io/riboloop/",
+      "organization": "Mohamed Bin Zayed University of Artificial Intelligence",
+      "hf_published": "2026-12-08",
+      "hf_featured": "2026-12-09",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 11.723,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "protein",
+          "molecular"
+        ],
+        "category": 1.75,
+        "popularity": 8.29,
+        "stars_counted": 19,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 22 赞 ｜ 💻 [代码](https://github.com/mbzuai-pai/RiboLoop)",
+      "authors_display": "Jiahao Zhang, Shiyu Jiang, Xinyue Xu, Jiayuan Ding, Hao Wang, Mohsen Guizani 等 13 人"
+    },
+    {
+      "arxiv_id": "2612.11322",
+      "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+      "abstract": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output distributions. From a statistical manifold perspective, a teacher is unreachable when its output distributions lie off the student's manifold, which is the set of distributions the student architecture can represent. The same-architecture RL teacher is reachable by construction, and larger same-family teachers are harder to fit. Distilled from its own RL model, Qwen3-1.7B reaches a final top-16 overlap ratio of 0.9816 and a KL divergence of 0.0016. With Qwen3-4B-RL and Qwen3-8B-RL as teachers, its overlap ratio plateaus near 0.75, with final KL of 0.2907 and 0.1665, respectively. Normalized geometric mixtures of pre-RL and RL output distributions remain close to the student's manifold. Across five mixture weights from 0.8 to 1.2, Qwen3-1.7B/4B/8B fit their respective geometric mixture targets with final overlap ratios above 0.94 and KL below 0.01. In multi-teacher OPD, domain-routed distillation yields a closer fit to each domain's RL teacher than unrouted distillation from mixtures of the teachers' output distributions, achieving a mean final overlap ratio of 0.9759 and a mean KL of 0.0036 across math and code. The code is available on https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable.",
+      "authors": [
+        "Mohan Jing",
+        "Yue Yang",
+        "Kaili Zhang",
+        "Bo Tang",
+        "Tao Liu",
+        "Weiqing Li"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.11322",
+      "pdf_url": "https://arxiv.org/pdf/2612.11322v1",
+      "hf_upvotes": 22,
+      "hf_url": "https://huggingface.co/papers/2612.11322",
+      "github_repo": "https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable",
+      "github_repo_source": "hf",
+      "github_stars": 15,
+      "project_page": "https://jmh0527.github.io/Not-All-Teachers-Are-Reachable/",
+      "organization": "ZTE Coropration",
+      "hf_published": "2026-12-07",
+      "hf_featured": "2026-12-09",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 2.75,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 10.705,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.75,
+        "popularity": 8.02,
+        "stars_counted": 15,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 22 赞 ｜ 💻 [代码](https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable)",
+      "authors_display": "Mohan Jing, Yue Yang, Kaili Zhang, Bo Tang, Tao Liu, Weiqing Li"
+    },
+    {
+      "arxiv_id": "2612.15016",
+      "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+      "abstract": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Each GPU reads base shards from peers without peer participation during compute and offloads compact adapter gradients to host shared memory after each microbatch. Any idle GPU can run any ready session's next microbatch while the host CPU runs optimizer updates asynchronously. While preserving step order per session, MintZero packs requests of varying lengths into multi-LoRA batches for bounded GPU queues and steals tail batches for idle GPUs. Across Qwen3.5-9B and Qwen3.8-27B, MintZero reaches 1.00x-1.06x FSDP2 throughput when running one session. In concurrent training, MintZero outperforms FSDP2 by up to 1.90x when requests have one sample per GPU and by up to 5.58x with fewer samples than GPUs. Across both regimes, it reaches 1.04x-1.45x the throughput of FSDP2 equipped with multi-LoRA batching and asynchronous host optimization. Removing the step barrier yields 1.08x-1.39x the concurrent throughput of ODC adapted to LoRA with overlapped host optimization. MintZero reaches 1.19x-1.29x the throughput of LoRAFusion (offline MILP) under online arrivals. Under bursty arrivals, it outperforms static GPU binding by 1.63x-1.67x and sustains 98.2% active GPU utilization.",
+      "authors": [
+        "Nemo Lv",
+        "Rio Yang",
+        "Nolan Ho",
+        "Steven Chiang",
+        "Kieran Liu",
+        "Atlas Zeng",
+        "Bosong Yang",
+        "Andrew Chen",
+        "Pony Ma"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.15016",
+      "pdf_url": "https://arxiv.org/pdf/2612.15016v1",
+      "hf_upvotes": 42,
+      "hf_url": "https://huggingface.co/papers/2612.15016",
+      "organization": "Mind Lab",
+      "hf_published": "2026-12-09",
+      "hf_featured": "2026-12-10",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 7.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 8.418,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "optimizer",
+          "optimization"
+        ],
+        "category": 2.75,
+        "popularity": 6.48,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 42 赞",
+      "authors_display": "Nemo Lv, Rio Yang, Nolan Ho, Steven Chiang, Kieran Liu, Atlas Zeng 等 9 人"
+    },
+    {
+      "arxiv_id": "2612.10365",
+      "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+      "abstract": "Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification breaks because text classifier-free guidance drifts chromatically, long bidirectional attention exhausts accelerator memory, and unconstrained acoustic denoising treats violin or singing as structured noise. We present Omni-H3-AV, built on Open-H3 with decoupled visual and acoustic trajectories: a daylight-neutral visual LoRA trained with pixel-space white-balance, anti-clutter, and stroke guards pairs with an optional bounded 3D post-refiner, while a discriminative speech front-end and partial-noise Audio DiT sit behind a semantically vetoed dual-route gate with tonal-notch music protection. Without long-video retraining, training-free 3times 17 stride phase-locking and progressive per-row AdaLN masks sustain flat O(1) accelerator memory across long horizons. Across modern video super-resolution, paired multilingual benchmarks, minute-long archival sound films, and out-of-distribution audio routing audits, Omni-H3-AV eliminates seam flashes, preserves typographic and chromatic neutrality, and cleans dialogue while leaving musical harmonics intact. Code and resources are available at https://github.com/RedRoman/Omni-H3-AV .",
+      "authors": [
+        "Zihao He",
+        "Songhua Liu"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.SD"
+      ],
+      "comment": "33 pages, 30 figures, 26 tables. Project page: https://redroman.github.io/Omni-H3-AV/",
+      "abs_url": "https://arxiv.org/abs/2612.10365",
+      "pdf_url": "https://arxiv.org/pdf/2612.10365v1",
+      "hf_upvotes": 6,
+      "hf_url": "https://huggingface.co/papers/2612.10365",
+      "github_repo": "https://github.com/RedRoman/Omni-H3-AV",
+      "github_repo_source": "hf",
+      "github_stars": 13,
+      "project_page": "https://redroman.github.io/Omni-H3-AV/",
+      "organization": "Shanghai Jiao Tong University SAI",
+      "hf_published": "2026-12-07",
+      "hf_featured": "2026-12-08",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 3.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 8.366,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "out-of-distribution",
+          "audio"
+        ],
+        "category": 0.0,
+        "popularity": 5.62,
+        "stars_counted": 13,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 6 赞 ｜ 💻 [代码](https://github.com/RedRoman/Omni-H3-AV)",
+      "authors_display": "Zihao He, Songhua Liu"
+    },
+    {
+      "arxiv_id": "2612.16022",
+      "title": "LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS",
+      "abstract": "Post-training for diffusion-based text-to-speech (TTS) relies on reinforcement learning (RL) and few-step distillation. However, existing literature largely investigates these components in isolation, lacking a cohesive post-training paradigm. To bridge this gap, we present a fully unsupervised, unified post-training framework applicable to both autoregressive (AR) and non-autoregressive (NAR) diffusion TTS. Initially, we extend the NAR LongCat-AudioDiT to an AR variant utilizing block-wise flow matching. We then introduce a diffusion-tailored RL algorithm to enhance generation capabilities, followed by Distribution Matching Distillation (DMD) to distill the model into a few-step generator for rapid inference. To ensure training stability, we design architecture-specific strategies, notably employing a Self-Forcing mechanism to mitigate the exposure bias inherent in AR diffusion TTS. Furthermore, we leverage Low-Rank Adaptation to enable parameter-efficient post-training, achieving performance on par with full-parameter fine-tuning at a fraction of the parameter cost. Extensive evaluations indicate that incorporating simple reward functions significantly improves model robustness and speech quality, while distillation yields a 7x to 20x speedup. Crucially, integrating RL mitigates the performance degradation typically associated with distillation, with the entire pipeline requiring no supervised data. Finally, our ablation shows that reinforcing the teacher before distillation yields larger gains than adding RL to student distillation, suggesting that teacher quality is the main factor limiting few-step student performance in our setting. The model weights, training code, and inference code will be publicly released.",
+      "authors": [
+        "Detai Xin",
+        "Chengzuo Yang",
+        "Chen Huang",
+        "Guoqiao Yu",
+        "Guanglu Wan",
+        "Xunliang Cai"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "primary_category": "cs.SD",
+      "categories": [
+        "cs.SD",
+        "eess.AS"
+      ],
+      "comment": "Code and model weights are available at https://github.com/meituan-longcat/LongCat-AudioDiT2",
+      "abs_url": "https://arxiv.org/abs/2612.16022",
+      "pdf_url": "https://arxiv.org/pdf/2612.16022v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/meituan-longcat/LongCat-AudioDiT2",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 10.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 8.186,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "flow matching",
+          "robustness",
+          "text-to-speech",
+          "tts"
+        ],
+        "category": 0.75,
+        "popularity": 4.0,
+        "stars_counted": 27,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 27,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/meituan-longcat/LongCat-AudioDiT2)",
+      "authors_display": "Detai Xin, Chengzuo Yang, Chen Huang, Guoqiao Yu, Guanglu Wan, Xunliang Cai"
+    },
+    {
+      "arxiv_id": "2612.11567",
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "abstract": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejected the fault in generation 1 and matched baseline loss. Together, these results show that pairing closed-loop self-hosted optimization with independent verification and automated promotion enables an optimizer to safely compound its own execution speed across generations.",
+      "authors": [
+        "Xingyu Yi",
+        "Chen Zhao",
+        "Yunshen Zhou",
+        "Xin Guo"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "comment": "33 pages, 7 figures, 26 tables, including supplementary material",
+      "abs_url": "https://arxiv.org/abs/2612.11567",
+      "pdf_url": "https://arxiv.org/pdf/2612.11567v1",
+      "hf_upvotes": 13,
+      "hf_url": "https://huggingface.co/papers/2612.11567",
+      "github_repo": "https://github.com/INTOSYN/aritheia",
+      "github_repo_source": "hf",
+      "github_stars": 74,
+      "project_page": "https://intosyn.github.io/armil",
+      "organization": "INTOSYN AI Labs",
+      "hf_published": "2026-12-07",
+      "hf_featured": "2026-12-09",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 6.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.293,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "optimizer",
+          "optimization"
+        ],
+        "category": 1.75,
+        "popularity": 3.61,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 13 赞 ｜ 💻 [代码](https://github.com/INTOSYN/aritheia)",
+      "authors_display": "Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo"
+    },
+    {
+      "arxiv_id": "2612.05870",
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "abstract": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual question-answering benchmarks, after fine-tuning each model to answer the forget and retain facts. Where this can be settled, facts are hidden, not removed. On TOFU, checkpoints that forget cleanly relearn facts in 16-31% of the steps a model trained without them needs. Training on half the forgotten facts restores some of the other half, and repeating the question lifts one checkpoint's forget recall from 0.08 to 0.78. Of the 24 configurations that forget cleanly at every seed, 15 relearn faster than a small invented set is learned, at all seeds. The others relearn more slowly at some or all seeds, but none shows removal: their cost comes with factors such as instability under data shuffling or a diverging optimizer. On RWKU, all four single-seed results that look like erasure come with broken generation, so high relearning cost alone does not show erasure.",
+      "authors": [
+        "Anna Borisiuk",
+        "Andrey Savchenko",
+        "Alexander Panchenko",
+        "Elena Tutubalina"
+      ],
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.05870",
+      "pdf_url": "https://arxiv.org/pdf/2612.05870v1",
+      "hf_upvotes": 25,
+      "hf_url": "https://huggingface.co/papers/2612.05870",
+      "project_page": "https://anya-wuw.github.io/unlearning-journey/#post-erasure",
+      "hf_published": "2026-12-03",
+      "hf_featured": "2026-12-10",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 3.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.25,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "optimizer"
+        ],
+        "category": 0.0,
+        "popularity": 5.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 25 赞",
+      "authors_display": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina"
+    },
+    {
+      "arxiv_id": "2612.10316",
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "abstract": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs. Under this protocol, we find that existing acoustic perturbation attacks lose much of their effectiveness once defenses are introduced. We therefore propose Behavioral Acoustic Cloak (Cloak), which combines a target-continuation loss that encourages a fixed affirmative response with a behavioral loss that guides the model's hidden representation toward a compliance region calibrated from refusal and compliance examples. We further show that perturbation design materially affects defense transfer: attacks with similar undefended success can behave differently when optimized in waveform versus log-Mel space or when applied to a fixed-size region versus the full utterance. With direct write access to log-Mel features, Cloak (log-Mel) achieves the highest mean attack success rate (ASR) across the four defenses on all three LALMs: 64.5% on Qwen2-Audio, 79.4% on Kimi-Audio, and 40.1% on Qwen2.5-Omni. Compared with the strongest evaluated prior baseline on each model, Cloak improves this defended-average ASR by 21.9, 42.2, and 11.4 percentage points, respectively. Our code is available at https://github.com/snooow1029/cloak.",
+      "authors": [
+        "Jia-Kai Dong",
+        "Zhao Xu",
+        "Tong Xie",
+        "Neiv Gupta",
+        "Cho-Jui Hsieh",
+        "Hung-yi Lee"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.SD",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.10316",
+      "pdf_url": "https://arxiv.org/pdf/2612.10316v1",
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2612.10316",
+      "github_repo": "https://github.com/snooow1029/cloak",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "organization": "National Taiwan University",
+      "hf_published": "2026-12-07",
+      "hf_featured": "2026-12-09",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.818,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "optimization",
+          "adversarial",
+          "asr",
+          "audio"
+        ],
+        "category": 0.0,
+        "popularity": 2.32,
+        "stars_counted": 2,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞 ｜ 💻 [代码](https://github.com/snooow1029/cloak)",
+      "authors_display": "Jia-Kai Dong, Zhao Xu, Tong Xie, Neiv Gupta, Cho-Jui Hsieh, Hung-yi Lee"
+    },
+    {
+      "arxiv_id": "2612.15426",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "abstract": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downstream applications. We instead propose conformal prediction as a flexible and unifying approach for calibrating such scores in the predictive image space, where ground-truth views are available. Our approach accommodates a wide range of uncertainty scores and yields pixel-wise prediction sets for novel views with finite-sample, distribution-free coverage guarantees. Applied to 3D Gaussian Splatting, we demonstrate its use through calibrated uncertainty maps and downstream tasks such as active view selection, free-space assertion, and risk-controlled pruning. Overall, our results position conformal prediction as a convenient framework for uncertainty-aware decision-making in 3D reconstruction.",
+      "authors": [
+        "Melis Ocal",
+        "Alexander Timans",
+        "Putri A. van der Linden",
+        "Christian A. Naesseth",
+        "Eric Nalisnick",
+        "Sezer Karaoglu",
+        "Theo Gevers"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "comment": "23 pages, 10 figures, 8 tables (incl. appendix). Public code at https://github.com/basakmelisocal/conformal-3dgs",
+      "abs_url": "https://arxiv.org/abs/2612.15426",
+      "pdf_url": "https://arxiv.org/pdf/2612.15426v1",
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2612.15426",
+      "github_repo": "https://github.com/basakmelisocal/conformal-3dgs",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "organization": "University of Amsterdam",
+      "hf_published": "2026-12-09",
+      "hf_featured": "2026-12-10",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 9.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.75,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "optimization",
+          "pruning",
+          "uncertainty",
+          "calibration"
+        ],
+        "category": 1.0,
+        "popularity": 1.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞 ｜ 💻 [代码](https://github.com/basakmelisocal/conformal-3dgs)",
+      "authors_display": "Melis Ocal, Alexander Timans, Putri A. van der Linden, Christian A. Naesseth, Eric Nalisnick, Sezer Karaoglu 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.15806",
+      "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+      "abstract": "Time-series forecasting requires reliable uncertainty estimates for risk-aware decision making. Although conformal prediction provides model-agnostic prediction intervals with finite-sample, distribution-free coverage guarantees under exchangeability, applying it to time-series data is challenging because temporal dependence and nonstationarity generally violate exchangeability. Existing conformal approaches for time series primarily adapt calibration to temporal distribution changes, while the resulting intervals may not adequately reflect the difficulty of individual forecast instances. We propose a conformal framework that combines two complementary forms of adaptation: instance-dependent adaptation, obtained by normalizing residuals using model-predicted uncertainty, and temporal adaptation, obtained through a continuously updated conformal calibration window. We instantiate the framework using probabilistic forecasting models whose predictive variance provides an input-dependent uncertainty estimate. Experiments on standard multivariate time-series benchmarks show that the proposed approach maintains empirical coverage close to the target level while reducing average prediction-interval width by approximately 30% relative to the CQR baseline. Our code is available at https://github.com/yolish/moe_unc_tsf",
+      "authors": [
+        "Gilad Aviv",
+        "Yoli Shavit",
+        "Jacob Goldberger"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SP",
+        "stat.ML"
+      ],
+      "comment": "5 pages. Submitted to ICASSP 2027",
+      "abs_url": "https://arxiv.org/abs/2612.15806",
+      "pdf_url": "https://arxiv.org/pdf/2612.15806v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/yolish/moe_unc_tsf",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 12.5,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.625,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "time series",
+          "forecasting",
+          "uncertainty",
+          "calibration"
+        ],
+        "category": 3.5,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/yolish/moe_unc_tsf)",
+      "authors_display": "Gilad Aviv, Yoli Shavit, Jacob Goldberger"
+    },
+    {
+      "arxiv_id": "2612.12440",
+      "title": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
+      "abstract": "Intracortical brain-computer interfaces require frequent recalibration as neural recordings drift across sessions. Self-supervised neural foundation models aim to eliminate this burden by learning representations from large multi-session data, yet none has achieved zero-shot cross-session decoding. We identify the tokenizer as a key bottleneck. Existing designs commonly introduce session-specific parameters that hinder generalization to unseen sessions. To address this, we introduce the Unified Tokenizer (UT), which contains no session-, subject-, or unit-specific parameters. UT applies a shared temporal encoder to each neuron independently, pools over the neuron dimension to produce a fixed-size representation regardless of population size, and compresses the result into a low-dimensional latent space. The tokenizer is trained with reconstruction and behavioral prediction losses. We prove permutation invariance and derive a finite-population bound on cross-condition token discrepancy. Empirically, on multi-session intracortical spiking recordings, UT recovers a stable latent manifold across sessions separated by over a year. When integrated into existing backbones (NDT2, NEDS), UT raises mean zero-shot cross-session decoding from near-chance (R$^2$ = $-0.01$) to R$^2$ = 0.31, improves few-shot adaptation by up to 58\\%, and with only 30\\% of calibration data, approaches the baseline that uses 60\\%. These results suggest that tokenizer design can improve transfer across recording conditions. Code is available at https://github.com/NinglingGe/Unified-Neural-Population-Tokenization-for-Generalizable-Decoding-Across-Recording-Conditions.",
+      "authors": [
+        "Ningling Ge",
+        "Sicheng Dai",
+        "Ziyi Wang",
+        "Yu Zhu",
+        "Shan Yu"
+      ],
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.12440",
+      "pdf_url": "https://arxiv.org/pdf/2612.12440v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/NinglingGe/Unified-Neural-Population-Tokenization-for-Generalizable-Decoding-Across-Recording-Conditions",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 11.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 4.438,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "generalization",
+          "self-supervised",
+          "calibration",
+          "spiking"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/NinglingGe/Unified-Neural-Population-Tokenization-for-Generalizable-Decoding-Across-Recording-Conditions)",
+      "authors_display": "Ningling Ge, Sicheng Dai, Ziyi Wang, Yu Zhu, Shan Yu"
+    },
+    {
+      "arxiv_id": "2612.11630",
+      "title": "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
+      "abstract": "A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). Neural decoders are judged by average error rates, which cannot show whether they keep this promise. We check it exactly: counting a fault as one mechanism of the circuit's detector error model, we enumerate every set of one and two faults. Under circuit-level noise, the graph neural network (GNN) decoders of Lange et al. fail on 27 of 1.4 million fault pairs at d=5 and on 8 of 18.1 million at d=7, and NVIDIA's pre-decoders fail on hundreds of pairs at d=5. In direct stratified simulation, this makes the d=7 GNN worse than matching below p ~ 2.4x10^-4, about four times below the noise of today's hardware, so the requirement is forward-looking. Attacks miss such failures: on the d=5 GNN, the best of seven searches finds 81% of the failing pairs. Certified training is adversarial training whose inner maximisation is exact enumeration and whose stopping rule is the certificate. It removed every pair failure of the GNN in 5 of 5 seeds at d=5 (the full guarantee) and 3 of 3 at d=7 (pairs only; triples are not certified), and of NVIDIA's pre-decoders in 3 of 4 runs (at up to 5.5% more held-out failures). Plain fine-tuning left 30 or more failing pairs in every completed seed. At d=7 the deployable fix is a lookup guard that provably handles every set of up to three faults: with it, the released GNN has 0.50 times matching's logical error rate at p = 2x10^-4 (95% interval 0.45 to 0.55), and pair-certified training lowers this slightly (0.46 to 0.47), significantly for some seeds only. Certified training is the fix when the network must stand alone.",
+      "authors": [
+        "Kazi Mahathir Rahman",
+        "Kazi Yeasir Arafat"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "quant-ph"
+      ],
+      "comment": "47 pages, 10 figures. Code and data: https://github.com/ZynoTech-Intelligence/certified-qec-decoders",
+      "abs_url": "https://arxiv.org/abs/2612.11630",
+      "pdf_url": "https://arxiv.org/pdf/2612.11630v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/ZynoTech-Intelligence/certified-qec-decoders",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 11.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.25,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "graph neural network",
+          "gnn",
+          "neural network",
+          "adversarial"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/ZynoTech-Intelligence/certified-qec-decoders)",
+      "authors_display": "Kazi Mahathir Rahman, Kazi Yeasir Arafat"
+    },
+    {
+      "arxiv_id": "2612.10898",
+      "title": "DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors",
+      "abstract": "Molecular property prediction (MPP) is fundamental to drug discovery but is often constrained by sparse and imbalanced data. Current approaches usually rely on large-scale pretraining, domain-specific models, or large language models, whereas learning effective optimization strategies directly from limited downstream data remains underexplored. Although meta-learning paradigms excel at rapid adaptation under data scarcity, their direct application to MPP often triggers label memorization rather than molecular feature learning. To overcome these limitations, we propose DiscoMol, a meta-learning framework capable of discovering update rules for molecular property predictors. DiscoMol combines traditional molecular features with task-specific graph neural network (GNN) representations to construct a multimodal feature space for base multilayer perceptron learners. Furthermore, it redesigns task formulations, sampling strategies, and feedback mechanisms to transform the MPP task into a bilevel meta-learning problem. Here, the inner loop trains base learners via targets generated by a meta-network based on long short-term memory (LSTM), while the outer loop optimizes this meta-network as the learned update rule for the subsequent fast training of newly initialized predictors. We further replace the learner architecture with GNNs and investigate multi-task meta-training, in which task identifiers and task-balanced sampling allow one shared update rule to learn across multiple molecular property datasets. Experiments on the MoleculeNet benchmark show that DiscoMol achieves competitive performance without large-scale external datasets or massive pre-trained models. These results further indicate that the effectiveness of our framework depends on the learner architecture and task composition, supporting meta-learned optimization as a practical direction for MPP.",
+      "authors": [
+        "Zhengjie Nie",
+        "Xuhan Liu",
+        "Hui Wang"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "Accepted by AAAI2027",
+      "abs_url": "https://arxiv.org/abs/2612.10898",
+      "pdf_url": "https://arxiv.org/pdf/2612.10898v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 16.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.188,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "optimization",
+          "graph neural network",
+          "gnn",
+          "meta-learning",
+          "neural network",
+          "molecular"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Zhengjie Nie, Xuhan Liu, Hui Wang"
+    },
+    {
+      "arxiv_id": "2612.15467",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "abstract": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific low-rank adaptation scheme, which independently trains adapters for each target total recurrence depth on a shared recurrent backbone. We co-design a serving system around this adaptation scheme, adopting loop-level scheduling and a new depth-aware memory-management design. Our theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth, accounting for approximation, optimization, and generalization errors. Our evaluation shows that MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency when serving requests with heterogeneous compute budgets.",
+      "authors": [
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang",
+        "Shuai Zhang"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.15467",
+      "pdf_url": "https://arxiv.org/pdf/2612.15467v1",
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2612.15467",
+      "organization": "Amazon AGI",
+      "hf_published": "2026-12-09",
+      "hf_featured": "2026-12-10",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.736,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "optimization",
+          "generalization"
+        ],
+        "category": 2.0,
+        "popularity": 2.24,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞",
+      "authors_display": "Yongjun He, Boran Han, Annan Yu, Yu Huang, Xiyuan Zhang, Bernie Wang 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.18817",
+      "title": "Difference in Task Performance on Sparse Speech Representations",
+      "abstract": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this work investigates changes in task performance in sparse speech representations, providing interpretability analysis under the Information Bottleneck (IB) framework. Autoencoders with varying sparsity levels were trained using three SSL features, and evaluated on six tasks of SUPERB: Speech Enhancement (SE), Speaker Identification (SID), Speech Emotion Recognition (SER), Phone Recognition (PR), Automatic Speech Recognition (ASR) and Slot Filling (SF). Experiments show that: 1) different tasks manifest different degrees of sensitivity to the sparsity levels; 2) the optimal sparsity level for task performance varies; 3) the choice of SSL features has a limited impact on most tasks but with an exception of PR; 4) overall PR and ASR require more preservation of relevant information about the labels, while SID and SER demand more compression of irrelevant information, where the input quality can shift this trade-off to some degree. These findings can contribute to the design of a universal sparse speech representation learner.",
+      "authors": [
+        "Wenjie Peng",
+        "Chen Chen",
+        "Thomas Hain"
+      ],
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "primary_category": "eess.AS",
+      "categories": [
+        "eess.AS"
+      ],
+      "comment": "Accepted to ACL 2026 Main Conference (Oral); Award nomination",
+      "abs_url": "https://arxiv.org/abs/2612.18817",
+      "pdf_url": "https://arxiv.org/pdf/2612.18817v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 14.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.688,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "self-supervised",
+          "sparsity",
+          "interpretability",
+          "speech recognition",
+          "asr"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Wenjie Peng, Chen Chen, Thomas Hain"
+    },
+    {
+      "arxiv_id": "2612.15171",
+      "title": "FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning",
+      "abstract": "Due to high annotation costs, contrastive learning is widely used to learn representations from unlabelled multi-sensor time series data. However, temporal, intra-sensor, and inter-sensor contrastive methods often overlook the false-negative problem where the assigned \"negatives\" actually share similar semantic patterns with \"anchors\". Existing methods either rely on evolving representation similarities or on property-specific raw-signal priors, limiting reliable false-negative selection. Therefore, we propose a false-negative mining method using representation-based classifiers and raw-signal priors (FAIRER). FAIRER uses representation-based binary classifiers for each contrastive objective to identify potential false negatives, avoiding fixed similarity thresholds. A computationally lightweight raw-signal prior is also introduced to provide representation-independent evidence. By requiring agreement between the classifier and signal-level prior decisions, FAIRER enables lower-risk false-negative attraction. Experiments on public multi-sensor time series datasets show that FAIRER outperforms state-of-the-art false-negative handling approaches. Codes are available in github.com/HuangMengyu/FAIRER_AAAI2027.",
+      "authors": [
+        "Mengyu Huang",
+        "Selpi"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "Extended version of AAAI-27 paper with supplementary materials",
+      "abs_url": "https://arxiv.org/abs/2612.15171",
+      "pdf_url": "https://arxiv.org/pdf/2612.15171v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/HuangMengyu/FAIRER_AAAI2027",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.688,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "time series",
+          "contrastive learning"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/HuangMengyu/FAIRER_AAAI2027)",
+      "authors_display": "Mengyu Huang, Selpi"
+    },
+    {
+      "arxiv_id": "2612.11873",
+      "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+      "abstract": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preference-based alignment of large language models, self-training with verifiable rewards, learning in world models, diffusion and flow-matching models. In this view, optimality is introduced as observed evidence, and policy optimization is accomplished by inferring which actions are most likely conditioned on achieving future returns. We survey and unify EM-based methods for policy optimization in deep RL through a framework that we term materialize-then-project. In the canonical E-step, a non-parametric target policy is materialized by reweighting an anchor policy by exponentiated advantages, and in the M-step, a parametric policy is projected onto that target through weighted maximum-likelihood estimation. We organize the surveyed literature according to modifications that methods make to the canonical EM loop's E-step or M-step. In addition, we consolidate the practical implementation techniques, including temperature adaptation, advantage estimation and filtering, and trust-region constraints. Finally, we empirically examine a subset of these techniques and provide diagnostics, code-level optimizations, and reproducible implementations.",
+      "authors": [
+        "Adrian Mircea Nenu",
+        "Satya Prakash Dash",
+        "Victor M. Yeom-Song",
+        "Yingxiao Huo",
+        "Beining Zhang",
+        "Yihe Zhou",
+        "Hossein Abdi",
+        "Brendan Bennett",
+        "Samuel Kaski",
+        "Mingfei Sun"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-11",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "77 pages, 10 figures, 15 tables. Under review at Transactions on Machine Learning Research (TMLR). Code: https://github.com/agent-lab/em-policy-optimization-survey",
+      "abs_url": "https://arxiv.org/abs/2612.11873",
+      "pdf_url": "https://arxiv.org/pdf/2612.11873v3",
+      "hf_upvotes": 0,
+      "hf_url": "https://huggingface.co/papers/2612.11873",
+      "github_repo": "https://github.com/agent-lab/em-policy-optimization-survey",
+      "github_repo_source": "hf",
+      "github_stars": 3,
+      "project_page": "https://agent-lab.github.io/em-policy-optimization-survey/",
+      "organization": "Agent Lab",
+      "hf_published": "2026-12-07",
+      "hf_featured": "2026-12-09",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "deep-learning",
+      "fit": 6.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.688,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "optimization",
+          "convergence"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/agent-lab/em-policy-optimization-survey)",
+      "authors_display": "Adrian Mircea Nenu, Satya Prakash Dash, Victor M. Yeom-Song, Yingxiao Huo, Beining Zhang, Yihe Zhou 等 10 人"
+    },
+    {
+      "arxiv_id": "2612.11588",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "abstract": "Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted at an open model. The image appears benign until an attacker-chosen trigger phrase appears. The agent is then tricked into performing a malicious action, such as exfiltrating data. Compared to prior attacks, Dolos is similarly effective but significantly harder to reverse-engineer. A defender who holds the image, knows that it is malicious, and queries the targeted model recovers the payload in only 6% of cases, compared to 77-81% for prior attacks. When the model targeted by Dolos is itself unknown, the defender does no better than chance at identifying it among seven candidates in most cases. Obfuscated promptware such as Dolos will not be impossible to reverse-engineer. Indeed, the defender moves last, with the obfuscated image in hand. But moving last only helps with the right tools, and we expect that defenders will need stronger model interpretability and introspection methods to fight back.",
+      "authors": [
+        "Andrei Baroian",
+        "Jie Zhang",
+        "Avital Shafran",
+        "Florian Tramèr"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "18 pages, 8 figures. Code: https://github.com/baroian/dolos-promptware. Challenge: https://www.dolos-challenge.com",
+      "abs_url": "https://arxiv.org/abs/2612.11588",
+      "pdf_url": "https://arxiv.org/pdf/2612.11588v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/baroian/dolos-promptware",
+      "github_repo_source": "abstract",
+      "project_page": "https://www.dolos-challenge.com",
+      "theme": "deep-learning",
+      "fit": 6.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.688,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "interpretability",
+          "adversarial"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/baroian/dolos-promptware)",
+      "authors_display": "Andrei Baroian, Jie Zhang, Avital Shafran, Florian Tramèr"
+    },
+    {
+      "arxiv_id": "2612.16803",
+      "title": "VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation",
+      "abstract": "Hosting time series diffusion models on third-party servers offers ubiquitous client access. But sharing raw time series with servers raises privacy concerns. Prior art enables clients to work around by sharing latent embeddings instead. But such methods are inapplicable to conditional tasks such as imputation and forecasting, since the constraints are specified in the client's data space, which is inaccessible to the server. We propose VIGIL, a novel framework that enables privacy-preserving time-series diffusion by conditioning entirely in the latent space, with no observable time-series values leaving the client's premises. VIGIL has three phases: (1) latent anchor optimisation finds a plausible latent reference consistent with the observed data; (2) the anchor confidence map identifies the anchor positions corresponding to observed and missing positions in the data space; and (3) latent-guided sampling uses the anchor and the confidence map to steer generation towards the constraints induced by the observed values. Results on five datasets spanning window lengths from 64 to 168 time steps demonstrate that VIGIL matches the performance of approaches that directly operate on raw data. Despite guiding in the latent space, VIGIL even improves on its data-space counterpart's similarity scores by 1.3% on average across 20 evaluation settings. Code available at https://github.com/ioantreas/VIGIL.",
+      "authors": [
+        "Antreas Ioannou",
+        "Aditya Shankar",
+        "Roberto Gheda",
+        "Lydia Chen"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.DC"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.16803",
+      "pdf_url": "https://arxiv.org/pdf/2612.16803v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/ioantreas/VIGIL",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "time series",
+          "forecasting",
+          "privacy"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/ioantreas/VIGIL)",
+      "authors_display": "Antreas Ioannou, Aditya Shankar, Roberto Gheda, Lydia Chen"
+    },
+    {
+      "arxiv_id": "2612.14486",
+      "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+      "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+      "authors": [
+        "Abhijit Gupta"
+      ],
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "cs.LG",
+        "econ.EM",
+        "q-fin.ST",
+        "stat.AP"
+      ],
+      "comment": "35 pages, 12 figures, 15 tables. Code, public data manifests, and replication scripts: https://github.com/abhijitmjj/SLFF . Companion contract-roll benchmark paper: arXiv:2612.04031",
+      "abs_url": "https://arxiv.org/abs/2612.14486",
+      "pdf_url": "https://arxiv.org/pdf/2612.14486v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/abhijitmjj/SLFF",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "time series",
+          "forecasting",
+          "calibration"
+        ],
+        "category": 1.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/abhijitmjj/SLFF)",
+      "authors_display": "Abhijit Gupta"
+    },
+    {
+      "arxiv_id": "2612.11932",
+      "title": "Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning",
+      "abstract": "Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of these clients can inject a backdoor into the global update, which every client then receives. Robust aggregation defenses attempt to counter this threat by inspecting client updates using metrics such as norms, similarity, and pairwise distances. However, these metrics often fail to distinguish malicious from benign updates because a poisoned update can be statistically indistinguishable from a benign one. A backdoor reaches every client because all clients compute their features with the same backbone, so a trigger changes every client's features in the same way. We introduce Babel-FL, an FL design in which the server partitions the clients into groups and assigns each group a different pretrained backbone. Clients keep their backbone frozen, and all clients train and share a single classification head, the final layer that maps features to classes. The backbones produce embeddings of the same size, but each encodes the same input in a distinct feature representation. Therefore, a backdoor learned through the attackers' backbones does not transfer to clients on other backbones. We evaluate Babel-FL with twelve ImageNet backbones, fifty clients (ten malicious), seven datasets, and six data- and model-poisoning attacks. The baseline is a single backbone under FedAvg and eight defense methods. In this setting, BadNets and the update-scaling attacks reach an attack success rate (ASR) of 64-100%, and no defense method stops all six attacks. In Babel-FL with plain FedAvg, the ASR of benign clients on attacker-free backbones exceeds that of a poisoning-free run by at most 2.1 percentage points. Under update scaling, the gap is at most 5.0 percentage points. Benign clients that share a backbone with attackers remain exposed.",
+      "authors": [
+        "Mujtaba Nazari",
+        "Arslan Bisharat",
+        "Khushboo Bhadauria",
+        "Ihab Al-Shaikhli",
+        "Peter Lars Dordal",
+        "Yasin Silva",
+        "Tamer Abuhmed",
+        "Mohammed Abuhamad"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CR",
+        "cs.DC"
+      ],
+      "comment": "24 pages, 4 figures, 23 tables. Code: https://github.com/arslanbisharat/Babel-FL",
+      "abs_url": "https://arxiv.org/abs/2612.11932",
+      "pdf_url": "https://arxiv.org/pdf/2612.11932v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/arslanbisharat/Babel-FL",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "federated learning",
+          "asr"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": null,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/arslanbisharat/Babel-FL)",
+      "authors_display": "Mujtaba Nazari, Arslan Bisharat, Khushboo Bhadauria, Ihab Al-Shaikhli, Peter Lars Dordal, Yasin Silva 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.11625",
+      "title": "Disentangling the causal roles of cell state and abundance in spatial omics",
+      "abstract": "Spatial omics links neighboring cells to molecular responses, but prevailing analyses conflate neighborhood composition with cellular activity. We introduce SpatialCausal, an open-source framework for spatial transcriptomics, protein imaging, and RNA-protein co-assays that distinguishes changes in neighboring-cell state at fixed composition from replacement of one cell type by another. It combines spatially buffered cross-fitting, block-aware uncertainty, overlap diagnostics, contamination controls, and held-out spatial CRISPR validation. Across 2,000 simulations on real tissue geometries, spatial-block standard errors reduced clustering-induced false positives from 70.8% to 10.4%, and scoring 15-75 um outer-ring neighbors reduced bleed-induced calls from 100% to 7.6%. In human renal, breast, and colorectal tumors, neighboring T-cell activity tracked epithelial antigen-presentation and checkpoint markers more consistently than T-cell abundance, including IDO-1 in 21 of 23 evaluable colorectal patients. SpatialCausal provides a reproducible workflow for separating interpretable neighborhood associations from spatial artifacts while making support, bleed, and single-slide identifiability limits explicit.",
+      "authors": [
+        "Amir Asiaee",
+        "Siyuan Ma",
+        "Hirak Sarkar"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-bio.QM",
+        "stat.ME"
+      ],
+      "comment": "25 pages, 6 main figures, 3 Extended Data figures. Code and reproducible walkthroughs at https://github.com/AsiaeeLab/spatialcausal",
+      "abs_url": "https://arxiv.org/abs/2612.11625",
+      "pdf_url": "https://arxiv.org/pdf/2612.11625v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/AsiaeeLab/spatialcausal",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "uncertainty",
+          "protein",
+          "molecular"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/AsiaeeLab/spatialcausal)",
+      "authors_display": "Amir Asiaee, Siyuan Ma, Hirak Sarkar"
+    },
+    {
+      "arxiv_id": "2612.16160",
+      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+      "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC).",
+      "authors": [
+        "Philine L. Bommer",
+        "Marlene Kretschmer",
+        "Anna Hedström",
+        "Emma Kasteleyn",
+        "Ana Lucic",
+        "Fiona R. Spuler",
+        "Fanny Lehmann",
+        "Marina Marie-Claire Höhne"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.16160",
+      "pdf_url": "https://arxiv.org/pdf/2612.16160v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 13.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.25,
+      "score_breakdown": {
+        "keyword_raw": 11,
+        "keyword_matched": [
+          "interpretability",
+          "mechanistic interpretability",
+          "probing",
+          "weather"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Philine L. Bommer, Marlene Kretschmer, Anna Hedström, Emma Kasteleyn, Ana Lucic, Fiona R. Spuler 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.11580",
+      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+      "abstract": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a few steps. Stochastic differential equation (SDE) sampling offers a source of random fluctuations, but simply adding isotropic noise to a coarse update cannot generally restore the lost covariance. To improve few-step generation, we propose Self-Aligned Drift (SADrift), an inference-time framework that combines a velocity-history drift correction with local stochastic refinement. Specifically, SADrift forms the drift from the difference between the current velocity and a moving average of past predictions. It then integrates this drift with Gaussian fluctuations through an exact local Ornstein--Uhlenbeck transition, calibrating the noise scale from the model's response to previous sampling perturbations. For linear FM, we quantify the covariance omitted by a population Euler step and relate it to velocity changes along the flow. By accounting for stochastic history and calibration bias, we derive conditions for reducing the leading local covariance error. The refinement requires no retraining, external guidance models, or additional neural function evaluations (NFE). On ImageNet-256 with SiT-XL/2, SADrift cuts 10-NFE Euler FID from 8.35 to 3.82 and reaches 2.00 with 20-step Heun2 (vs.\\ 2.06 at 250 steps). It also improves VBench temporal consistency scores on few-step video generation with a distilled Wan2.1 pipeline.",
+      "authors": [
+        "Shigui Li",
+        "Jian Xu",
+        "Wei Chen",
+        "Junmei Yang",
+        "Fei Wang",
+        "Daiguo Zhou",
+        "Delu Zeng"
+      ],
+      "published": "2026-12-07",
+      "updated": "2026-12-09",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "comment": "NeurIPS 2026",
+      "abs_url": "https://arxiv.org/abs/2612.11580",
+      "pdf_url": "https://arxiv.org/pdf/2612.11580v2",
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2612.11580",
+      "project_page": "https://nips.cc/virtual/2026/loc/sydney/poster/155309",
+      "hf_published": "2026-12-09",
+      "hf_featured": "2026-12-10",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "deep-learning",
+      "fit": 7.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.25,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "flow matching",
+          "calibration"
+        ],
+        "category": 2.0,
+        "popularity": 1.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞",
+      "authors_display": "Shigui Li, Jian Xu, Wei Chen, Junmei Yang, Fei Wang, Daiguo Zhou 等 7 人"
+    }
+  ]
+}
