@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "AI 论文周报（2026-12-22 – 2026-12-28）",
+    "week_start": "2026-12-22",
+    "week_end": "2026-12-28",
+    "count": 59,
+    "counts": {
+      "llm": 10,
+      "vlm": 10,
+      "agent": 10,
+      "deep-learning": 10,
+      "robotics": 10,
+      "wearable-xr": 9
+    },
+    "measured_heat_count": 50,
+    "slug": "2026-12-28",
+    "url": "https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-12-28.html"
+  },
+  {
     "date": "2026-12-13",
     "title": "AI 论文周报（2026-12-07 – 2026-12-13）",
     "week_start": "2026-12-07",

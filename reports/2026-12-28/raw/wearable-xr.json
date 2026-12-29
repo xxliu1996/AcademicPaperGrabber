@@ -1,0 +1,983 @@
+{
+  "generated_at": "2026-12-29T02:27:00.965151+00:00",
+  "theme": "wearable-xr",
+  "theme_title": "智能眼镜 / 可穿戴 / 第一人称视觉",
+  "theme_subtitle": "AR 眼镜、头显交互、egocentric 视觉、可穿戴感知",
+  "accent": "#8a5a2b",
+  "week_start": "2026-12-22",
+  "week_end": "2026-12-28",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 20,
+  "measured_heat_count": 4,
+  "papers": [
+    {
+      "arxiv_id": "2612.37754",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "abstract": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion. Our key idea is to represent camera and body pose as video-like 2D maps. We introduce a canonical body map that stores the full body, including the parts outside the view, and process the maps with an embodied tower coupled to a pretrained video transformer to leverage its strong priors. We further apply flow matching on the manifold of camera and body poses, tightly coupling the three signals through these maps. On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.",
+      "authors": [
+        "Kyungwon Cho",
+        "Byungjun Kim",
+        "Shengze Wang",
+        "Taeksoo Kim",
+        "Hyunsoo Cha",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project Page: https://kyungwoncho.github.io/EgoUniVerse/",
+      "abs_url": "https://arxiv.org/abs/2612.37754",
+      "pdf_url": "https://arxiv.org/pdf/2612.37754v1",
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2612.37754",
+      "github_repo": "https://github.com/KyungWonCho/EgoUniVerse",
+      "github_repo_source": "hf",
+      "github_stars": 7,
+      "project_page": "https://kyungwoncho.github.io/EgoUniVerse/",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": "robotics",
+      "routed_by": "topic",
+      "score": 8.169,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 4.73,
+        "stars_counted": 7,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞 ｜ 💻 [代码](https://github.com/KyungWonCho/EgoUniVerse)",
+      "authors_display": "Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim, Hyunsoo Cha, Alex Trevithick 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.35528",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "authors": [
+        "Alexander Pondaven",
+        "Jenny Seidenschwarz",
+        "Sirish Srinivasan",
+        "Philip Torr",
+        "Jeffrey Hawke",
+        "Fabio Pizzati",
+        "Jesse Allardice"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "Project page: https://odysseyml.github.io/atlas/",
+      "abs_url": "https://arxiv.org/abs/2612.35528",
+      "pdf_url": "https://arxiv.org/pdf/2612.35528v1",
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2612.35528",
+      "github_repo": "https://github.com/odysseyml/atlas",
+      "github_repo_source": "hf",
+      "github_stars": 4,
+      "project_page": "https://odysseyml.github.io/atlas/",
+      "organization": "Odyssey",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "wearable-xr",
+      "fit": 5.5,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.038,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "first-person"
+        ],
+        "category": 1.5,
+        "popularity": 3.66,
+        "stars_counted": 4,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/odysseyml/atlas)",
+      "authors_display": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke, Fabio Pizzati 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.38292",
+      "title": "HeadGaze: Natural Gaze Estimation While Walking From a Single IMU on Earbuds",
+      "abstract": "Gaze provides valuable insights into people's interests and can facilitate seamless interaction with computational systems. However, capturing natural gaze during dynamic motions with compact, low-cost, low-power wearables like earbuds is challenging. While gaze estimation using IMUs has been explored, it typically requires the user to remain still or relies on additional data such as posture, limiting its use in various scenarios. In this work, we propose HeadGaze, which estimates gaze also in walking postures only from a single IMU inside an earbud with an LSTM network. We hypothesized that the acceleration caused by walking can be utilized to estimate the head orientation. To estimate gaze from head orientation, we obtained the linear head-gaze relationship coefficients. Our user study, in which participants looked freely in various postures, showed that our method estimated gaze relative to the body with an error of 12.9 degrees in the yaw direction and 10.2 degrees in the pitch direction. HeadGaze enables gaze estimation using a single IMU inside a wearable device, such as earbuds and smartglasses worn on the head, making gaze interaction techniques available on various devices. Moreover, our method essentially requires only earbuds and a smartphone for user-specific data collection without requiring special equipment such as eye trackers.",
+      "authors": [
+        "Ken Takaki",
+        "Mitsuhiro Kamezaki",
+        "Takuya Sasatani",
+        "Hiroaki Murakami",
+        "Yoshihiro Kawahara"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": "Published in IEEE Sensors Journal. 16 pages, 12 figures, 9 tables",
+      "abs_url": "https://arxiv.org/abs/2612.38292",
+      "pdf_url": "https://arxiv.org/pdf/2612.38292v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 20.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.0,
+      "score_breakdown": {
+        "keyword_raw": 18,
+        "keyword_matched": [
+          "smartglasses",
+          "gaze",
+          "wearable",
+          "wearables",
+          "imu"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Ken Takaki, Mitsuhiro Kamezaki, Takuya Sasatani, Hiroaki Murakami, Yoshihiro Kawahara"
+    },
+    {
+      "arxiv_id": "2612.32646",
+      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+      "abstract": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs. With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions. Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given. Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained. We hope EgoSandbox and EgoDays open a path toward assistants that remember not only what happens every day, but also what makes each day different.",
+      "authors": [
+        "Juhyun Park",
+        "Hyunjun Jang",
+        "Seungwon Lim",
+        "Sunghwan Kim",
+        "Junhee Cho",
+        "Dongwook Choi",
+        "Minseok Kang",
+        "Dongha Lee",
+        "Jinyoung Yeo"
+      ],
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.32646",
+      "pdf_url": "https://arxiv.org/pdf/2612.32646v1",
+      "hf_upvotes": 5,
+      "hf_url": "https://huggingface.co/papers/2612.32646",
+      "organization": "Yonsei University",
+      "hf_published": "2026-12-19",
+      "hf_featured": "2026-12-28",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 10.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 4.924,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "smart glasses",
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 2.24,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 5 赞",
+      "authors_display": "Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, Dongwook Choi 等 9 人"
+    },
+    {
+      "arxiv_id": "2612.34280",
+      "title": "Language Models as Observers of Their Own Bias",
+      "abstract": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA planting across all three families shift behavior and linearly encode the planted axis in hidden states (83-85% accuracy), yet move SELF, OTHER, and Llama 3 together, whereas the same rule in context separates them sharply. Third, on BBQ, Qwen's SELF lead (+0.064) transfers equally to Mistral (+0.057) and more strongly to Gemma (+0.107). Bias self-reports thus reflect self-simulation and egocentric projection of a shared assistant persona rather than introspection, meaning safety audits must benchmark self-reports against outside observers and keep behavioral testing as the reference.",
+      "authors": [
+        "Emilio Ferrara"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "comment": "Dataset and code available at https://huggingface.co/datasets/emilioferrara/bias-introspection",
+      "abs_url": "https://arxiv.org/abs/2612.34280",
+      "pdf_url": "https://arxiv.org/pdf/2612.34280v1",
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2612.34280",
+      "project_page": "https://huggingface.co/datasets/emilioferrara/bias-introspection",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "theme": "wearable-xr",
+      "fit": 9.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 4.67,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "egocentric",
+          "first-person"
+        ],
+        "category": 0.75,
+        "popularity": 1.73,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞",
+      "authors_display": "Emilio Ferrara"
+    },
+    {
+      "arxiv_id": "2612.40848",
+      "title": "Understanding User Reliance on AI with Smart Glasses in Procedural Tasks",
+      "abstract": "Artificial intelligence (AI) increasingly supports everyday procedural tasks through smart glasses. However, humans may over-rely on AI and make wrong decisions. Existing work has often assessed AI reliance using retrospective methods in desktop settings. As computing environments shift toward real-world settings, eye-gaze signals may provide behavioral cues for understanding users' reliance on AI. We conducted an eye-tracking study (N = 36) with two procedural tasks: boba tea making and shelf assembly. We performed an exploratory analysis and implemented an offline classifier for over-reliance. Results showed that the rate of gaze switching between the recommended and the correct object distinguished appropriate rejection from over-reliance; early gaze features alone predicted over-reliance near chance, and adding them to task context and prior over-reliance did not improve prediction significantly. These findings identify gaze switching as a behavioral indicator of reliance and motivate research on adaptive interventions.",
+      "authors": [
+        "Xianhao Carton Liu",
+        "Bingkun Xie",
+        "Ruiheng Wang",
+        "Zhiyuan Wang",
+        "Chen Zhu-Tian"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": "Accepted in CHI 2027; 18 pages; 9 figures",
+      "abs_url": "https://arxiv.org/abs/2612.40848",
+      "pdf_url": "https://arxiv.org/pdf/2612.40848v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 14.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "smart glasses",
+          "gaze",
+          "eye-tracking"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Xianhao Carton Liu, Bingkun Xie, Ruiheng Wang, Zhiyuan Wang, Chen Zhu-Tian"
+    },
+    {
+      "arxiv_id": "2612.36444",
+      "title": "Anticipating When and Where Gaze Will Shift",
+      "abstract": "Anticipating when and where a user's attention will shift can help wearable systems provide proactive assistance, infer user intent, and allocate sensing resources efficiently. Gaze is a rich behavioral signal for understanding visual attention. However, existing egocentric gaze forecasters tend to predict locations near the current fixation, often missing substantial shifts in attention. To address this, we establish a benchmark across three egocentric datasets. We define attention shifts using world-referenced gaze, validate them against human annotations, and evaluate forecasting on held-out sessions. We introduce LookAhead, a modular model inspired by mechanisms of human attention. It uses eye-head dynamics and spatial attention competition to predict when gaze will shift. To predict where it will land, LookAhead combines motion, a world-anchored memory of past fixations, and visual context using a gaze-centred spherical representation. LookAhead predicts shift onset with 0.70-0.80 AUROC and reduces landing error by 7.4-8.0 degrees over the strongest gaze forecasters retrained on the task. End to end, it anticipates 24-30% of shifts 0.3-0.8s ahead at five false alarms per minute, 1.8-2.5 times the rate of random alarms. We release shift annotations and code to establish a foundation for attention-shift forecasting.",
+      "authors": [
+        "Dinithi Dissanayake",
+        "Jaliya Kodithuwakku",
+        "Chitralekha Gupta",
+        "Sanjay Saha",
+        "Suranga Nanayakkara"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.HC"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.36444",
+      "pdf_url": "https://arxiv.org/pdf/2612.36444v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 13.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.438,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "egocentric",
+          "gaze",
+          "wearable"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Dinithi Dissanayake, Jaliya Kodithuwakku, Chitralekha Gupta, Sanjay Saha, Suranga Nanayakkara"
+    },
+    {
+      "arxiv_id": "2612.41869",
+      "title": "Wearable Data Beyond Screens: A Workshop Study Exploring Data Physicalization with Health-Tracking Wearables",
+      "abstract": "Wearable health-tracking devices generate rich personal data, yet interaction with this data remains confined almost exclusively to smartwatch and smartphone screens with methods that show only mixed success in prompting actionable behavior change. Data physicalization, which encodes data in the physical properties of an object, is a promising approach but has yet to see meaningful adoption with wearable health-tracking. To motivate this work, we reviewed the literature on physicalizations for self-tracking and found that few of them draw on data from health-tracking wearables, despite their promise for data exploration. To understand this gap, we conducted two design workshops in which 16 participants, grouped by prior wearable experience, designed their own data physicalizations. The results indicate openness to the concept in both groups. Both raised similar practical conditions, but experienced users related their interest to shortcomings of their own screen-based devices, while participants without wearable experience saw less need for it. We derive design recommendations and propose a path toward advancing data physicalization for health-tracking wearables.",
+      "authors": [
+        "Christian Brinkhaus",
+        "Andrew Vargo",
+        "Hannah R. Nolasco",
+        "Ko Watanabe",
+        "Matthew Waldman",
+        "Olivier Augereau",
+        "Koichi Kise"
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.41869",
+      "pdf_url": "https://arxiv.org/pdf/2612.41869v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 13.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.25,
+      "score_breakdown": {
+        "keyword_raw": 11,
+        "keyword_matched": [
+          "wearable",
+          "wearables",
+          "smartwatch"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Christian Brinkhaus, Andrew Vargo, Hannah R. Nolasco, Ko Watanabe, Matthew Waldman, Olivier Augereau 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.37306",
+      "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+      "abstract": "Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies. However, despite the growing availability of human egocentric videos for manipulation learning, most are captured from head-mounted cameras, leaving wrist-view videos comparatively scarce. To address this gap, we propose Ego4Wrist, a framework that leverages head-mounted egocentric recordings for human wrist-view video synthesis, enabling existing datasets to serve as an additional source of wrist-view training data for robot learning. Ego4Wrist adapts a pretrained video diffusion model by jointly conditioning generation on the input egocentric video, reconstructed scene geometry rendered from the target wrist viewpoint, and hand-object interaction cues. To handle the substantial viewpoint change, we introduce a geometry-aware 4D rotary position embedding that incorporates spatial correspondences between the egocentric and wrist views. Experiments demonstrate that Ego4Wrist generates high-fidelity wrist-view videos that preserve fine-grained hand-object interactions. Furthermore, we find that augmenting robot policy training with the generated videos improves action prediction accuracy and downstream task success, highlighting the potential of leveraging large-scale egocentric video datasets for wrist-view supervision.",
+      "authors": [
+        "Tomoya Kaichi",
+        "Daichi Yashima",
+        "Ryosuke Watanabe",
+        "Koki Seno",
+        "Komei Sugiura",
+        "Jeffrey Ichnowski"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "comment": "Project page: https://ego4wrist.github.io/",
+      "abs_url": "https://arxiv.org/abs/2612.37306",
+      "pdf_url": "https://arxiv.org/pdf/2612.37306v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": "https://ego4wrist.github.io/",
+      "theme": "wearable-xr",
+      "fit": 9.75,
+      "alt_theme": "robotics",
+      "routed_by": "topic",
+      "score": 2.938,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "head-mounted",
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Tomoya Kaichi, Daichi Yashima, Ryosuke Watanabe, Koki Seno, Komei Sugiura, Jeffrey Ichnowski"
+    },
+    {
+      "arxiv_id": "2612.41351",
+      "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment",
+      "abstract": "Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes. Recognizing what a user is doing requires understanding their motion in relation to the environment to distinguish, for example, raising an arm from opening a cabinet. We introduce the task of environment-aware motion captioning using motion data situated in a pre-scanned, static 3D environment, without egocentric video at inference time. Our method Allo3DLM takes motion and a static environmental point cloud as input and answers questions about the user's movements and interactions. A motion-environment encoder models the spatial and semantic coupling between user motion and the surrounding environment. Our claim-accounted pair selection in judge-based direct preference optimization improves caption correctness and reduces hallucinations. It prefers sampled captions that contain claims that are supported by other sampled captions. Despite operating without egocentric video, Allo3DLM performs comparably or better, outperforming video-based baselines on language metrics by up to 5.9% on BERT-F1, 5.3% on CIDEr, and achieving the highest LLM judge scores. A human evaluation further demonstrates a 4.8% improvement in human annotator ratings over competing baselines.",
+      "authors": [
+        "Dominik Hollidt",
+        "Christian Holz"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.41351",
+      "pdf_url": "https://arxiv.org/pdf/2612.41351v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 9.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 2.438,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "egocentric",
+          "wearable"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Dominik Hollidt, Christian Holz"
+    },
+    {
+      "arxiv_id": "2612.38095",
+      "title": "BEYOND: A Dataset for Seven Layers of Human Interaction Understanding beyond Action Recognition",
+      "abstract": "Recognizing human actions does not necessarily reveal their intentions, consequences, or how people respond to mistakes. We introduce BEYOND, a multimodal dataset connecting seven layers of human interaction understanding beyond action recognition: intention evidence, motor activity, physical interaction, object-state change, procedural outcome, feedback, and correction. BEYOND contains 86 two-person sessions (13.84 interaction hours; 67.2 view-hours), with synchronized egocentric and exocentric video, audio, gaze, motion, and wrist neuromuscular signals, alongside 31,126 audited annotations across eight label types. We introduce BEYOND-MISTAKE to evaluate mistake anticipation, early detection, first-response identification, and correction completion. On history-matched questions, humans achieve 78.2% balanced accuracy near annotated onset, while 12 evaluated models show limited detection accuracy despite modest confidence ranking signals; anticipation remains near chance. Adding per-person voice activity improves first-response identification by 17.8 balanced-accuracy points on held-out sessions.",
+      "authors": [
+        "Bishoy Galoaa",
+        "Oliver Fritsche",
+        "Shahid Kamal",
+        "Shayda Moezzi",
+        "Angshuman Basu",
+        "Dhairya Bhatia",
+        "Jack Gladowsky",
+        "Darshan Kedari",
+        "Avika Khemuka",
+        "Aidan Syrgak Uulu",
+        "Jacob Berman",
+        "Jackson Connolly",
+        "Ayeisha Mae Gener",
+        "Noah Goodman",
+        "Rishil Patel",
+        "Kurosh Kavoosi",
+        "Nyasa Luharuka",
+        "Arin Shinde",
+        "Shuangjun Liu",
+        "Ameya Patil",
+        "Shuai Zhang",
+        "Sarah Ostadabbas"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.38095",
+      "pdf_url": "https://arxiv.org/pdf/2612.38095v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 8.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 2.188,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "egocentric",
+          "gaze"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Bishoy Galoaa, Oliver Fritsche, Shahid Kamal, Shayda Moezzi, Angshuman Basu, Dhairya Bhatia 等 22 人"
+    },
+    {
+      "arxiv_id": "2612.38258",
+      "title": "Inductively Coupled Hinges for Wireless Power and Communication Between Frames of Smart-Glasses",
+      "abstract": "Smart glasses that embed sensors and speakers into an everyday form factor promise seamless human-computer interaction. To make eyeglasses smart while preserving the portability of conventional glasses, the frame components must remain foldable via hinges, with electronics embedded in each frame, which in turn requires power delivery and data communication between them. Consequently, the interconnecting wires must be routed through the hinges, which becomes a critical barrier to jointly achieving aesthetics, waterproofing, and mechanical durability. To eliminate this barrier, we replace the hinge wiring with a pair of inductively coupled coils placed adjacent to the hinge, wirelessly bridging both power and communication between the frames. We independently demonstrate that the proposed link, operating in the 13.56 MHz band, achieves a DC-to-DC power transfer efficiency of 66% and safely delivers at least 1 W to the receiver, and an NFC data link of 1.695 Mbps can be established. These results indicate that a single inductive hinge coupling meets both the power budget of smart glasses and the throughput required by audio-class applications, opening a design space that the wires do not have to be routed through the hinge.",
+      "authors": [
+        "Ken Takaki",
+        "Takuya Sasatani",
+        "Takeshi Naemura",
+        "Yoshihiro Kawahara"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "physics.app-ph",
+      "categories": [
+        "physics.app-ph",
+        "cs.HC"
+      ],
+      "comment": "Accepted manuscript. 7 pages, 11 figures, 3 tables",
+      "abs_url": "https://arxiv.org/abs/2612.38258",
+      "pdf_url": "https://arxiv.org/pdf/2612.38258v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.0,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "smart glasses",
+          "human-computer interaction"
+        ],
+        "category": 1.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Ken Takaki, Takuya Sasatani, Takeshi Naemura, Yoshihiro Kawahara"
+    },
+    {
+      "arxiv_id": "2612.38281",
+      "title": "asEars: Designing and Evaluating the User Experience of Wearable Assistive Devices for Single-Sided Deafness",
+      "abstract": "Single-sided deafness (SSD) significantly restricts social participation in hearing/speaking cultures due to the person's difficulty hearing conversations on their deaf side. Although hearing aids for SSD are effective in social situations, the acceptance rate remains low at 4%. To address this problem, we designed and developed a bone conduction-based device to be worn with eyeglasses, involving 53 individuals with SSD including two authors. We conducted a four-week diary study comparing our proposed device with traditional Contralateral Routing of Signals (CROS) hearing aids and explored the factors that might affect the acceptance rate of assistive devices for SSD. The findings indicated that our design was more acceptable for users with SSD due to its effectiveness, social acceptability, and the ability for wearers to use other devices simultaneously, such as earbuds. Based on our results, we discuss implications for designing wearable assistive devices to promote greater acceptance among the target population.",
+      "authors": [
+        "Ken Takaki",
+        "Etsushi Nozaki",
+        "Tomomi Kanai",
+        "Ari Hautasaari",
+        "Akinori Kashio",
+        "Daisuke Sato",
+        "Teru Kamogashira",
+        "Tsukasa Uranaka",
+        "Shinji Urata",
+        "Hajime Koyama",
+        "Tatsuya Yamasoba",
+        "Yoshihiro Kawahara"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": "17 pages, 6 figures, 3 tables. Published in CHI '23",
+      "abs_url": "https://arxiv.org/abs/2612.38281",
+      "pdf_url": "https://arxiv.org/pdf/2612.38281v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 8.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.0,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "wearable",
+          "assistive"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Ken Takaki, Etsushi Nozaki, Tomomi Kanai, Ari Hautasaari, Akinori Kashio, Daisuke Sato 等 12 人"
+    },
+    {
+      "arxiv_id": "2612.39165",
+      "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
+      "abstract": "N-of-1 trials compare an intervention with a control in the same person, and wearable devices can support them by recording digital biomarkers, such as pulse rate variability, over long periods and outside the clinic. The wearable can easily be treated as a fixed ruler, whose measurement error is the same in every period and cancels out when the periods are compared. We argue that, in an N-of-1 trial, the wearable is part of what is being tested: its error can differ between people and change with the intervention and the measurement conditions, and the readings it shows can change the behavior of the person who sees them. Following the trial from its design to the reading of its result, we describe how the wearable can bias the estimated treatment effect, from changes in the measurement chain to feedback that changes the person, and what this requires of those who design such trials. We then discuss how agentic artificial intelligence (AI) could support this work alongside fixed rules for routine checks, by collecting context, deciding when to ask and reporting each reading with its uncertainty, within rules set before the trial, although it cannot establish whether the device measures correctly, and leaving decisions to humans. This argument has yet to be tested in real trials. Treating the wearable as part of the trial, and not as a fixed instrument outside it, can make wearable-based N-of-1 trials more trustworthy for personalized medicine.",
+      "authors": [
+        "Miguel Baidal",
+        "Erik Derner",
+        "Petr Kadera"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "comment": "13 pages, 1 figure, 1 table",
+      "abs_url": "https://arxiv.org/abs/2612.39165",
+      "pdf_url": "https://arxiv.org/pdf/2612.39165v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 6.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 1.688,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Miguel Baidal, Erik Derner, Petr Kadera"
+    },
+    {
+      "arxiv_id": "2612.37975",
+      "title": "Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction",
+      "abstract": "Autonomous Vehicles (AVs) normally communicate with pedestrians through vehicle motion or external displays. Road interactions, however, are reciprocal as people may want to initiate requests and look for acknowledgments. We proposed Talking with Cars as an optional way for pedestrians to ask an approaching vehicle to stop and see its response. An Augmented Reality (AR) headset captures speech and displays vehicle state. Vehicle-to-Everything (V2X) messages carried over ITS-G5 relay the request to a physical vehicle, which retains control of the maneuver. Twenty participants encountered a physical autonomous vehicle on a restricted outdoor road under three conditions. They wore the headset without feedback, with an AR approach warning, and with the same warning plus a spoken stop request and visual acknowledgment of yielding. Participants reported lower self-perceived workload with approach information than with the headset alone. Compared with the headset alone, the request condition yielded higher perceived safety. Exploratory questionnaire results also indicated that participants found the vehicle easier to understand and predict. Neither measure differed significantly between the request condition and the warning alone. We develop situational companionship as a design lens for reciprocal road interaction while retaining vehicle maneuver authority.",
+      "authors": [
+        "André Clérigo",
+        "Maximilian Schrapel",
+        "Gonçalo Silva",
+        "Pedro Rito",
+        "Susana Sargento",
+        "Alexey Vinel"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC"
+      ],
+      "comment": "29 pages, 10 figures, 9 tables. Submitted to IEEE Open Journal of Intelligent Transportation Systems (OJ-ITS)",
+      "abs_url": "https://arxiv.org/abs/2612.37975",
+      "pdf_url": "https://arxiv.org/pdf/2612.37975v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.5,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "augmented reality"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "André Clérigo, Maximilian Schrapel, Gonçalo Silva, Pedro Rito, Susana Sargento, Alexey Vinel"
+    },
+    {
+      "arxiv_id": "2612.36132",
+      "title": "CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping",
+      "abstract": "When an egocentric camera moves as a hand manipulates an object, both motions change where the object appears in the frame. CHIME generates egocentric video from an initial image, 3D hand trajectories, and a target camera path. It expresses hand motion in a common reference frame and predicts how points visible in the initial image move during the interaction. CHIME projects those points into the target view and updates the positional encodings of the reference tokens. This lets the video generator use the initial appearance at locations that account for both scene motion and camera motion. We train the scene predictor and video generator jointly with reconstruction, temporal correspondence, and geometric losses. On EgoVid and EgoDex, CHIME achieves the best paired reconstruction scores, the lowest aligned joint error, and the lowest camera errors among the evaluated methods. In cross-scene transfer, CHIME achieves the lowest hand and rotation errors and ranks second on perceptual video quality. In free-camera generation, it follows new camera paths while retaining high agreement with the requested hand motion.",
+      "authors": [
+        "Zhufeng Xu",
+        "Henglei Lv",
+        "Bailin Deng",
+        "Yikang Ding",
+        "Xiaoqiang Liu",
+        "Guoxin Zhang",
+        "Hongbo Fu",
+        "Lin Gao"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "13 pages, 7 figures, including supplementary material",
+      "abs_url": "https://arxiv.org/abs/2612.36132",
+      "pdf_url": "https://arxiv.org/pdf/2612.36132v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.438,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "egocentric"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Zhufeng Xu, Henglei Lv, Bailin Deng, Yikang Ding, Xiaoqiang Liu, Guoxin Zhang 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.41541",
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "abstract": "In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute suitable items as their goals, abilities, and health conditions evolve. We frame personalized Yoga as an AI decision-support problem involving multimodal sensing, temporal activity modeling, safety-aware and privacy-preserving recommendation, and human-centered feedback. Using Surya Namaskar (SN) as a case study, we identify key challenges in knowledge representation, personalization and evaluation. We outline a multidisciplinary approach that integrates ontology, wearable and vision-based sensing, recommender systems, knowledge- and data- guided personalization, and HCI to support scalable individualized guidance, and provide resources (ontology, sensor data) that researchers can use and contribute to. By treating Yoga personalization as a culturally grounded and safety-critical AI application, this work highlights opportunities for responsible systems that complement human instruction.",
+      "authors": [
+        "Biplav Srivastava",
+        "Hari Prabhat Gupta",
+        "Himanshu Sahu",
+        "Mansi Dodiya",
+        "Raghava Mutharaju",
+        "Bharath Muppasani",
+        "Kishan Kumar"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "comment": "8 pages, 5 figures, 1 table",
+      "abs_url": "https://arxiv.org/abs/2612.41541",
+      "pdf_url": "https://arxiv.org/pdf/2612.41541v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.438,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Biplav Srivastava, Hari Prabhat Gupta, Himanshu Sahu, Mansi Dodiya, Raghava Mutharaju, Bharath Muppasani 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.40170",
+      "title": "EpiFine: Learning a Metric Relative Pose Regressor from Unlabeled Image Pairs with Epipolar-Guided Multi-Constraint Supervision",
+      "abstract": "Estimating relative camera pose from an image pair is a fundamental computer vision task. Practical applications such as robotics and augmented reality require metric scale, but many existing methods recover only up-to-scale translation. Metric relative pose regression methods offer fast inference, yet their accuracy remains limited and acquiring ground truth for training is costly. Predictions from pretrained models provide pseudo-labels for training on unlabeled image pairs, but these pseudo-labels are often noisy and directly fitting a pose regressor to them can degrade its accuracy. To train a fast pose regressor with noisy pseudo-labels, we propose a joint training objective that converts correspondence, depth, and pose predictions into robust learning signals. Epipolar geometry provides a unifying framework for combining constraints derived from pseudo-labels while accounting for uncertainty and geometric inconsistency. We introduce an uncertainty-aware epipolar segment constraint and a robust pose constraint alongside the epipolar constraint. Together, these complementary constraints enable robust metric relative pose regression by reducing the influence of noise in the pseudo-labels. On the Map-Free Dataset, our method achieves a favorable accuracy-speed trade-off. Trained on unlabeled image pairs, it outperforms most zero-shot baselines while achieving lower latency than all of them. Its accuracy also exceeds that of some methods trained with ground truth.",
+      "authors": [
+        "Shigeki Kobayashi",
+        "Toru Tamaki",
+        "Naoya Chiba",
+        "Kazuyuki Miyazawa",
+        "Yusuke Uchida"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.40170",
+      "pdf_url": "https://arxiv.org/pdf/2612.40170v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 4.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 1.188,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "augmented reality"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Shigeki Kobayashi, Toru Tamaki, Naoya Chiba, Kazuyuki Miyazawa, Yusuke Uchida"
+    },
+    {
+      "arxiv_id": "2612.36183",
+      "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+      "abstract": "Supervising decision-time reasoning in embodied agents faces a fundamental information asymmetry: an offline annotator of a recorded demonstration observes the executed action and its outcome, whereas the acting policy must decide from pre-action context alone. In Minecraft, where agents coordinate first-person visual observations, interface cues, and interaction history over long horizons in a partially observed world, unrestricted retrospective annotation risks teaching rationales that presuppose future outcomes rather than observable decision cues. We present Minecraft-CoT, a framework and dataset that decouple retrospective explanation from decision-time chain-of-thought (CoT) supervision. Minecraft-CoT selects sparse candidate decision points at control transitions, uses a forward teacher pass to draft structured thoughts strictly from pre-action observations and interaction history, restricts hindsight feedback from a reviewer pass to a closed-vocabulary cue category that prompts re-inspection of pre-action evidence, and applies a dedicated verifier pass to check pre-action visual grounding and action compatibility, preserving the original action-only target whenever verification fails. Applying this pipeline to OpenHA demonstrations yields the Minecraft-CoT dataset (199,748 trajectories, 5.58M action steps, and 390,754 verifier-retained thoughts). Under matched backbone, data, and optimization budgets, MC-CoT-SFT improves All-task success over the action-only TextVLA baseline from 26.2% to 29.2% on Embodied tasks and from 9.8% to 11.4% on Combat tasks, while online reinforcement learning (MC-CoT-RL vs. TextVLA-RL) amplifies these gains from 35.1% to 44.5% (+9.4 percentage points) on Embodied and from 20.8% to 29.8% (+9.0 points) on Combat.",
+      "authors": [
+        "Hongbo Jin",
+        "Junfu Pu",
+        "Zixiang Liu",
+        "Guangzhi Wang",
+        "Yiran Wang",
+        "Cheng Cheng",
+        "Honghao Chen",
+        "Jiayu Ding",
+        "Jingqi Tian",
+        "Ying Shan"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.36183",
+      "pdf_url": "https://arxiv.org/pdf/2612.36183v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 4.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 1.188,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "first-person"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Hongbo Jin, Junfu Pu, Zixiang Liu, Guangzhi Wang, Yiran Wang, Cheng Cheng 等 10 人"
+    },
+    {
+      "arxiv_id": "2612.36953",
+      "title": "FuturePS: Source-Level Causal Patch Sampler for Efficient Active Video Perception",
+      "abstract": "Streaming video perception is increasingly important for smart consumer devices, including wearable assistants and networked cameras. However, conventional video pipelines densely capture and process redundant visual information, incurring substantial sensing, computational, and transmission overhead. To address this limitation, we introduce FuturePS, a lightweight causal patch sampler that couples sparse video acquisition with downstream visual understanding. At each decision timestep, FuturePS obtains a sparse preview of the incoming video and combines observed changes with historical visual feature memory to identify informative patches for subsequent acquisition. This enables fine-grained, task-driven sampling under strict acquisition causality. Remarkably, experimental results demonstrate the effectiveness and generalization of FuturePS. On Something-Something v2, FuturePS retains 97.6% of full-token accuracy with VideoMAE at a patch drop ratio of 70%, while reducing FLOPs by 73.8%. Besides, it retains 98.6% of full-token accuracy with Qwen2.5-VL-3B at a patch drop ratio of 80% on VideoMME, while achieving a $6.77\\times$ speedup in LLM prefill. Furthermore, the integration with an active sparse video capture system further validates the feasibility of a unified pipeline from sparse video acquisition to downstream sparse video understanding, where the token drop ratio directly translates into actual transmission bandwidth savings, moving towards an active perception paradigm.",
+      "authors": [
+        "Huixing Zhu",
+        "Yuhan Bao",
+        "Hao Shi",
+        "Kaiwei Wang"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "12 pages, 11 figures, 3 tables",
+      "abs_url": "https://arxiv.org/abs/2612.36953",
+      "pdf_url": "https://arxiv.org/pdf/2612.36953v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "wearable-xr",
+      "fit": 4.75,
+      "alt_theme": "vlm",
+      "routed_by": "topic",
+      "score": 1.188,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "wearable"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Huixing Zhu, Yuhan Bao, Hao Shi, Kaiwei Wang"
+    }
+  ]
+}

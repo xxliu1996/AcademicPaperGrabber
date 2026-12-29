@@ -5,7 +5,14 @@
   <link>https://xxliu1996.github.io/AcademicPaperGrabber/</link>
   <description>每周自动抓取六个方向最近一周的热门论文，每个方向 10 篇，人读的那种周报。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>AI 论文周报（2026-12-22 – 2026-12-28）</title>
+    <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-12-28.html</link>
+    <guid isPermaLink="true">https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-12-28.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <description>本周跨方向最鲜明的共同主线是 「递归自我改进（RSI）与执行框架（Harness）协同演进」 全面走向实证：从 Agent 迭代改写自身 Harness（RSIBench）、自组织团队动态重构分工（SMAT）、医疗与算子优化的双循环进化（med-e1、RSI-Kernel），到模型与 Harness 联合后训练（INTELLECT-4、Agent-Venus）及人形机器人代码级自我反思（SIMON），社区正把重心从单纯堆模型参数转向「模型 + 环境 + Harness + 记忆」的闭环系统设计。与此同时， 实时流式交互与低延迟闭环控制 在多模态和具身方向集体提速（OneFlow、SwiftWAM、Uspace、PixRenderer、MiniSkydive），而智能眼镜与可穿戴方向本周公开热度相对安静，研究集中在第一人称世界模型、日常长时记忆基准与轻量硬件探索。 ｜ llm 10 篇；vlm 10 篇；agent 10 篇；deep-learning 10 篇；robotics 10 篇；wearable-xr 9 篇</description>
+  </item>
   <item>
     <title>AI 论文周报（2026-12-07 – 2026-12-13）</title>
     <link>https://xxliu1996.github.io/AcademicPaperGrabber/r/2026-12-13.html</link>

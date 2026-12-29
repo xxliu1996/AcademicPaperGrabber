@@ -1,0 +1,1244 @@
+{
+  "generated_at": "2026-12-29T02:27:00.965151+00:00",
+  "theme": "deep-learning",
+  "theme_title": "其他深度学习",
+  "theme_subtitle": "架构、优化、表征学习、语音与可解释性",
+  "accent": "#7a5a2b",
+  "week_start": "2026-12-22",
+  "week_end": "2026-12-28",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 103,
+  "measured_heat_count": 7,
+  "papers": [
+    {
+      "arxiv_id": "2612.34357",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "abstract": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead.",
+      "authors": [
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Rui Dai",
+        "Kaikui Liu",
+        "Xiangxiang Chu",
+        "Piotr Koniusz"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at ICLR 2027. 22 pages",
+      "abs_url": "https://arxiv.org/abs/2612.34357",
+      "pdf_url": "https://arxiv.org/pdf/2612.34357v1",
+      "hf_upvotes": 53,
+      "hf_url": "https://huggingface.co/papers/2612.34357",
+      "github_repo": "https://github.com/AMAP-ML/ASM",
+      "github_repo_source": "hf",
+      "github_stars": 60,
+      "organization": "AMAP-ML",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-28",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 9.28,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.0,
+        "popularity": 7.28,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 53 赞 ｜ 💻 [代码](https://github.com/AMAP-ML/ASM)",
+      "authors_display": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz"
+    },
+    {
+      "arxiv_id": "2612.36984",
+      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+      "abstract": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instance against an LSTM, a GRU and a Transformer of the same size on two byte-level corpora, with one training recipe and five seeds. As released (version 4.3.0), the spiking model is the worst of the group on Tiny Shakespeare, at 2.650 +/- 0.034 bits per byte against 2.474 +/- 0.064 for the Transformer, while the same block without spikes is the best, at 2.358 +/- 0.013. A study of 84 variants of the neuron layer traces most of that gap to how the neurons are trained, not to the binary interface: the library's surrogate gradient is too narrow, and all neurons start with the same slow decay. With a rectangular surrogate and initial decays spread across the neurons, the same block with the same binary spikes reaches 2.393 +/- 0.012. On a slice of enwik8, where nothing was tuned, the same two settings take it from 2.807 to 2.482 +/- 0.006, against 2.618 +/- 0.028 for the Transformer. Both changes affect training only and are distributed as a patch. In an experimental variant, binary units without a membrane in a wider block come within 0.04 bits per byte of the same block without spikes on both corpora, with 14% of their outputs non-zero. We verify that streaming reproduces a full pass without a single differing spike, and report what does not favour the library: a training step about ten times slower than the baselines on a CPU, a parallel scan that does not beat a plain loop there, and a block without spikes that remains better on both corpora. The study is small in scale and makes no claim about large models, energy or neuromorphic hardware.",
+      "authors": [
+        "Peter Fulle"
+      ],
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "primary_category": "cs.NE",
+      "categories": [
+        "cs.NE",
+        "cs.AI"
+      ],
+      "comment": "29 pages, 5 figures, 20 tables. Code, patch and all result files are included as ancillary files",
+      "abs_url": "https://arxiv.org/abs/2612.36984",
+      "pdf_url": "https://arxiv.org/pdf/2612.36984v1",
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2612.36984",
+      "github_repo": "https://github.com/Neuramorphic/neuratensor",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "project_page": "https://neuramorphic.ai",
+      "organization": "Neuramorphic",
+      "hf_published": "2026-12-17",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 8.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.506,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "spiking",
+          "neuromorphic"
+        ],
+        "category": 2.75,
+        "popularity": 2.32,
+        "stars_counted": 2,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞 ｜ 💻 [代码](https://github.com/Neuramorphic/neuratensor)",
+      "authors_display": "Peter Fulle"
+    },
+    {
+      "arxiv_id": "2612.33075",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "abstract": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help construct stronger successor optimizers. We introduce RSI-Kernel, a two-loop AI accelerator kernel optimization framework decoupling the accepted kernel, structured mechanism evidence, and conditional search policy: its inner loop runs evidence-guided refinement, while its outer loop distills reusable rules and initializes successor updates from learned parent policies. Charging policy learning upfront (approx 16M tokens), RSI-Kernel beats strong coding agents on QuantMatmul (+3.01 benchmark points over persistent Codex CLI, +4.07 over native /goal) and lifts a held-out fused add-norm-quant operator by +4.27 points over an unlearned policy. Scaling search to 500 versions on blockwise 4-bit weight matmul uncovers 15 late promotions beyond v64 (+10.19 points; 2.42-2.60times geometric-mean speedup), while explicit rules cut plateau-escape cost by 6times. In a fully measured DepthwiseConv2D run, inheriting a learned parent beats rewriting from scratch under identical feedback (+0.60 pts, 10% fewer tokens); on Kimi Delta Attention (KDA) kernels under real serving workloads, segment-parallel recurrence, block-solve decomposition, and on-chip reuse accelerate the standalone operator by 1.53times and full-model KDA core by 1.41-1.51times.",
+      "authors": [
+        "Chenxu Zhang",
+        "Jianchao Tan",
+        "Jiayu Qin",
+        "Pingwei Sun",
+        "Zixu Jiang",
+        "Yuxuan Sun",
+        "Haolin Chu",
+        "Jiacheng Li",
+        "Qunchao Lin",
+        "Tao Zhang",
+        "Shipeng Bai",
+        "Chao Zhang",
+        "Kefeng Zhang",
+        "Yuchen Xie",
+        "Xunliang Cai"
+      ],
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "30 pages, 13 figures, 25 tables. Project page: https://tasselszcx.github.io/RSI-Kernel/",
+      "abs_url": "https://arxiv.org/abs/2612.33075",
+      "pdf_url": "https://arxiv.org/pdf/2612.33075v1",
+      "hf_upvotes": 14,
+      "hf_url": "https://huggingface.co/papers/2612.33075",
+      "project_page": "https://tasselszcx.github.io/RSI-Kernel/",
+      "organization": "LongCat",
+      "hf_published": "2026-12-20",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 7.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.179,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "optimizer",
+          "optimization"
+        ],
+        "category": 2.75,
+        "popularity": 3.74,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 14 赞",
+      "authors_display": "Chenxu Zhang, Jianchao Tan, Jiayu Qin, Pingwei Sun, Zixu Jiang, Yuxuan Sun 等 15 人"
+    },
+    {
+      "arxiv_id": "2612.38130",
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "abstract": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins and attains the same exponent in expectation for every fixed objective. We further improve the dependence on the condition number for strongly convex minimization and quantify the acceleration achievable with a limited number of function-value evaluations.",
+      "authors": [
+        "Maxim Divilkovskiy"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "math.OC",
+      "categories": [
+        "math.OC"
+      ],
+      "comment": "20 pages, 2 figures. Reference implementations, finite checks, and Lean formalization of the main convergence bounds are available at https://github.com/sizzziy/adaptive-gd-break-silver",
+      "abs_url": "https://arxiv.org/abs/2612.38130",
+      "pdf_url": "https://arxiv.org/pdf/2612.38130v1",
+      "hf_upvotes": 10,
+      "hf_url": "https://huggingface.co/papers/2612.38130",
+      "github_repo": "https://github.com/sizzziy/adaptive-gd-break-silver",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "hf_published": "2026-12-23",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 4.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.662,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "optimization",
+          "convergence"
+        ],
+        "category": 0.0,
+        "popularity": 3.16,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 10 赞 ｜ 💻 [代码](https://github.com/sizzziy/adaptive-gd-break-silver)",
+      "authors_display": "Maxim Divilkovskiy"
+    },
+    {
+      "arxiv_id": "2612.36394",
+      "title": "Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment",
+      "abstract": "Spiking neural networks promise multiplier-free inference, but in practice their recurrences and projections still perform real multiplies, and the claimed efficiency is simulated rather than measured on hardware. We present Firefly, a spike-driven state-space model that we deploy as a fully multiplier-free integer pipeline, bit-exact on a real neuromorphic system-on-chip (SoC). Every heavy weight layer consumes binary spikes and the inter-block residual is itself a spike stream, so the backbone is accumulate-only; two-term additive powers of two then remove the last scalar multiplies, leaving no multiplier anywhere in the spike core, without retraining and within +0.42/+0.13/-0.11 pp of multiply-using int8 accuracy. Two design choices make this deployment exact and parallel: a gated soft-reset core written as a fixed-point iterate, so the parallel scan used in training and the sequential sweep used at inference evaluate the same recurrence (zero label-level train-deploy gap, bit-exact in integer arithmetic); and an input-projected gate, decoupled from the recurrent state, whose integer logit reduces consistently across channel-partitioned cores. Across PTB, ADFTD, and PTB-XL, trained FP32 Firefly matches the strongest transformer baselines at 11-110x fewer parameters and 1-3 orders of magnitude lower estimated energy by op count (while outperforming a prior spike-based SSM by +6.8 pp on PTB), and we verify the hardware claims directly: the on-device integer firmware is bit-exact against the integer reference on every full test set (PTB, ADFTD, PTB-XL) and stays within 0.2-0.9 pp of FP32 accuracy on each (on PTB, 87.18% FP32; 86.99% multiply-using int8, 87.41% multiplier-free); the channel-parallel mapping that the input-projected gate makes possible runs at 0.44 s/sample, an 8.38x end-to-end speedup over the scalar layer-partitioned baseline (2.40-2.66x from parallel mapping alone).",
+      "authors": [
+        "Si Yong Lee",
+        "Hawon Park",
+        "Ryangjin Lee",
+        "Yoon Seok Yang"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.AR",
+        "cs.NE"
+      ],
+      "comment": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27). 10 pages, 4 figures, 4 tables. Code available at https://github.com/Brain-Inspired-Computing-Lab/Firefly",
+      "abs_url": "https://arxiv.org/abs/2612.36394",
+      "pdf_url": "https://arxiv.org/pdf/2612.36394v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Brain-Inspired-Computing-Lab/Firefly",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 5.006,
+      "score_breakdown": {
+        "keyword_raw": 6,
+        "keyword_matched": [
+          "spiking",
+          "neuromorphic"
+        ],
+        "category": 2.75,
+        "popularity": 1.32,
+        "stars_counted": 2,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 2,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Brain-Inspired-Computing-Lab/Firefly)",
+      "authors_display": "Si Yong Lee, Hawon Park, Ryangjin Lee, Yoon Seok Yang"
+    },
+    {
+      "arxiv_id": "2612.37874",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "abstract": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for Combinatorial Optimization (NCA-CO), in which each variable updates its state based on its neighbors' states using a small neural network shared across the graph. To train this neural rule without labels, we optimize the expected objective value at the end of a multi-step rollout, allowing worsening moves that contribute to a lower final energy. Across seven benchmarks, NCA-CO achieves the best or joint-best result in 20 of 21 time-matched comparisons with the baselines. The learned rule also transfers better to unseen graph families than other neural solvers. Code and pretrained models: https://github.com/Idriss-Malek/NCACO",
+      "authors": [
+        "Idriss Malek",
+        "Abdessalam Ed-dib"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.37874",
+      "pdf_url": "https://arxiv.org/pdf/2612.37874v1",
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2612.37874",
+      "github_repo": "https://github.com/Idriss-Malek/NCACO",
+      "github_repo_source": "hf",
+      "github_stars": 1,
+      "project_page": "https://idriss-malek.github.io/NCACO/",
+      "organization": "New York University",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-24",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.664,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "optimization",
+          "neural network"
+        ],
+        "category": 2.0,
+        "popularity": 1.41,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/Idriss-Malek/NCACO)",
+      "authors_display": "Idriss Malek, Abdessalam Ed-dib"
+    },
+    {
+      "arxiv_id": "2507.14503",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "abstract": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (SplitTok) strategy, achieving stable and effective unsupervised KD. Additionally, we develop the Distribution Contraction technique to integrate label supervision into the conditional reconstruction process. Our theoretical analysis shows that Distribution Contraction provides a stable gradient surrogate for multi-task learning, enabling efficient supervised training without explicit classification loss on multi-step sampling image representations. With such a simplified and unified objective, our training eliminates heavy hyperparameter tuning and effectively scales to strong training schedules. Experiments demonstrate that CondKD improves over the KL baseline by 16.29\\% under unsupervised KD on CC3M. With label supervision, our method achieves 82.36\\% top-1 accuracy with ResNet-50 on ImageNet in 600 epochs without extra data, establishing a new state-of-the-art. Code is available at https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation.",
+      "authors": [
+        "Jiequan Cui",
+        "Beier Zhu",
+        "Qingshan Xu",
+        "Pengguang Chen",
+        "Bei Yu",
+        "Hanwang Zhang",
+        "Richang Hong"
+      ],
+      "published": "2025-07-19",
+      "updated": "2026-12-24",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "comment": "ICLR 2027",
+      "abs_url": "https://arxiv.org/abs/2507.14503",
+      "pdf_url": "https://arxiv.org/pdf/2507.14503v2",
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2507.14503",
+      "github_repo": "https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation",
+      "github_repo_source": "hf",
+      "github_stars": 10,
+      "hf_published": "2026-12-24",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 6.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 4.414,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "optimization",
+          "uncertainty"
+        ],
+        "category": 2.0,
+        "popularity": 1.41,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/jiequancui/Representation-Learning-As-Conditional-Generation)",
+      "authors_display": "Jiequan Cui, Beier Zhu, Qingshan Xu, Pengguang Chen, Bei Yu, Hanwang Zhang 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.38617",
+      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+      "abstract": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty. Existing conformal methods typically target marginal coverage across all components and rely on the assumption that calibration and future forecast data have a joint distribution invariant under reordering. However, distribution shifts are common in time series, violating this invariance assumption, and can furthermore be heterogeneous across components in multivariate settings, leading to component-specific coverage failures. In this paper, we propose $\\textit{Boundary-aware Conformal Recalibration}$ (BaCR), which combines two complementary mechanisms: $\\textit{a unified recalibrator}$ that periodically adapts the quantile estimates used to construct prediction intervals, and $\\textit{component-wise trackers}$ that provide immediate online interval correction within the finite range supported by these quantile estimates and report a signal when additional expansion is needed. Theoretically, we derive an exact decomposition of component-wise empirical coverage error that characterizes tracker correction and the boundary limitations from the conditional quantile estimates. Experiments on a synthetic benchmark and four real-world datasets show that BaCR substantially reduces component-wise undercoverage, especially on large-shift components, and produces more efficient intervals compared to baselines. Here is the github link: https://github.com/sdu1998/BaCR.",
+      "authors": [
+        "Songlin Du",
+        "Zhijian Zhou",
+        "Xinyu Su",
+        "Ling Luo",
+        "Uwe Aickelin"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at ICLR 2027",
+      "abs_url": "https://arxiv.org/abs/2612.38617",
+      "pdf_url": "https://arxiv.org/pdf/2612.38617v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/sdu1998/BaCR",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 11.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.25,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "time series",
+          "forecasting",
+          "uncertainty",
+          "calibration"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/sdu1998/BaCR)",
+      "authors_display": "Songlin Du, Zhijian Zhou, Xinyu Su, Ling Luo, Uwe Aickelin"
+    },
+    {
+      "arxiv_id": "2612.40385",
+      "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+      "abstract": "Cloned voices have been shown to be more intelligible in noise than their human originals, but evidence comes largely from a single proprietary commercial system. To assess the generalisability of this benefit, we compared four open-source voice-cloning systems across ten talkers and four noise levels. Within each system, we further contrasted zero-shot and speaker-specific fine-tuning to examine how adapting model parameters to individual talkers, potentially enabling closer reproduction of talker characteristics, affects speech-in-noise intelligibility. Large-scale intelligibility evaluation using automatic speech recognition showed high correspondence with human-listener data. Cloned speech was generally more intelligible in noise than matched human originals, with larger gains for less intelligible talkers. Fun-CosyVoice3 showed the largest benefits under both cloning strategies (up to 16.2% and 11.9%, respectively). Compared with zero-shot, fine-tuning significantly improved intelligibility only for XTTS-v2 (up to 8.3%), pretrained on the smallest dataset, potentially through substantial gains in voice-cloning quality (speaker similarity and naturalness). For systems pretrained on substantially larger datasets, fine-tuning maintained or modestly improved already high zero-shot cloning quality, yet yielded little intelligibility change (F5-TTS) or significant reductions (Fish Audio and Fun-CosyVoice3, up to 3.3% and 4.6%, respectively), potentially attenuating cloning-related intelligibility benefits through closer reproduction of talker-specific characteristics. These findings highlight large-scale pretrained systems' potential for intelligibility-enhancing zero-shot cloning in personalised and assistive communication, whereas speaker-specific fine-tuning may be valuable for reproducing talker characteristics required in speech perception research and audiological assessment.",
+      "authors": [
+        "Yang Chao",
+        "Han Wang",
+        "Patti Adank",
+        "Josef Schlittenlacher"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "eess.AS",
+      "categories": [
+        "eess.AS",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "comment": "49 pages, 7 figures, including supplementary materials. Code: https://github.com/YangCHAO-src/tts-voice-cloning-intelligibility ; Dataset: https://huggingface.co/datasets/yang-chao/voice-cloning-tts-intelligibility-stimuli ; Model checkpoints: https://huggingface.co/yang-chao/voice-cloning-tts-fine-tuned-checkpoints",
+      "abs_url": "https://arxiv.org/abs/2612.40385",
+      "pdf_url": "https://arxiv.org/pdf/2612.40385v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/YangCHAO-src/tts-voice-cloning-intelligibility",
+      "github_repo_source": "abstract",
+      "project_page": "https://huggingface.co/datasets/yang-chao/voice-cloning-tts-intelligibility-stimuli",
+      "theme": "deep-learning",
+      "fit": 8.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 4.188,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "speech recognition",
+          "tts",
+          "audio"
+        ],
+        "category": 1.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/YangCHAO-src/tts-voice-cloning-intelligibility)",
+      "authors_display": "Yang Chao, Han Wang, Patti Adank, Josef Schlittenlacher"
+    },
+    {
+      "arxiv_id": "2612.39371",
+      "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+      "abstract": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER framework that encodes compensated facial dynamics as a compact, semantically explicit 12-dimensional regional representation. M2E suppresses head-motion interference, transforms compensated onset-apex optical flow into FACS-guided regional features, and employs an RBF-SVM with class weighting for efficient and interpretable classification. Under the MEGC2019 Composite Database Evaluation protocol, the lightweight anchor-based configuration achieves 76.94% UF1 and 79.99% UAR on the 3DB dataset, outperforming LAENet, the most lightweight existing baseline, by 1.26 and 5.94 percentage points, respectively, with lower computational overhead. When equipped with MEFlowNet, a more computationally intensive learning-based optical-flow compensation network executed on a GPU, M2E further achieves 79.80% UF1 and 83.20% UAR on the 3DB dataset and matches or surpasses high-capacity expert models on several benchmark metrics. Raspberry Pi experiments, ablation studies, and SHAP analyses further demonstrate its edge applicability, component effectiveness, and process-level interpretability, while evaluations on MMEW and CK+ show its cross-dataset and cross-domain generalization. Code and data are available at https://github.com/zhangminghui2004/M2E.",
+      "authors": [
+        "Jing He",
+        "Minghui Zhang",
+        "Tingting Li",
+        "Ruiyao Lu",
+        "Junyi Lin",
+        "Shaowen Yao",
+        "Renyang Liu"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "comment": "Accepted by ICLR 2027",
+      "abs_url": "https://arxiv.org/abs/2612.39371",
+      "pdf_url": "https://arxiv.org/pdf/2612.39371v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/zhangminghui2004/M2E",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.832,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "generalization",
+          "interpretability"
+        ],
+        "category": 1.0,
+        "popularity": 0.83,
+        "stars_counted": 1,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 1,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/zhangminghui2004/M2E)",
+      "authors_display": "Jing He, Minghui Zhang, Tingting Li, Ruiyao Lu, Junyi Lin, Shaowen Yao 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.36745",
+      "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+      "abstract": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a result, many SAE features are not monosemantic in a strict sense: a single feature often responds to multiple unrelated patterns, which limits both interpretability of SAE features and the effectiveness of feature-level model interventions. In this paper, we investigate the monosemanticity of features learned by SAEs. Specifically, we first introduce a simple monosemanticity metric that measures the monosemanticity of a feature by computing the similarity among context-aware embeddings of all tokens that strongly activate a given feature. We then propose the Contrastive Latents Sparse Autoencoder (CLSAE), which imposes contrastive learning constraints on SAE latent representations and jointly optimizes reconstruction and contrastive objectives. This training paradigm encourages polysemous latent units to decompose into a larger set of semantically purer latent units, thereby improving the monosemanticity of the learned features. Extensive experiments conducted on Llama-3.2-1B-Instruct demonstrate that CLSAE extracts more interpretable features and achieves higher monosemanticity scores. Moreover, CLSAE enables more effective control of model behavior in downstream model steering tasks. The code is available at https://anonymous.4open.science/r/CLSAE-C621",
+      "authors": [
+        "Yunhang Yao",
+        "Shijie Ren",
+        "Haoyang Zhou",
+        "Xiting Wang",
+        "Zongwei Wang",
+        "Jialing Tao",
+        "Jiaqi Weng"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.36745",
+      "pdf_url": "https://arxiv.org/pdf/2612.36745v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 14.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 3.688,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "contrastive learning",
+          "sparsity",
+          "interpretability",
+          "mechanistic interpretability"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Yunhang Yao, Shijie Ren, Haoyang Zhou, Xiting Wang, Zongwei Wang, Jialing Tao 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.41579",
+      "title": "CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference",
+      "abstract": "Large language models (LLMs) are increasingly used as agents that complete tasks by interacting with external tools, applications, and resources. These interactions can expose agents to malicious instructions that steer their actions toward an adversary's objective. Some existing defenses derive a reference for acceptable behavior from the user task. That reference can reflect the adversary's objective when the task itself is malicious. Others use an instruction-following LLM to assess whether content or behavior is malicious. These judges may also be exposed to adversarial content, and their decisions alone do not establish a bound on interruptions to benign work. We present CAVAL (Calibrated Action Verification for Autonomous LLM agents), a runtime verifier that checks proposed actions before execution, without treating the user task as a trusted reference or relying on an instruction-following judge. CAVAL scores a graph of the execution history and proposed action using a relational graph neural network over frozen text embeddings. The scorer has 43K trainable parameters and takes a median of 12 ms on a GPU, with no generative-model calls. Split conformal calibration on held-out benign traces sets the intervention threshold and, under exchangeability, bounds the probability of a first false alarm on a benign trace in finite samples. Across seven suites from two benchmarks, CAVAL reduces injected-attack success from 38.4% to 5.3%. When the user task contains the adversary's objective, attack success falls from 80.6% to 26.7%, below the evaluated defenses. Benign task completion is 47.0%, comparable to state-of-the-art defenses, against 55.0% without a defense. These results show that execution history can support action verification before execution without a trusted task or an instruction-following judge.",
+      "authors": [
+        "Nahom Birhan",
+        "Mahmoud Nazzal",
+        "Daniel Takabi"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "comment": "16 pages, 6 figures, 12 tables. Code: https://github.com/NahomMA/caval",
+      "abs_url": "https://arxiv.org/abs/2612.41579",
+      "pdf_url": "https://arxiv.org/pdf/2612.41579v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/NahomMA/caval",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 8.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 3.688,
+      "score_breakdown": {
+        "keyword_raw": 8,
+        "keyword_matched": [
+          "graph neural network",
+          "neural network",
+          "calibration",
+          "adversarial"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": null,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/NahomMA/caval)",
+      "authors_display": "Nahom Birhan, Mahmoud Nazzal, Daniel Takabi"
+    },
+    {
+      "arxiv_id": "2612.39630",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications.",
+      "authors": [
+        "Felix Divo",
+        "Paul Rabich",
+        "Maurice Kraus",
+        "Ruben Härle",
+        "Simon Kohaut",
+        "Patrick Ahrend",
+        "Devendra S. Dhami",
+        "Kristian Kersting"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Accepted at ICLR 2027",
+      "abs_url": "https://arxiv.org/abs/2612.39630",
+      "pdf_url": "https://arxiv.org/pdf/2612.39630v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 14.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.5,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "time series",
+          "interpretability",
+          "mechanistic interpretability",
+          "probing"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Felix Divo, Paul Rabich, Maurice Kraus, Ruben Härle, Simon Kohaut, Patrick Ahrend 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.40842",
+      "title": "Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction",
+      "abstract": "Time series anomaly prediction estimates, from the recent history of a multivariate signal, how likely each future step is to be anomalous. Most unsupervised methods forecast the future values of the signal and derive the risk from them, without measuring whether the system is already behaving abnormally. However, in the benchmarks used to compare them, most anomalous steps belong to an anomaly that has already started, and no method has been compared with holding the current score of a detector. In this work, we present the Anomaly Future Score (AFS), which predicts the future anomaly score directly. AFS adds the forecast scores of two state detectors fitted to the training data and the score expected from a forecasting detector, without labels or synthetic anomalies. On fifteen datasets, AFS obtains the best average rank among twelve methods in VUS-ROC and point-wise AUC-ROC. Adding the expected forecasting score to the standardised held score of five other detectors brings them to the level of AFS. We also find that held-score baselines outperform earlier predictors on average but degrade faster than AFS as the horizon grows, and that anomalies starting after a normal history are predicted close to chance by every method.",
+      "authors": [
+        "Julián Luengo",
+        "Alberto D. Cencillo",
+        "Leonardo Concepción",
+        "Isaac Triguero"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "31 pages, 5 figures, 22 tables (12-page article and supplementary material). Submitted to IEEE Transactions on Knowledge and Data Engineering. Code available at https://github.com/ari-dasci/S-AFS",
+      "abs_url": "https://arxiv.org/abs/2612.40842",
+      "pdf_url": "https://arxiv.org/pdf/2612.40842v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/ari-dasci/S-AFS",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 7.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.438,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "time series",
+          "forecasting"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/ari-dasci/S-AFS)",
+      "authors_display": "Julián Luengo, Alberto D. Cencillo, Leonardo Concepción, Isaac Triguero"
+    },
+    {
+      "arxiv_id": "2612.40413",
+      "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
+      "abstract": "Time series often exhibit short-term fluctuations, recurring patterns, and long-term trends that interact across multiple temporal scales. Although patch-based Transformers have demonstrated strong forecasting performance, relying on a single patch size or encoding multiple patch scales independently may restrict their ability to directly capture cross-scale temporal dependencies. To address this limitation, we propose CPformer, a Multi-Scale Cross-Patch Transformer for time series forecasting. CPformer jointly encodes patches of configurable lengths within a single Transformer encoder. Its Cross-Patch Attention mechanism captures intra-scale dependencies through local and strided connections and enables bidirectional information exchange between temporally overlapping patches across scales. Across nine benchmark datasets, CPformer achieves the lowest MAE in 33 of 36 dataset-horizon combinations and the lowest MSE in 11. For a 720-step input sequence with patch sizes of 24, 48, and 96, CPformer permits 85.7% fewer query-key pairs than full attention under the evaluated attention settings. Code is available at https://github.com/sanzexstha/cpformer.",
+      "authors": [
+        "Sanjeev Shrestha",
+        "Hui Liu",
+        "Yifan Zhang"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "comment": "Submitted to Neurocomputing",
+      "abs_url": "https://arxiv.org/abs/2612.40413",
+      "pdf_url": "https://arxiv.org/pdf/2612.40413v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/sanzexstha/cpformer",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 7.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.25,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "time series",
+          "forecasting"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/sanzexstha/cpformer)",
+      "authors_display": "Sanjeev Shrestha, Hui Liu, Yifan Zhang"
+    },
+    {
+      "arxiv_id": "2612.41937",
+      "title": "PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting",
+      "abstract": "Rapid fluctuations in photovoltaic (PV) power complicate grid dispatch, making accurate ultra-short-term forecasts important for safe grid operation. Generative forecasting methods model cloud evolution by synthesizing future sky images, but pixel-level reconstruction adds computational cost. We propose PV-JEPA, a multimodal joint-embedding predictive architecture for PV power forecasting. During self-supervised pretraining, the Cross-modal Masking Mixture (CoMIX) creates different patterns of missing inputs. Independent encoders extract image and power representations. Horizon-queried Cross-modal Aggregation (HoCA) uses learnable position queries and parallel cross-attention to retrieve and adaptively fuse information from both modalities. The representation predictor then infers latent representations at masked positions from the fused context. During supervised fine-tuning, the model receives only historical sky images and power sequences, while future positions are masked. The encoders and HoCA remain frozen, and only the representation predictor and the multi-quantile head are fine-tuned. The pretrained inference process is thereby adapted to predict future representations. The multi-quantile head maps future representations to conditional quantiles of PV power to produce point forecasts and prediction intervals. On the SKIPP'D test split, PV-JEPA achieved a pooled $R^2$ of $0.8927$ across eight forecast steps and a skill score of $0.2833$ relative to persistence. Its pooled RMSE was lower than that of the compared full-supervision baselines. PV-JEPA provides a reusable representation learning framework for ultra-short-term PV power and uncertainty forecasting without the need to synthesize future sky images.",
+      "authors": [
+        "Liang Pan",
+        "Xixi Sun",
+        "Yuyu Yin"
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.41937",
+      "pdf_url": "https://arxiv.org/pdf/2612.41937v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 12.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 3.188,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "forecasting",
+          "self-supervised",
+          "representation learning",
+          "uncertainty"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Liang Pan, Xixi Sun, Yuyu Yin"
+    },
+    {
+      "arxiv_id": "2612.41870",
+      "title": "Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding",
+      "abstract": "Low-rank adaptation (LoRA and QLoRA) trains a rank-$r$ update $Δ= (α/r) B A$ over group-quantized weights $W_0 \\in \\mathcal{Q}_{b,G}$, yet deployment forces a trade-off: an unmerged floating-point sidecar adds 27.7%-31.4% batch-1 latency on embedded models, whereas naive dequantize-merge-requantize (DMR) into 3-4-bit weights degrades accuracy. Prior work conflates sub-step entrywise deletion with scale-perturbation drift on untouched base weights and lacks a calibration-free fix for unconstrained adapters. We close both gaps. First, an eight-arm counterfactual protocol with a No-Adapter Requantization Control snaps $W_0$ onto DMR's post-merge scales before attaching exact $Δ$, proving via the Sub-Step Deletion Law $p_{\\mathrm{del}}(κ_g) = \\mathrm{erf}((2\\sqrt{2}κ_g)^{-1})$ (0.05 pp MAE across 34 configurations) that 98%-100% of 3-4-bit LoRA entries vanish inside half a grid step while weight Frobenius error anticorrelates with KL divergence ($ρ_{\\mathrm{Spearman}} = -0.83$ to $-0.91$). Second, Subspace-Compensated Folding (SCF-Merge) pairs Scale-Aware Grid Optimization (SAGO) with Woodbury $O(d_{\\mathrm{in}} r^2)$ Cholesky error feedback on a Rayleigh-normalized Adapter-Gramian $H_{\\mathrm{free}} = I + η\\tilde{F}^\\top \\tilde{F}$. Using zero calibration data and zero extra runtime bytes, SCF-Merge cuts 4-bit post-merge KL divergence by 75.7%-87.9% (95.1%-97.3% calibrated) across Qwen2.5-1.5B, SmolLM2-1.7B, and Pythia-1.4B (5 seeds) and by 82.2%-95.8% on production Shoonya-350M Rank-64 specialists.",
+      "authors": [
+        "Sandeep Kunkunuru",
+        "Madhulatha Mandarapu"
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comment": "14 pages, 2 figures, 3 tables. Reproducible 8-arm quantized LoRA merging study across Qwen2.5-1.5B, SmolLM2-1.7B, Pythia-1.4B (5 seeds on sql-create-context and GSM8K), and Shoonya-350M Rank-64 SQL/PGQ and Rust adapters. Code: https://github.com/samyama-ai/shoonya",
+      "abs_url": "https://arxiv.org/abs/2612.41870",
+      "pdf_url": "https://arxiv.org/pdf/2612.41870v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/samyama-ai/shoonya",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 6.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.188,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "optimization",
+          "calibration"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/samyama-ai/shoonya)",
+      "authors_display": "Sandeep Kunkunuru, Madhulatha Mandarapu"
+    },
+    {
+      "arxiv_id": "2612.23287",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "abstract": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses more accuracy when we corrupt the labels. On a private expense classification task, the default update reduces accuracy in two time periods, showing the risk of using one strength for every task.",
+      "authors": [
+        "Mohammed Mazin",
+        "Mishal Muneer"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "comment": "16 pages, 4 figures, 19 tables",
+      "abs_url": "https://arxiv.org/abs/2612.23287",
+      "pdf_url": "https://arxiv.org/pdf/2612.23287v1",
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2612.23287",
+      "project_page": "https://thewariend.com/research/experience-updater",
+      "organization": "TheWariend",
+      "hf_published": "2026-12-14",
+      "hf_featured": "2026-12-24",
+      "sources": [
+        "hf"
+      ],
+      "theme": "deep-learning",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.164,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "meta-learning"
+        ],
+        "category": 2.0,
+        "popularity": 1.41,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞",
+      "authors_display": "Mohammed Mazin, Mishal Muneer"
+    },
+    {
+      "arxiv_id": "2612.41620",
+      "title": "An Adaptive Neural Network Using Radial Fundamental Solutions for Molecular Poisson-Boltzmann Interface Problems",
+      "abstract": "In this paper, an adaptive neural network based on the method of fundamental solutions (AMFSNet) is proposed for solving three-dimensional linearized and nonlinear Poisson-Boltzmann (PB) interface problems. Specifically, a dual-branch radial basis function network is constructed, in which Laplace and Yukawa fundamental solutions serve as activation functions to represent the solute reaction potential and the homogeneous component of the solvent potential, respectively. To account for the nonlinear ionic response, particular solution basis functions are constructed by convolving Gaussian source functions with the Yukawa kernel, enabling analytical evaluation of the nonlinear PB residual. To balance approximation accuracy and network compactness, a residual-driven adaptive basis enrichment strategy is introduced in conjunction with sparse regularization. Furthermore, a multistage optimization strategy is developed to improve the stability of nonlinear optimization. Starting from the linearized PB solution, damped Picard iteration is combined with an adaptive charge continuation scheme to progressively incorporate the nonlinear ionic response. At full charge, additional fundamental and particular solution basis functions are adaptively introduced according to the interface and solvent equation residuals. All network parameters are then jointly optimized using a block Levenberg-Marquardt algorithm. Numerical experiments on spherical and molecular test cases demonstrate that, compared with existing neural network methods, AMFSNet achieves smaller interface potential jumps and more accurate electrostatic potential distributions and polar solvation free energies, while requiring substantially fewer parameters and less computational time on average. The corresponding executable program is publicly available at https://github.com/lianbobo/AMFSNet.git.",
+      "authors": [
+        "Bobo Lian",
+        "Sheng Gui",
+        "Benzhuo Lu",
+        "Minxin Chen"
+      ],
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "primary_category": "physics.comp-ph",
+      "categories": [
+        "physics.comp-ph",
+        "cs.LG",
+        "math.NA"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.41620",
+      "pdf_url": "https://arxiv.org/pdf/2612.41620v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/lianbobo/AMFSNet.git",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 6.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.0,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "optimization",
+          "neural network",
+          "molecular"
+        ],
+        "category": 1.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/lianbobo/AMFSNet.git)",
+      "authors_display": "Bobo Lian, Sheng Gui, Benzhuo Lu, Minxin Chen"
+    },
+    {
+      "arxiv_id": "2612.37848",
+      "title": "FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning",
+      "abstract": "In federated learning, clients train a model together by sharing updates with servers while keeping their data local. When servers operate across regions, their coordination protocol affects how much training they complete by a given deadline. We present FedSim, a discrete-event simulation framework for comparing hierarchical and asynchronous federated learning. Researchers specify client placement and network conditions in a graph editor. FedSim records when updates reach each server and evaluates the regional models separately. We use these records to study how asynchronous servers weight updates that become stale as the server model changes during local training. In a controlled CIFAR-10 study with 140 of 200 clients on one server, normalizing staleness by each server's client count raised mean test accuracy by 25.10 percentage points over reciprocal weighting. The mean update weight rose 48.4-fold. On the largest server, each rule assigned a constant weight once all its clients had reported. We therefore cannot separate the effect of normalization from that of taking larger steps. Without bandwidth contention, asynchronous training with normalized staleness led hierarchical training by 4.75 points at 300 simulated seconds. At equal update counts, hierarchical training led by 3.48 points. In an exploratory study with three classes per client, we lowered the server learning rate. Averaged over three seeds, accuracy rose in Hong Kong, which served 70% of clients, and fell in the other three regions. The overall gain was 5.45 points with client weighting and 0.39 points with equal server weights.",
+      "authors": [
+        "Deniz Altunkapan",
+        "Maximilian Peresunchak",
+        "Viorel Tsigos",
+        "Nico Reng",
+        "Silas Aidam"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.DC",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "comment": "13 pages, 5 figures, 9 tables. Also available at https://doi.org/10.5281/zenodo.24502689 . Code: https://github.com/FedSim-Research/fedsim",
+      "abs_url": "https://arxiv.org/abs/2612.37848",
+      "pdf_url": "https://arxiv.org/pdf/2612.37848v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/FedSim-Research/fedsim",
+      "github_repo_source": "abstract",
+      "project_page": "https://doi.org/10.5281/zenodo.24502689",
+      "theme": "deep-learning",
+      "fit": 4.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 3.0,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "federated learning"
+        ],
+        "category": 1.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/FedSim-Research/fedsim)",
+      "authors_display": "Deniz Altunkapan, Maximilian Peresunchak, Viorel Tsigos, Nico Reng, Silas Aidam"
+    },
+    {
+      "arxiv_id": "2612.39943",
+      "title": "Inference-Time Attention Manipulation",
+      "abstract": "Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while holding model parameters fixed, requiring neither training nor adversarial prompt optimization. Attention cutting from the decision region to the harmful request can bypass refusal in several models without modifying the prompt or forcing a prefill, while some models resist this manipulation. For models that resist, attention manipulation during continuation can still bypass refusal, suggesting that attention dynamically maintains refusal beyond the response opening. We further show that attention steering toward a supplied harmful prefill increases attack success across most evaluated model families, although stronger interventions do not consistently produce larger effects. Together, these results show that refusal depends not only on what appears in the context but also on where and when the model allocates attention during generation. Safety evaluations of open-weight models should therefore test attention-level interventions both at the decision region and during continuation. Project repository: https://github.com/Salehzz/inference-time-attention-manipulation",
+      "authors": [
+        "Saleh Zare Zade",
+        "Xiangyu Zhou",
+        "Hui Zhu",
+        "Mohammad Amin Roshani",
+        "Prashant Khanduri",
+        "Dongxiao Zhu"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "comment": "Accepted at ICLR 2027",
+      "abs_url": "https://arxiv.org/abs/2612.39943",
+      "pdf_url": "https://arxiv.org/pdf/2612.39943v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Salehzz/inference-time-attention-manipulation",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.938,
+      "score_breakdown": {
+        "keyword_raw": 5,
+        "keyword_matched": [
+          "optimization",
+          "robustness",
+          "adversarial"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "github_stars": 0,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Salehzz/inference-time-attention-manipulation)",
+      "authors_display": "Saleh Zare Zade, Xiangyu Zhou, Hui Zhu, Mohammad Amin Roshani, Prashant Khanduri, Dongxiao Zhu"
+    },
+    {
+      "arxiv_id": "2612.39928",
+      "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+      "abstract": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning.",
+      "authors": [
+        "Simone Piaggesi",
+        "Francesco Spinnato",
+        "Martina Cinquini",
+        "Riccardo Guidotti"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "36 pages, including appendices and references. Code available at https://github.com/simonepiaggesi/hndt",
+      "abs_url": "https://arxiv.org/abs/2612.39928",
+      "pdf_url": "https://arxiv.org/pdf/2612.39928v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/simonepiaggesi/hndt",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.938,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "interpretability"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/simonepiaggesi/hndt)",
+      "authors_display": "Simone Piaggesi, Francesco Spinnato, Martina Cinquini, Riccardo Guidotti"
+    },
+    {
+      "arxiv_id": "2612.37893",
+      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+      "abstract": "We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in the HMLN parameterization. Further, we perform inference in our model that is robust to covariate shifts that may occur in the DNN embeddings by reparameterizing the HMLN. We evaluate our approach on Graph Neural Networks and show that our approach outperforms state-of-the-art methods that combine relational knowledge with DNN embeddings when we introduce covariate shifts in the embeddings. Further, we demonstrate the utility of our approach in inferring latent student knowledge in a cognitive model called Deep Knowledge Tracing.",
+      "authors": [
+        "Anup Shakya",
+        "Abisha Thapa Magar",
+        "Somdeb Sarkhel",
+        "Deepak Venugopal"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "comment": "Published at the 41st Conference on Uncertainty in Artificial Intelligence (UAI 2025), PMLR 286:3749-3765. Code: https://github.com/anupshakya07/uquant",
+      "abs_url": "https://arxiv.org/abs/2612.37893",
+      "pdf_url": "https://arxiv.org/pdf/2612.37893v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/anupshakya07/uquant",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 5.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.938,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "neural network",
+          "uncertainty"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/anupshakya07/uquant)",
+      "authors_display": "Anup Shakya, Abisha Thapa Magar, Somdeb Sarkhel, Deepak Venugopal"
+    },
+    {
+      "arxiv_id": "2612.38790",
+      "title": "Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech",
+      "abstract": "Caesura is an English text-to-speech model that learned to talk from conversation before it learned to read. We teach it Kazakh, Russian and mixed speech without changing its architecture: Cyrillic words get their own BPE tokens, Cyrillic letters serve as phoneme symbols, and a language tag opens the text. Version 1.2 is fine-tuned from the English weights on 2,004 hours of speech, 698 of them Kazakh podcast conversation, in about 18 GPU hours. On held-out data a recogniser understands it about as well as real recordings. It reads mixed text with a character error rate of 0.015, and a G.711 phone line costs it about as much as it costs real speech. Native speakers give version 1.2 a score of 3.59 out of 5 in Kazakh, against 3.99 for ElevenLabs and 1.92 for OpenAI, but only 2.26 in Russian and 2.08 in English, a gap that the automatic measures did not show. We also measure what controls the manner of speech. Text guidance cuts English word errors by more than half but removes fillers and pauses; level guidance brings back the fillers but not the pauses. Pause tags give silences close to the requested length, and the model's own takes of texts with written-in fillers give a weak liveliness control in Kazakh and Russian. Version 1.3 adds 94 hours of acted emotional speech. A classifier then hears the intended emotion more often in Kazakh and partly in Russian, and Russian questions rise. A short clean prompt is enough to clone an unseen speaker closely. Code and weights are released under Apache-2.0.",
+      "authors": [
+        "Bagzhan Karl",
+        "Alizhan Karl"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "comment": "16 pages, 9 tables. Code: https://github.com/Manifestro/caesura ; weights: https://huggingface.co/manifestro/caesura-0.6B ; demo: https://studio.manifestro.ai . Follow-up to arXiv:2612.05410",
+      "abs_url": "https://arxiv.org/abs/2612.38790",
+      "pdf_url": "https://arxiv.org/pdf/2612.38790v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Manifestro/caesura",
+      "github_repo_source": "abstract",
+      "project_page": "https://huggingface.co/manifestro/caesura-0.6B",
+      "theme": "deep-learning",
+      "fit": 3.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.938,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "text-to-speech"
+        ],
+        "category": 0.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Manifestro/caesura)",
+      "authors_display": "Bagzhan Karl, Alizhan Karl"
+    },
+    {
+      "arxiv_id": "2612.40400",
+      "title": "A Scalable Deep Graph Generative Framework for Digital Twin Networks",
+      "abstract": "Digital twin driven network management relies on diverse and realistic data to enable learning based prediction, decision making, and what if analysis. While generative artificial intelligence is increasingly adopted for synthetic data generation, existing approaches primarily focus on tabular, time series, or visual data, providing limited support for topology aware modeling for communication networks. In this paper, we introduce DigiGen, a deep graph generative framework for generating realistic communication network topologies at scale. DigiGen first learns topology aware node embeddings through graph representation learning, then models their distribution using maximum likelihood estimation, and finally reconstructs network connectivity via a geometric KDTree based mechanism. This design enables efficient generation of large scale graphs and supports controllable upscaling and downscaling of network size. We evaluate DigiGen on standard graph benchmarks and limited real world communication network datasets, including backbone and ad hoc topologies. Experimental results show that DigiGen preserves key structural properties of input graphs, including degree distributions, clustering behavior, spectral characteristics, and motif and orbit statistics more accurately than existing graph generative models, while scaling to network sizes where several baselines fail. In addition, augmenting training data with DigiGen generated graphs improves the performance of downstream graph neural network classification tasks.",
+      "authors": [
+        "Resul Tugay",
+        "Elif Ak"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.NI",
+      "categories": [
+        "cs.NI",
+        "cs.LG",
+        "cs.SI"
+      ],
+      "comment": "18 pages, 10 figures, 4 tables. Accepted for publication in IEEE Transactions on Network Science and Engineering (TNSE)",
+      "abs_url": "https://arxiv.org/abs/2612.40400",
+      "pdf_url": "https://arxiv.org/pdf/2612.40400v1",
+      "sources": [
+        "arxiv"
+      ],
+      "project_page": null,
+      "theme": "deep-learning",
+      "fit": 11.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 2.75,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "graph neural network",
+          "time series",
+          "representation learning",
+          "neural network"
+        ],
+        "category": 1.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得",
+      "authors_display": "Resul Tugay, Elif Ak"
+    }
+  ]
+}

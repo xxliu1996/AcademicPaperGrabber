@@ -1,0 +1,1459 @@
+{
+  "generated_at": "2026-12-29T02:27:00.965151+00:00",
+  "theme": "vlm",
+  "theme_title": "多模态 / 视觉语言",
+  "theme_subtitle": "VLM、图像与视频生成、文档与视频理解",
+  "accent": "#3a5a7a",
+  "week_start": "2026-12-22",
+  "week_end": "2026-12-28",
+  "pick": 10,
+  "authenticated_github": true,
+  "arxiv_data_complete": true,
+  "candidate_count": 169,
+  "measured_heat_count": 22,
+  "papers": [
+    {
+      "arxiv_id": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "authors": [
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "homepage https://h-embodvis.github.io/Uspace/ , code https://github.com/H-EmbodVis/Uspace",
+      "abs_url": "https://arxiv.org/abs/2612.41456",
+      "pdf_url": "https://arxiv.org/pdf/2612.41456v1",
+      "hf_upvotes": 85,
+      "hf_url": "https://huggingface.co/papers/2612.41456",
+      "github_repo": "https://github.com/H-EmbodVis/Uspace",
+      "github_repo_source": "hf",
+      "github_stars": 73,
+      "project_page": "https://h-embodvis.github.io/Uspace/",
+      "organization": "H-EmbodVis",
+      "hf_published": "2026-12-24",
+      "hf_featured": "2026-12-28",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "vlm",
+      "fit": 16.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 15.22,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "mllm",
+          "mllms",
+          "multimodal",
+          "vision encoder"
+        ],
+        "category": 2.0,
+        "popularity": 9.22,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 85 赞 ｜ 💻 [代码](https://github.com/H-EmbodVis/Uspace)",
+      "authors_display": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.41443",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Hanlin Chen",
+        "Dixuan Lin",
+        "Junchao Huang",
+        "Lutao Jiang",
+        "Yuchao Gu",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Technical Report; 15 pages, 10 figures, 5 tables; Project page at https://enderfga.cn/PixRenderer Code at https://github.com/Enderfga/PixRenderer",
+      "abs_url": "https://arxiv.org/abs/2612.41443",
+      "pdf_url": "https://arxiv.org/pdf/2612.41443v1",
+      "hf_upvotes": 36,
+      "hf_url": "https://huggingface.co/papers/2612.41443",
+      "github_repo": "https://github.com/Enderfga/PixRenderer",
+      "github_repo_source": "hf",
+      "github_stars": 292,
+      "project_page": "https://enderfga.cn/PixRenderer/",
+      "organization": "Show Lab",
+      "hf_published": "2026-12-24",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 14.5,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.0,
+        "popularity": 12.0,
+        "stars_counted": 292,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 36 赞 ｜ 💻 [代码](https://github.com/Enderfga/PixRenderer)",
+      "authors_display": "Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin, Junchao Huang 等 10 人"
+    },
+    {
+      "arxiv_id": "2612.37737",
+      "title": "VOVR: Effective Vision-Only Video Restoration",
+      "abstract": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based methods) or detail synthesis (e.g., T2V-based methods). In addition, the synthesis-oriented nature of the T2I or T2V backbones, even finetuned on low-quality (LQ) and high-quality (HQ) paired data, can make it difficult to keep generated details faithfully constrained by the observed input. We investigate whether training a generative VR model purely on visual data offers an effective alternative to adapting these T2I/T2V backbones, and propose VOVR, a native Vision-Only Video Restoration model. We first train a bidirectional video autoencoder (AE) to capture temporal context, reducing latent ambiguity and improving fine-detail reconstruction. Then, we extract visual features and motion cues from LQ videos using pretrained vision encoders (e.g., DINOv2) and optical flow networks, and use them as visually grounded conditions to guide the diffusion transformer (DiT), anchoring the generation to the LQ input for detail-rich and temporally coherent restoration. Extensive experiments demonstrate that VOVR achieves strong video quality compared with state-of-the-art generative VSR/VR methods, restoring rich spatial details with temporal coherence, all with one-step inference. Code can be found at https://github.com/PolyU-VCLab/VOVR.",
+      "authors": [
+        "Yujing Sun",
+        "Rongyuan Wu",
+        "Lingchen Sun",
+        "Shuaizheng Liu",
+        "Zhengqiang Zhang",
+        "Lei Zhang"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "18 pages, including supplementary material. Project page: https://yjsunnn.github.io/VOVR-project/",
+      "abs_url": "https://arxiv.org/abs/2612.37737",
+      "pdf_url": "https://arxiv.org/pdf/2612.37737v1",
+      "hf_upvotes": 22,
+      "hf_url": "https://huggingface.co/papers/2612.37737",
+      "github_repo": "https://github.com/PolyU-VCLab/VOVR",
+      "github_repo_source": "hf",
+      "github_stars": 68,
+      "project_page": "https://yjsunnn.github.io/VOVR-project/",
+      "organization": "The Hong Kong Polytechnic University",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "vlm",
+      "fit": 9.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 14.021,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "text-to-image",
+          "text-to-video",
+          "diffusion"
+        ],
+        "category": 2.0,
+        "popularity": 9.77,
+        "stars_counted": 68,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 22 赞 ｜ 💻 [代码](https://github.com/PolyU-VCLab/VOVR)",
+      "authors_display": "Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang"
+    },
+    {
+      "arxiv_id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.",
+      "authors": [
+        "Yuxue Yang",
+        "Chenjie Cao",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Yuyang Yin",
+        "Junta Wu",
+        "Lue Fan",
+        "Chunchao Guo",
+        "Tengfei Wang",
+        "Zhaoxiang Zhang"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project Page: https://world-verse.github.io",
+      "abs_url": "https://arxiv.org/abs/2612.39578",
+      "pdf_url": "https://arxiv.org/pdf/2612.39578v1",
+      "hf_upvotes": 37,
+      "hf_url": "https://huggingface.co/papers/2612.39578",
+      "github_repo": "https://github.com/YuxueYang1204/WorldVerse",
+      "github_repo_source": "hf",
+      "github_stars": 44,
+      "project_page": "https://world-verse.github.io",
+      "organization": "Chinese Academic of Science Institute of Automation",
+      "hf_published": "2026-12-23",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 3.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 13.401,
+      "score_breakdown": {
+        "keyword_raw": 1,
+        "keyword_matched": [
+          "diffusion"
+        ],
+        "category": 2.0,
+        "popularity": 10.65,
+        "stars_counted": 44,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 37 赞 ｜ 💻 [代码](https://github.com/YuxueYang1204/WorldVerse)",
+      "authors_display": "Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu 等 10 人"
+    },
+    {
+      "arxiv_id": "2612.38455",
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "abstract": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution. Existing compression strategies either rely on fixed anchor budgets and clean camera poses or rebuild target-aware merge trees for each query camera, limiting adaptability to varying scene coverage and pose noise while preventing reusable global 3DGS construction. To address these limitations, we present ZPressor++, a pose-free and query-agnostic view compression framework applicable to both explicit 3DGS and latent NVS. Operating solely on encoded visual features, ZPressor++ constructs a multi-scale spherical RBF similarity matrix and determines the required anchor count from its exponential spectral entropy. Using the same kernel, it selects anchors via deterministic maximum coverage and links each anchor to a bounded overlapping neighborhood of visually similar support views. Cross-view features are then fused with log-affinity attention bias through compression-ratio-conditioned AdaLN-Zero blocks and a zero-initialized residual gate. Across six explicit 3DGS and latent NVS backbones on DL3DV-10K, RealEstate10K, and zero-shot ACID up to 120 input views, a single checkpoint per backbone eliminates memory exhaustion and adapts anchor capacity automatically without retuning. It also substantially accelerates dense latent NVS rendering while consistently improving reconstruction fidelity. Video results, code, and pretrained checkpoints are available at https://lhmd.top/zpressorpp/.",
+      "authors": [
+        "Weijie Wang",
+        "Donny Y. Chen",
+        "Zeyu Zhang",
+        "Duochao Shi",
+        "Akide Liu",
+        "Biao Wu",
+        "Jianfei Cai",
+        "Bohan Zhuang"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://lhmd.top/zpressorpp/, Code: https://github.com/ziplab/ZPressor",
+      "abs_url": "https://arxiv.org/abs/2612.38455",
+      "pdf_url": "https://arxiv.org/pdf/2612.38455v1",
+      "hf_upvotes": 22,
+      "hf_url": "https://huggingface.co/papers/2612.38455",
+      "github_repo": "https://github.com/ziplab/ZPressor",
+      "github_repo_source": "hf",
+      "github_stars": 188,
+      "project_page": "https://lhmd.top/zpressorpp/",
+      "organization": "Zhejiang University",
+      "hf_published": "2026-12-23",
+      "hf_featured": "2026-12-24",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 13.19,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.0,
+        "popularity": 10.69,
+        "stars_counted": 188,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 22 赞 ｜ 💻 [代码](https://github.com/ziplab/ZPressor)",
+      "authors_display": "Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.38500",
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "abstract": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+      "authors": [
+        "Haolin He",
+        "Zheqi Dai",
+        "Yuan Feng",
+        "Kexin Huang",
+        "Yudi Shi",
+        "Qi Chen",
+        "Dongchao Yang",
+        "Ziyue Jiang",
+        "Qize Yang",
+        "Hangrui Hu",
+        "Yunfei Chu",
+        "Qiuqiang Kong"
+      ],
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "eess.AS",
+        "eess.IV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.38500",
+      "pdf_url": "https://arxiv.org/pdf/2612.38500v1",
+      "hf_upvotes": 19,
+      "hf_url": "https://huggingface.co/papers/2612.38500",
+      "github_repo": "https://github.com/HarlandZZC/Imagining",
+      "github_repo_source": "hf",
+      "github_stars": 57,
+      "organization": "Qwen",
+      "hf_published": "2026-12-23",
+      "hf_featured": "2026-12-24",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "vlm",
+      "fit": 8.5,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 12.856,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "multimodal",
+          "omni",
+          "audio-visual"
+        ],
+        "category": 1.5,
+        "popularity": 9.23,
+        "stars_counted": 57,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 19 赞 ｜ 💻 [代码](https://github.com/HarlandZZC/Imagining)",
+      "authors_display": "Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi, Qi Chen 等 12 人"
+    },
+    {
+      "arxiv_id": "2612.32044",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+      "authors": [
+        "Chengxiang Huang",
+        "Haopeng Zhang",
+        "Yuzhe Han",
+        "Rui Dai",
+        "Kaikui Liu",
+        "Xiangxiang Chu",
+        "Piotr Koniusz"
+      ],
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.32044",
+      "pdf_url": "https://arxiv.org/pdf/2612.32044v1",
+      "hf_upvotes": 64,
+      "hf_url": "https://huggingface.co/papers/2612.32044",
+      "github_repo": "https://github.com/AMAP-ML/DiGPro",
+      "github_repo_source": "hf",
+      "github_stars": 67,
+      "organization": "AMAP-ML",
+      "hf_published": "2026-12-19",
+      "hf_featured": "2026-12-24",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "vlm",
+      "fit": 7.75,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 11.438,
+      "score_breakdown": {
+        "keyword_raw": 7,
+        "keyword_matched": [
+          "mllms",
+          "multimodal"
+        ],
+        "category": 0.75,
+        "popularity": 8.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 64 赞 ｜ 💻 [代码](https://github.com/AMAP-ML/DiGPro)",
+      "authors_display": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu 等 7 人"
+    },
+    {
+      "arxiv_id": "2612.35234",
+      "title": "Keep Moving, Robot",
+      "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+      "authors": [
+        "Shihua Zhang",
+        "Zhenxiong Tan",
+        "Shizun Wang",
+        "Qiuhong Shen",
+        "Xinchao Wang"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "comment": "20 pages, 7 figures, 9 tables",
+      "abs_url": "https://arxiv.org/abs/2612.35234",
+      "pdf_url": "https://arxiv.org/pdf/2612.35234v1",
+      "hf_upvotes": 38,
+      "hf_url": "https://huggingface.co/papers/2612.35234",
+      "github_repo": "https://github.com/SuhZhang/AsyncRUA",
+      "github_repo_source": "hf",
+      "github_stars": 53,
+      "project_page": "https://suhzhang.github.io/AsyncRUA/",
+      "organization": "National University of Singapore",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-22",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 12.75,
+      "alt_theme": "robotics",
+      "routed_by": "topic",
+      "score": 11.352,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "vision-language",
+          "vlm",
+          "vlms"
+        ],
+        "category": 0.75,
+        "popularity": 6.16,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 38 赞 ｜ 💻 [代码](https://github.com/SuhZhang/AsyncRUA)",
+      "authors_display": "Shihua Zhang, Zhenxiong Tan, Shizun Wang, Qiuhong Shen, Xinchao Wang"
+    },
+    {
+      "arxiv_id": "2612.35523",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "abstract": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with v-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+      "authors": [
+        "Tianxing Wu",
+        "Yuanzheng Ci",
+        "Kaixin Ding",
+        "Xin Tao",
+        "Pengfei Wan",
+        "Ziwei Liu"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page: https://tianxingwu.github.io/pages/WorldFlow Code: https://github.com/KlingAIResearch/WorldFlow",
+      "abs_url": "https://arxiv.org/abs/2612.35523",
+      "pdf_url": "https://arxiv.org/pdf/2612.35523v1",
+      "hf_upvotes": 26,
+      "hf_url": "https://huggingface.co/papers/2612.35523",
+      "github_repo": "https://github.com/KlingAIResearch/WorldFlow",
+      "github_repo_source": "hf",
+      "github_stars": 93,
+      "project_page": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "organization": "KlingAI Research",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 15.0,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 10.849,
+      "score_breakdown": {
+        "keyword_raw": 13,
+        "keyword_matched": [
+          "multimodal",
+          "image generation",
+          "video generation",
+          "text-to-video",
+          "diffusion",
+          "segmentation"
+        ],
+        "category": 2.0,
+        "popularity": 5.1,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 26 赞 ｜ 💻 [代码](https://github.com/KlingAIResearch/WorldFlow)",
+      "authors_display": "Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu"
+    },
+    {
+      "arxiv_id": "2612.33738",
+      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+      "abstract": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight expert tracks develops expertise and supervision sources. Expert-augmented supervised fine-tuning (SFT) uses demonstrations to establish shared task behavior, narrow the expert--student gap, and prepare a stronger student. Multi-teacher on-policy distillation (MOPD) then combines task-routed data and teacher distributions to supervise student-generated trajectories, consolidating and improving capabilities with general-retention guidance rather than merging expert weights. Multidimensional evaluation and attribution examine specialist gains, transfer into the unified model, and general-capability retention, locating errors to guide the next iteration. The unified model serves general multimodal tasks and rule-guided assessment through complementary fast judgments and slower evidence-based analysis; RI-Mask shares content computation across isolated rule branches for multi-rule fast inference only. Content safety provides a demanding application, adding refusal calibration and safety-knowledge continual pre-training to form a six-stage adaptation loop. The first-page comparison covers 107 evaluation configurations across four categories: Public General, Public Safety, In-House Specialist, and End-to-End Content Moderation. The final SingVL model outperforms its foundation in all four category means.",
+      "authors": [
+        "SingVL Team",
+        "Yichen Bai",
+        "Jialun Cai",
+        "Zhihao Chen",
+        "Liangbo He",
+        "Yan Hong",
+        "Lan Li",
+        "Siyuan Li",
+        "Wei Li",
+        "Yan Li",
+        "Zongyi Li",
+        "Zhongcai Lyu",
+        "Chuanbiao Song",
+        "Taoyang Wang",
+        "Chao Xu",
+        "Zeyu Yan",
+        "Xiaofei Yin",
+        "Linhan Cao",
+        "Xinran Duan",
+        "Yatai Li",
+        "Zhiheng Li",
+        "Ziheng Peng",
+        "Haozhan Shen",
+        "Lai Wei",
+        "Beibei Zhang",
+        "Yunxiang Zhang",
+        "Yujie Zhou",
+        "Jun Lan",
+        "Weiqiang Wang",
+        "Shuheng Zhou",
+        "Huijia Zhu"
+      ],
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "comment": "39 pages. Project page: https://www.inclusion-ai.org/SingVL/",
+      "abs_url": "https://arxiv.org/abs/2612.33738",
+      "pdf_url": "https://arxiv.org/pdf/2612.33738v1",
+      "hf_upvotes": 7,
+      "hf_url": "https://huggingface.co/papers/2612.33738",
+      "github_repo": "https://github.com/inclusionAI/SingVL",
+      "github_repo_source": "hf",
+      "github_stars": 13,
+      "project_page": "https://www.inclusion-ai.org/SingVL/",
+      "organization": "Ant Group",
+      "hf_published": "2026-12-20",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 11.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 10.75,
+      "score_breakdown": {
+        "keyword_raw": 11,
+        "keyword_matched": [
+          "vision-language",
+          "multimodal",
+          "unified multimodal"
+        ],
+        "category": 0.75,
+        "popularity": 5.81,
+        "stars_counted": 13,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 7 赞 ｜ 💻 [代码](https://github.com/inclusionAI/SingVL)",
+      "authors_display": "SingVL Team, Yichen Bai, Jialun Cai, Zhihao Chen, Liangbo He, Yan Hong 等 31 人"
+    },
+    {
+      "arxiv_id": "2612.36271",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "abstract": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is already available: a kernel directly built from the HR-LR feature affinity. We refer to this as the oracle kernel and show that, oracle kernels already outperform recent state-of-the-art learned feature upsamplers, even without any training. Inspired by this, we propose Reconstruction without Reconstruction loss (RwR), which directly supervises the predicted kernel with oracle kernels. As a result, RwR learns kernels that transfers across VFMs, significantly outperforming prior universal upsamplers; and also favor semantically coherent regions rather than low-level shortcuts.",
+      "authors": [
+        "MinKyu Lee",
+        "Eunseo Koh",
+        "Kangmin Seo",
+        "Hyun-Cheol Kim",
+        "Hyon-Gon Choo",
+        "Jae-Pil Heo"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Code is available at https://github.com/2minkyulee/RwR",
+      "abs_url": "https://arxiv.org/abs/2612.36271",
+      "pdf_url": "https://arxiv.org/pdf/2612.36271v1",
+      "hf_upvotes": 27,
+      "hf_url": "https://huggingface.co/papers/2612.36271",
+      "github_repo": "https://github.com/2minkyulee/RwR",
+      "github_repo_source": "hf",
+      "github_stars": 9,
+      "project_page": "https://2minkyulee.github.io/RwR-ProjectPage/",
+      "organization": "Sungkyunkwan University",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 10.459,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.0,
+        "popularity": 7.96,
+        "stars_counted": 9,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 27 赞 ｜ 💻 [代码](https://github.com/2minkyulee/RwR)",
+      "authors_display": "MinKyu Lee, Eunseo Koh, Kangmin Seo, Hyun-Cheol Kim, Hyon-Gon Choo, Jae-Pil Heo"
+    },
+    {
+      "arxiv_id": "2612.36561",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: MedTrace-9B reaches 62.6\\% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+      "authors": [
+        "Yifan Lu",
+        "Haolin Yang",
+        "Ziyun Zou",
+        "Adinath Madhavrao Dukre",
+        "Yulong Li",
+        "Xiwei Liu",
+        "Jianxu Chen",
+        "Abhijit Das",
+        "Youssef Mohamed",
+        "Huifa Li",
+        "Imran Razzak"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.36561",
+      "pdf_url": "https://arxiv.org/pdf/2612.36561v1",
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2612.36561",
+      "github_repo": "https://github.com/csyifan/medtrace",
+      "github_repo_source": "hf",
+      "github_stars": 4,
+      "project_page": "https://csyifan.github.io/medtrace/",
+      "organization": "GenMI, MBZUAI",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "vlm",
+      "fit": 13.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 8.596,
+      "score_breakdown": {
+        "keyword_raw": 11,
+        "keyword_matched": [
+          "vision-language",
+          "vlms",
+          "visual reasoning"
+        ],
+        "category": 2.0,
+        "popularity": 3.35,
+        "stars_counted": 4,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/csyifan/medtrace)",
+      "authors_display": "Yifan Lu, Haolin Yang, Ziyun Zou, Adinath Madhavrao Dukre, Yulong Li, Xiwei Liu 等 11 人"
+    },
+    {
+      "arxiv_id": "2612.34255",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "abstract": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+      "authors": [
+        "Lai Wei",
+        "Yatai Li",
+        "Junhao Zhou",
+        "Xing Wang",
+        "Jin Wang",
+        "Xiaoyu Chen",
+        "Xuerui Qiu",
+        "Xiangyu Zou",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Yue Wang",
+        "Linghe Kong",
+        "Weiran Huang"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "63 pages including appendices. Lai Wei, Yatai Li, and Junhao Zhou contributed equally. Code: https://github.com/Zed-deZ/VS-Code-Bench Dataset: https://huggingface.co/datasets/galaxyKr/VS-Code-Bench",
+      "abs_url": "https://arxiv.org/abs/2612.34255",
+      "pdf_url": "https://arxiv.org/pdf/2612.34255v1",
+      "hf_upvotes": 7,
+      "hf_url": "https://huggingface.co/papers/2612.34255",
+      "github_repo": "https://github.com/Zed-deZ/VS-Code-Bench",
+      "github_repo_source": "hf",
+      "github_stars": 1,
+      "project_page": "https://github.com/Zed-deZ/VS-Code-Bench",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 11.75,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 8.415,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "multimodal",
+          "image generation",
+          "video generation",
+          "diffusion"
+        ],
+        "category": 2.75,
+        "popularity": 3.48,
+        "stars_counted": 1,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 7 赞 ｜ 💻 [代码](https://github.com/Zed-deZ/VS-Code-Bench)",
+      "authors_display": "Lai Wei, Yatai Li, Junhao Zhou, Xing Wang, Jin Wang, Xiaoyu Chen 等 14 人"
+    },
+    {
+      "arxiv_id": "2612.35525",
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16.",
+      "authors": [
+        "Yufeng Yuan",
+        "Shuaiting Li",
+        "Jiahao Wang",
+        "Jingye Chen",
+        "Qiuyu Wang",
+        "Hao Ouyang",
+        "Yujun Shen",
+        "Haibin Shen",
+        "Yao Yao"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-25",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project page at https://robbyant-research.github.io/TRACER/ | GitHub code at https://github.com/robbyant-research/TRACER | Hugging Face checkpoints at https://huggingface.co/Robbyant-Research/TRACER",
+      "abs_url": "https://arxiv.org/abs/2612.35525",
+      "pdf_url": "https://arxiv.org/pdf/2612.35525v2",
+      "hf_upvotes": 4,
+      "hf_url": "https://huggingface.co/papers/2612.35525",
+      "github_repo": "https://github.com/robbyant-research/TRACER",
+      "github_repo_source": "hf",
+      "github_stars": 7,
+      "project_page": "https://robbyant-research.github.io/TRACER/",
+      "organization": "Nanjing University",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-28",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 6.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 7.995,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "video generation",
+          "diffusion"
+        ],
+        "category": 2.0,
+        "popularity": 4.5,
+        "stars_counted": 7,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 4 赞 ｜ 💻 [代码](https://github.com/robbyant-research/TRACER)",
+      "authors_display": "Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang, Hao Ouyang 等 9 人"
+    },
+    {
+      "arxiv_id": "2612.30876",
+      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+      "abstract": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the referenced objects that is a key bottleneck for their performance. In this paper, we propose SpaceNeXt, a new framework that explicitly establishes language-geometry consistency by identifying each referenced instance and lifting its observations into a shared 3D space. We show that this strategy can unify diverse spatial tasks by focusing the VLM on instance identification for geometric computation instead of learning task-specific answer mappings or tool-use policies. With a frozen 27B VLM, SpaceNeXt achieves an average score of 85.9 on ReVSI-1K, outperforming GPT-6-Astra and the evaluated spatial agents. Trained on only 17K examples, SpaceNeXt-4B achieves 76.5 on full ReVSI and 86.5 on VSTI-Bench, surpassing the strongest open-source baseline on both. It also outperforms evaluated baselines on OST-Bench, OVO-S-Bench, and OSI-Bench.",
+      "authors": [
+        "Yunheng Li",
+        "Hao Li",
+        "Yi Zhang",
+        "Yanqing Sheng",
+        "Qibin Hou",
+        "Ming-Ming Cheng"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "23 pages, 9 figures, 15 tables. Project page: https://spacenext-si.github.io/",
+      "abs_url": "https://arxiv.org/abs/2612.30876",
+      "pdf_url": "https://arxiv.org/pdf/2612.30876v1",
+      "hf_upvotes": 6,
+      "hf_url": "https://huggingface.co/papers/2612.30876",
+      "github_repo": "https://github.com/HVision-NKU/SpaceNeXt",
+      "github_repo_source": "hf",
+      "github_stars": 0,
+      "project_page": "https://spacenext-si.github.io/",
+      "organization": "SpaceNeXt–Spatial Intelligence",
+      "hf_published": "2026-12-18",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 14.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 7.949,
+      "score_breakdown": {
+        "keyword_raw": 12,
+        "keyword_matched": [
+          "vision-language",
+          "vlm",
+          "vlms"
+        ],
+        "category": 2.0,
+        "popularity": 2.45,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 6 赞 ｜ 💻 [代码](https://github.com/HVision-NKU/SpaceNeXt)",
+      "authors_display": "Yunheng Li, Hao Li, Yi Zhang, Yanqing Sheng, Qibin Hou, Ming-Ming Cheng"
+    },
+    {
+      "arxiv_id": "2612.36607",
+      "title": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+      "abstract": "Full-duplex interaction matters. It lets a computer-use agent (CUA) listen, perceive a live graphical user interface (GUI), and act without turn-locked waiting. OpenAI's recent release of Skydive demonstrated a major leap in desktop agency by uniting native voice interaction, live mid-task voice steering, and near-instantaneous action responsiveness, yet it remains closed-source while open efforts only wrap off-the-shelf models. Training an open-source native full-duplex voice CUA is hard because end-to-end audio fine-tuning degrades semantic comprehension and visual grounding, automatic speech recognition (ASR) cascades stall until utterance completion while stripping paralinguistic cues and hallucinating on transcription errors, and dual-backbone speech models suffer audio-visual clock tearing. Observing that a frozen vision-language model (VLM) backpropagates exact input gradients and serves as its own text teacher while continuous hidden states preserve vocal stress and pause cues absent from text, we introduce Skydive-Neo. This native full-duplex voice CUA jointly aligns a causal audio adapter and slot-selective CrossLink ports (0.43% VLM ports, zero added latency) onto a frozen 27B VLM along one interleaved 128K causal spine, and distills a post-hoc Multi-Token Prediction (MTP) organ. Zero-CE self-distillation cuts cross-modal KL by 58.3%, reaching 47.50% on synthesized-voice OSWorld-Verified (approaching closed-source Skydive at approximately 51.76% vs. 60.00% text input) and preserving 91.67% spoken GUI accuracy (0.0 px drift). Across Skydive-12, Skydive-Real-20, and live macOS deployment, speech-overlapped MTP lifts lossless decoding from 44.5 to 208.5 TPS (470 ms response at TP=2) and 662.6 TPS (313 ms voice TTFT at TP=8), charting a zero-drift asynchronous path from CUAs to physical agents.",
+      "authors": [
+        "Qize Yu",
+        "Yue Chen",
+        "Hongming Chen",
+        "Ziteng Cui",
+        "Minghua He",
+        "Haojun Zhang",
+        "Jiarui Lu",
+        "Ji Xie",
+        "Yuran Wang",
+        "Wenxuan Song",
+        "Yan Qin",
+        "Jiarui Wang",
+        "Junbo Niu",
+        "Liangwang Ruan",
+        "Jade Yang",
+        "Xianming Liu",
+        "Haoang Li",
+        "Xiaofan Li",
+        "Ping Luo",
+        "Yi Zou",
+        "Shuchang Zhou",
+        "Zijian Wang"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.SD",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "comment": "26 pages, 8 figures, 12 tables, including appendices. Project page: https://skywalker-yqz.github.io/Skydive-Neo/ Code: https://github.com/Skywalker-yqz/Skydive-Neo Model: https://huggingface.co/Skywalker0410/Skydive-Neo",
+      "abs_url": "https://arxiv.org/abs/2612.36607",
+      "pdf_url": "https://arxiv.org/pdf/2612.36607v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Skywalker-yqz/Skydive-Neo",
+      "github_repo_source": "abstract",
+      "project_page": "https://skywalker-yqz.github.io/Skydive-Neo/",
+      "theme": "vlm",
+      "fit": 14.75,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 7.619,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "vision-language",
+          "vlm",
+          "visual grounding",
+          "grounding",
+          "audio-visual"
+        ],
+        "category": 0.75,
+        "popularity": 1.93,
+        "stars_counted": 4,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "github_stars": 4,
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Skywalker-yqz/Skydive-Neo)",
+      "authors_display": "Qize Yu, Yue Chen, Hongming Chen, Ziteng Cui, Minghua He, Haojun Zhang 等 22 人"
+    },
+    {
+      "arxiv_id": "2612.37373",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "abstract": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does once generation goes wrong. We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. It covers tasks including video generation, execution under injected tool failures, and repair of defects that the agent must find itself, and every agent uses the same planning model and generation backend. A vision-language judge scores evidence-bound propositions, missing evidence is reported as coverage instead of being counted as failure, and plans, prompts, and tool-call ledgers are scored separately from the delivered video. We also rebuild three specialized agents as harness skills and compare each with its source agent and with the harness alone. In the Video Generation task, we observe that content quality barely separates multi-shot systems, whose identity explains at most 3.5% of per-film variance. In the Fault Recovery task, we observe that no agent checks what it delivers, and a silently corrupted clip survives in 38-54% of the harness films we can verify. In the Defect Repair task, we observe severe bias in previous outcome-based benchmarks that focus only on the quality of the defect fix without evaluating the agent's diagnosis or cost-effectiveness. Together, these results suggest that a video agent should be judged by how it reaches its film, not only by the film it delivers.",
+      "authors": [
+        "Yuxi Chen",
+        "Yingrui Wang",
+        "Yan Zhang",
+        "Yuecong Xu",
+        "Yeying Jin"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "26 pages. Project page: https://yeyinglab.github.io/VAgentX-Bench/ Code: https://github.com/YeyingLab/VAgentX-Bench",
+      "abs_url": "https://arxiv.org/abs/2612.37373",
+      "pdf_url": "https://arxiv.org/pdf/2612.37373v1",
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2612.37373",
+      "github_repo": "https://github.com/YeyingLab/VAgentX-Bench",
+      "github_repo_source": "hf",
+      "github_stars": 2,
+      "project_page": "https://yeyinglab.github.io/VAgentX-Bench/",
+      "organization": "YeyingLab",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "vlm",
+      "fit": 11.0,
+      "alt_theme": "agent",
+      "routed_by": "topic",
+      "score": 7.483,
+      "score_breakdown": {
+        "keyword_raw": 9,
+        "keyword_matched": [
+          "vision-language",
+          "video generation",
+          "clip"
+        ],
+        "category": 2.0,
+        "popularity": 2.73,
+        "stars_counted": 2,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/YeyingLab/VAgentX-Bench)",
+      "authors_display": "Yuxi Chen, Yingrui Wang, Yan Zhang, Yuecong Xu, Yeying Jin"
+    },
+    {
+      "arxiv_id": "2612.34078",
+      "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+      "abstract": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips with captions and dense point trajectories, built by screening real videos for motion-produced sounds and generating more clips from real frames. We also introduce DragAV-Bench, a benchmark of 1,000 clips across 200 categories of sounding objects, which measures whether the video follows the trajectories and, without reference audio, whether the sounds follow the motion. Extensive experiments show that DragAV generates video and audio consistent with the specified motion and outperforms existing methods.",
+      "authors": [
+        "Guangzhao Li",
+        "Jiaming Wang",
+        "Huayu Zheng",
+        "Qingyan Wei",
+        "Xiufeng Song",
+        "Yunan Ding",
+        "Chaoyang Zhang",
+        "Xiaohong Liu"
+      ],
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.SD"
+      ],
+      "comment": "Project page: https://drag-av.github.io/",
+      "abs_url": "https://arxiv.org/abs/2612.34078",
+      "pdf_url": "https://arxiv.org/pdf/2612.34078v1",
+      "hf_upvotes": 2,
+      "hf_url": "https://huggingface.co/papers/2612.34078",
+      "github_repo": "https://github.com/guangzhaoli/DragAV",
+      "github_repo_source": "hf",
+      "github_stars": 9,
+      "project_page": "https://drag-av.github.io/",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-22",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 5.0,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 7.427,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "video generation"
+        ],
+        "category": 2.0,
+        "popularity": 4.18,
+        "stars_counted": 9,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 2 赞 ｜ 💻 [代码](https://github.com/guangzhaoli/DragAV)",
+      "authors_display": "Guangzhao Li, Jiaming Wang, Huayu Zheng, Qingyan Wei, Xiufeng Song, Yunan Ding 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.36757",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "abstract": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pairs an image editor for editing sparse anchor views with a shared video generative prior for multi-view propagation. Our key insight is that fitting edited anchors to a decolorized Gaussian scene casts multi-view propagation as geometry-conditioned video completion, enabling us to fine-tune the video prior only on unedited videos. Throughout generation, the Gaussian scene serves as an evolving spatial memory: with geometry fixed, it accumulates generated appearance across clips and renders updated views to condition subsequent clips. Finally, joint geometry and appearance fitting consolidates the generated video into a renderable scene. Without task-specific retraining, S2S3D matches specialized methods across artistic stylization, interior redesign, environmental changes, and lighting modification. Project Page: https://yuheng.ink/project-page/scene-to-scene/.",
+      "authors": [
+        "Yuheng Liu",
+        "Xinke Li",
+        "Lingxiao Li",
+        "Ning Yu",
+        "Xiaohui Xie",
+        "Paul Debevec",
+        "Roshni Cooper",
+        "Yiwei Zhao"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "Project Page: https://yuheng.ink/project-page/scene-to-scene/",
+      "abs_url": "https://arxiv.org/abs/2612.36757",
+      "pdf_url": "https://arxiv.org/pdf/2612.36757v1",
+      "hf_upvotes": 22,
+      "hf_url": "https://huggingface.co/papers/2612.36757",
+      "github_repo": "https://github.com/yuhengliu02/scene-to-scene",
+      "github_repo_source": "hf",
+      "github_stars": 17,
+      "project_page": "https://yuheng.ink/project-page/scene-to-scene/",
+      "organization": "Netflix",
+      "hf_published": "2026-12-22",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf",
+        "arxiv"
+      ],
+      "theme": "vlm",
+      "fit": 2.0,
+      "alt_theme": null,
+      "routed_by": "hf-rescue",
+      "score": 7.19,
+      "score_breakdown": {
+        "keyword_raw": 0,
+        "keyword_matched": [],
+        "category": 2.0,
+        "popularity": 4.69,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 22 赞 ｜ 💻 [代码](https://github.com/yuhengliu02/scene-to-scene)",
+      "authors_display": "Yuheng Liu, Xinke Li, Lingxiao Li, Ning Yu, Xiaohui Xie, Paul Debevec 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.33102",
+      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+      "abstract": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion sampling process, essentially treating it as a black box. The path is initialized by spherical linear interpolation between the initial noises corresponding to the user-provided endpoint images, and is then refined in a coarse-to-fine manner. We provide a theoretical conditional descent analysis for our method, and empirically compare it to existing diffusion-based morphing methods on four benchmarks. DNPMorph outperforms competing methods on all datasets in terms of path-smoothness metrics and on three of four in terms of FID, establishing a new state-of-the-art for diffusion-based image morphing, albeit at a higher test-time compute budget.",
+      "authors": [
+        "Harel Mendelman",
+        "Or Ronai",
+        "Ronen Talmon",
+        "Tomer Michaeli"
+      ],
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "comment": "ICLR 2027. Project's webpage at https://orronai.github.io/DNPMorph/",
+      "abs_url": "https://arxiv.org/abs/2612.33102",
+      "pdf_url": "https://arxiv.org/pdf/2612.33102v1",
+      "hf_upvotes": 3,
+      "hf_url": "https://huggingface.co/papers/2612.33102",
+      "github_repo": "https://github.com/harel147/DNPMorph",
+      "github_repo_source": "hf",
+      "github_stars": 3,
+      "project_page": "https://orronai.github.io/DNPMorph/",
+      "organization": "Technion Israel institute of technology",
+      "hf_published": "2026-12-20",
+      "hf_featured": "2026-12-22",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 6.75,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 7.083,
+      "score_breakdown": {
+        "keyword_raw": 4,
+        "keyword_matched": [
+          "text-to-image",
+          "diffusion"
+        ],
+        "category": 2.75,
+        "popularity": 3.4,
+        "stars_counted": 3,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 3 赞 ｜ 💻 [代码](https://github.com/harel147/DNPMorph)",
+      "authors_display": "Harel Mendelman, Or Ronai, Ronen Talmon, Tomer Michaeli"
+    },
+    {
+      "arxiv_id": "2612.36056",
+      "title": "Image Keys and Values are Asymmetric in MLLM Text-to-Image Attention",
+      "abstract": "Multimodal Large Language Models (MLLMs) integrate visual information via text-to-image (T2I) attention in the decoder. While recent studies identify various T2I attention phenomena, the underlying signals driving this attention remain underexplored. We investigate this through a structural analysis of image Key and Value representations, decomposing each into a visual prior and an instance-aware residual. This uncovers two Key-Value asymmetries: image Keys are generally prior-dominated while Values are residual-dominated; across layers, the residual grows in Values but fades in deep-layer Keys. A cross-distribution analysis further shows the Key prior is input-agnostic, retaining high similarity under extreme distributional shifts. This reveals a routing-content gap: deep layers carry rich instance-aware content in Values, yet route attention through Keys dominated by an input-agnostic prior. Notably, within the same model family, the larger model exhibits a greater instance-aware component in its image Keys, providing complementary support for residual amplification. We therefore propose Image Key Steering, a training-free approach that amplifies the instance-aware component of deep-layer image Keys. Across four MLLMs and ten benchmarks, Image Key Steering consistently improves base-model performance, with the largest gains on tasks requiring precise visual grounding.",
+      "authors": [
+        "Yiyang Liu",
+        "Qifan Wang",
+        "Dongfang Liu",
+        "James Chenhao Liang",
+        "Tianyang Wang",
+        "Ying Nian Wu",
+        "Heng Fan",
+        "Cheng Han"
+      ],
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "25 pages, 9 figures. Code: https://github.com/comeandcode/image-key-steering",
+      "abs_url": "https://arxiv.org/abs/2612.36056",
+      "pdf_url": "https://arxiv.org/pdf/2612.36056v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/comeandcode/image-key-steering",
+      "github_repo_source": "abstract",
+      "project_page": null,
+      "theme": "vlm",
+      "fit": 20.75,
+      "alt_theme": null,
+      "routed_by": "topic",
+      "score": 6.688,
+      "score_breakdown": {
+        "keyword_raw": 18,
+        "keyword_matched": [
+          "mllm",
+          "mllms",
+          "multimodal",
+          "text-to-image",
+          "visual grounding",
+          "grounding"
+        ],
+        "category": 2.75,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/comeandcode/image-key-steering)",
+      "authors_display": "Yiyang Liu, Qifan Wang, Dongfang Liu, James Chenhao Liang, Tianyang Wang, Ying Nian Wu 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.30987",
+      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+      "abstract": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interface for a stricter setting: one calibration on a closed target, followed by reuse of the same multimodal carrier on unseen requests. We propose UniCal, which first aligns refusal and compliance structure from heterogeneous surrogates into a shared coordinate space and tests whether the learned coordinates predict refusal and compliance behavior under leave-one-model-out registration. A coordinate-conditioned generator then maps a fixed benign seed and a low-dimensional coordinate to a request-independent image and text carrier. For a new target, the pretrained generator is frozen and only a sparse coordinate offset is selected through an evaluator-mediated three-way decision-label interface. The selected carrier is then reused without per-request updates. Across the five coordinate-pool models, UniCal attains 89.6% mean strict success under one-time decision-label adaptation. Without any target-side calibration, the same surrogate-prepared carrier transfers to the two external unseen architectures with 80.1% strict success on Molmo and 77.9% on Phi-Vision. On closed targets, independently calibrating each dated API evaluation yields 81.7% mean strict success, retains 93.5% benign utility, and amortizes the 192-query calibration after eight reused requests against label-only Random Search.",
+      "authors": [
+        "Mengqi He",
+        "Xin Shen",
+        "Xinyu Tian",
+        "Shu Zou",
+        "Jinhong Ni",
+        "Linwei Zhang",
+        "Zhaoyuan Yang",
+        "Xuesong Li",
+        "Jing Zhang"
+      ],
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "comment": "Accepted at ICLR 2027",
+      "abs_url": "https://arxiv.org/abs/2612.30987",
+      "pdf_url": "https://arxiv.org/pdf/2612.30987v1",
+      "hf_upvotes": 22,
+      "hf_url": "https://huggingface.co/papers/2612.30987",
+      "project_page": "https://u6630774.github.io/mengqi-he/unical/",
+      "organization": "The Australian National University",
+      "hf_published": "2026-12-18",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 5.0,
+      "alt_theme": "deep-learning",
+      "routed_by": "topic",
+      "score": 6.44,
+      "score_breakdown": {
+        "keyword_raw": 3,
+        "keyword_matched": [
+          "multimodal"
+        ],
+        "category": 2.0,
+        "popularity": 4.69,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 22 赞",
+      "authors_display": "Mengqi He, Xin Shen, Xinyu Tian, Shu Zou, Jinhong Ni, Linwei Zhang 等 9 人"
+    },
+    {
+      "arxiv_id": "2612.32047",
+      "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "abstract": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person's appearance and state at each moment, trace the course of their actions, and describe how they interact with other people and their surroundings. These observations help explain a person's intentions in context. Building on this framework, we develop Human-Venus, a human-centric multimodal large language model for fine-grained understanding of individuals in images and videos. We link annotations from diverse sources into person-specific evidence chains, yielding over 620,000 training examples at multiple levels of detail. During multitask supervised fine-tuning, shared low-rank adaptation and multimodally conditioned sparse expert routing enable joint learning across all five dimensions. To evaluate these capabilities, we introduce Individua, a multimodal benchmark with 5,000 questions across 18 subtasks. The questions and reference answers link each person's actions and role in an event to their intentions and circumstances. In comparisons with 14 open-source models and three leading closed-source models, GPT-5.6-Sol, Gemini-3.7-Flash, and Qwen3.8-Max, Human-Venus ranks first overall on Individua and on seven of eight public human-centric benchmarks. These results establish its leading performance across human-centric tasks. Human-Venus also outperforms its base model on all three general video benchmarks, demonstrating strong cross-task generalization.",
+      "authors": [
+        "Xiaoyang Yi",
+        "Wei Zhang",
+        "Qi Guo",
+        "Xiang Zeng",
+        "Tong Niu",
+        "Yuge Huang",
+        "Jian Liu",
+        "Weiqiang Wang"
+      ],
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": null,
+      "abs_url": "https://arxiv.org/abs/2612.32047",
+      "pdf_url": "https://arxiv.org/pdf/2612.32047v1",
+      "hf_upvotes": 10,
+      "hf_url": "https://huggingface.co/papers/2612.32047",
+      "organization": "Ant Group",
+      "hf_published": "2026-12-19",
+      "hf_featured": "2026-12-25",
+      "sources": [
+        "hf"
+      ],
+      "project_page": null,
+      "theme": "vlm",
+      "fit": 12.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 6.162,
+      "score_breakdown": {
+        "keyword_raw": 10,
+        "keyword_matched": [
+          "vision-language",
+          "multimodal",
+          "video understanding"
+        ],
+        "category": 2.0,
+        "popularity": 3.16,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.0
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 10 赞",
+      "authors_display": "Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu, Yuge Huang 等 8 人"
+    },
+    {
+      "arxiv_id": "2612.41068",
+      "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+      "abstract": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This direct interface avoids both quantization error and secondary MLLM re-encoding. Our key observation is that high-dimensional vision features provide strong oracle guidance, yet lose much of that benefit when predicted from text. We therefore learn a compact channel bottleneck to trade minimal oracle fidelity for much stronger predictability. Within this space, teacher forcing trains on reference histories, whereas inference relies on sampled predictions. Perturbing training histories narrows this gap, but fixed reference targets may conflict with valid choices in the altered history. We therefore introduce History-Adaptive Supervision (HAS), which shifts the next-group target by the preceding group's feature residual, preserving the local reference increment. We further introduce Temporal Semantic Alignment (TSA) to couple sampling noise across groups and inject temporal positions into cross-attention, and post-train the predictor with rewards on synthesized videos. With a 5B synthesizer, Prax reaches 82.83 Semantic Score and 27.93 Overall Consistency on VBench. It also extends naturally to instruction-guided video editing, achieving 3.26 on OpenVE-Bench and remaining competitive with several larger unified models.",
+      "authors": [
+        "Ye Tian",
+        "Chao Tang",
+        "Qingyu Shi",
+        "Wanggui He",
+        "Mushui Liu",
+        "Aixi Zhang",
+        "Jason Li",
+        "Hao Jiang",
+        "Yunhai Tong"
+      ],
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "comment": "27 pages, 17 figures. Project page: https://multimedia-semantic-analytics-lab.github.io/Prax/ | Code: https://github.com/Multimedia-Semantic-Analytics-Lab/Prax | Models: https://huggingface.co/tyfeld/Prax",
+      "abs_url": "https://arxiv.org/abs/2612.41068",
+      "pdf_url": "https://arxiv.org/pdf/2612.41068v1",
+      "sources": [
+        "arxiv"
+      ],
+      "github_repo": "https://github.com/Multimedia-Semantic-Analytics-Lab/Prax",
+      "github_repo_source": "abstract",
+      "project_page": "https://multimedia-semantic-analytics-lab.github.io/Prax/",
+      "theme": "vlm",
+      "fit": 16.0,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 6.0,
+      "score_breakdown": {
+        "keyword_raw": 14,
+        "keyword_matched": [
+          "mllm",
+          "multimodal",
+          "video generation",
+          "text-to-video",
+          "diffusion"
+        ],
+        "category": 2.0,
+        "popularity": 0.0,
+        "stars_counted": null,
+        "code_bonus": 1.5,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "none",
+      "heat_label": "热度未测得 ｜ 💻 [代码](https://github.com/Multimedia-Semantic-Analytics-Lab/Prax)",
+      "authors_display": "Ye Tian, Chao Tang, Qingyu Shi, Wanggui He, Mushui Liu, Aixi Zhang 等 9 人"
+    },
+    {
+      "arxiv_id": "2605.10764",
+      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+      "abstract": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforced. Our preliminary experiment reveals that refusal behavior concentrates at high-entropy tokens during autoregressive decoding, and non-refusal tokens already carry substantial probability mass among the top-ranked candidates before attack. Motivated by this finding, we propose Untargeted Jailbreak via Entropy Maximization (UJEM)-KL, a lightweight attack that maximizes entropy at these decision tokens to flip refusal outcomes, while stabilizing the remaining low-entropy positions to preserve usable generation. Across three VLMs and two safety benchmarks, UJEM-KL achieves competitive white-box attack success rates and consistently improves transferability, while remaining effective under representative defenses. Supplementary evaluations on larger open-source variants and GPT-4o preserve the same relative advantage over more constrained objectives. Our experimental results suggest that overly constrained optimization objectives are an important, yet frequently overlooked, bottleneck to transferable VLM jailbreaks.",
+      "authors": [
+        "Mengqi He",
+        "Xinyu Tian",
+        "Xin Shen",
+        "Shu Zou",
+        "Jinhong Ni",
+        "Zhaoyuan Yang",
+        "Weikang Li",
+        "Xuesong Li",
+        "Jing Zhang"
+      ],
+      "published": "2026-05-11",
+      "updated": "2026-12-21",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "comment": "Published in Transactions on Machine Learning Research (TMLR), August 2026. 25 pages including the appendix",
+      "abs_url": "https://arxiv.org/abs/2605.10764",
+      "pdf_url": "https://arxiv.org/pdf/2605.10764v4",
+      "hf_upvotes": 1,
+      "hf_url": "https://huggingface.co/papers/2605.10764",
+      "project_page": "https://u6630774.github.io/mengqi-he/ujem-kl/",
+      "organization": "The Australian National University",
+      "hf_published": "2026-12-21",
+      "hf_featured": "2026-12-23",
+      "sources": [
+        "hf"
+      ],
+      "theme": "vlm",
+      "fit": 17.75,
+      "alt_theme": "llm",
+      "routed_by": "topic",
+      "score": 5.938,
+      "score_breakdown": {
+        "keyword_raw": 15,
+        "keyword_matched": [
+          "vision-language",
+          "vlm",
+          "vlms",
+          "multimodal"
+        ],
+        "category": 2.75,
+        "popularity": 1.0,
+        "stars_counted": null,
+        "code_bonus": 0.0,
+        "project_page_bonus": 0.5
+      },
+      "heat_source": "hf",
+      "heat_label": "🔥 HF 1 赞",
+      "authors_display": "Mengqi He, Xinyu Tian, Xin Shen, Shu Zou, Jinhong Ni, Zhaoyuan Yang 等 9 人"
+    }
+  ]
+}
